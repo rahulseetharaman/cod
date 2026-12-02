@@ -1,0 +1,12 @@
+{
+ "mode": "got",
+ "split": "dev",
+ "step_writer": "Qwen/Qwen3-0.6B-Base (Kev-0.6B backbone, adapter off)",
+ "examples": "36 Qwen-9B chains (examples_9b_v2.jsonl), 3 per decision, other personas, same slot type preferred, 5 history lines each",
+ "max_steps": 3,
+ "branching": 3,
+ "got_rounds": 2,
+ "value": "Kev's top probability on the final decision given the facts",
+ "answerer_and_decider": "Kev server http://localhost:8009",
+ "written": "2026-11-27 10:43:56"
+}

@@ -1,13 +1,23 @@
-# cod — clarification questions before decisions
+# cod — clarification questions and reasoning before decisions
 
-Does asking a decision model clarification questions (yes/no or multiple choice), answered from the user's
-history, make its decisions better? Tested on the 149 personalised web tasks of the Persona2Web benchmark,
-with Jev or the small local Kev-0.6B as the decider and Jev or Kev answering the questions.
+Does a decision model (cloud Jev, or the open Kev family) decide better if it first works through intermediate
+steps (clarification questions, chains of decisions, tree of thought), and does it matter who writes and who
+answers them? Tested on Persona2Web (149 personalised web tasks), MuSR (747 narrative reasoning questions) and
+CLadder (500 causal-inference questions).
 
-**Result:** not for Jev — no question format beat Jev deciding without questions, and at full scale questions
-made its slot decisions measurably worse. But multiple-choice questions significantly improved the weaker
-Kev-0.6B (+7.4 points on slots when Jev answered them). See **[question_findings.md](question_findings.md)**
-for the full write-up.
+**Results:**
+- **Reasoning helps most when the model that reasons also gives the answer** (reasoning-to-readout,
+  arXiv 2610.03935): a 4B model gains +9 points on MuSR and +28 on CLadder over Kev-4B.
+- **Feeding reasoning steps to a decision head helps little.** Kev-4B's own tree of thought gave small,
+  question-type-specific gains (+2.4 on MuSR, +3.8 on CLadder, flat on Persona2Web).
+- **The same tree hurt Jev** (−2.1 on MuSR, −4.0 on CLadder).
+- **Clarification questions:** multiple-choice questions significantly helped Kev-0.6B on Persona2Web, but not
+  Kev-4B or Jev.
+- **Jev in one pass** is the strongest method on MuSR and CLadder.
+
+Start with **[reasoning_findings.md](reasoning_findings.md)** (all benchmarks). Per-benchmark details are in
+[question_findings.md](question_findings.md), [musr/RESULTS.md](musr/RESULTS.md),
+[cladder/RESULTS.md](cladder/RESULTS.md) and [seq_cod/RESULTS.md](seq_cod/RESULTS.md).
 
 ## Layout
 
@@ -20,7 +30,12 @@ for the full write-up.
 | `p2w_qbank_rescore.py` | Re-score saved results with per-slot labels |
 | `p2w_qbank_cache.json` | Frozen slots, candidates, generated questions, and per-slot labels for all 149 tasks |
 | `oracle_cod/` | Oracle experiment: blind hand-written questions and verified answers |
-| `results/` | Full 149-task runs and the 20-task pilots behind the findings |
+| `reasoning_findings.md` | Cross-benchmark findings: reasoning, tree of thought, Jev vs Kev, proposed distillation |
+| `seq_cod/` | Sequential chain of decisions on Persona2Web (program generator, interpreter, tests, results) |
+| `kev_cot/` | Kev-only reasoning on Persona2Web (CoT, decomposition, chain, tree, graph of thought); `gen_modal.py` Modal text generation + `/readout` endpoint; `paired_qbank.py` paired scorer |
+| `musr/` | MuSR: Kev direct, chain / tree of thought / fixed-question controls, reasoning-to-readout |
+| `cladder/` | CLadder: Kev direct, reasoning-to-readout, tree of thought with Kev or Jev deciding |
+| `results/` | Raw results for every run (Persona2Web question runs, Kev-0.6B / Kev-4B reasoning runs, MuSR, CLadder) |
 
 ## Setup
 
@@ -69,3 +84,15 @@ python oracle_cod/run_oracle.py
 # per-question analysis
 python p2w_qbank_analyze.py results/p2w_qbank_full_q.json
 ```
+
+MuSR and CLadder data (not included):
+
+```bash
+hf download TAUR-Lab/MuSR --type dataset --local-dir data/musr_raw
+hf download causal-nlp/CLadder data/full_v1.5_default.csv --type dataset --local-dir data/cladder_raw
+```
+
+Kev-4B was served on Modal with the Kev skill's `kev_modal.py` (L40S, bearer key in `KEV_API_KEY`); text generation
+and readout endpoints come from `kev_cot/gen_modal.py`. Set `KEV_URL`, `GEN_URL`, `TEACHER_URL` and `KEV_API_KEY` to
+your own endpoints. For Jev as the decider set `KEV_URL=https://api.typesafe.ai`, `DECIDER_MODEL=jev-1.14.0` and
+`DECIDER_API_KEY`.

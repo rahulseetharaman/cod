@@ -1,0 +1,12 @@
+{
+ "mode": "chain",
+ "split": "all",
+ "step_writer": "https://<workspace>--kev-backbone-gen.us-east.modal.run (Qwen/Qwen3.5-4B-Base (Kev-4B backbone, adapter off))",
+ "examples": "36 Qwen-9B chains (examples_9b_v2.jsonl), 3 per decision, other personas, same slot type preferred, 5 history lines each",
+ "max_steps": 3,
+ "branching": null,
+ "got_rounds": null,
+ "value": null,
+ "answerer_and_decider": "Kev server https://<workspace>--kev-finetune-api.us-east.modal.run",
+ "written": "2026-11-27 16:30:35"
+}

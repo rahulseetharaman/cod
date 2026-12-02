@@ -1,0 +1,11 @@
+{
+ "mode": "chain",
+ "split": "all",
+ "step_writer": "Qwen/Qwen3-0.6B-Base (Kev-0.6B backbone, adapter off)",
+ "examples": "36 Qwen-9B chains (examples_9b_v2.jsonl), 3 per decision, other personas, same slot type preferred, 5 history lines each",
+ "max_steps": 3,
+ "tot_branching": null,
+ "tot_value": null,
+ "answerer_and_decider": "Kev server http://localhost:8009",
+ "written": "2026-11-26 09:32:52"
+}

@@ -1,0 +1,32 @@
+{
+ "split": "all",
+ "written": "2026-11-25 05:37:06",
+ "schema_version": "seq-cod-v1",
+ "generator_model": "qwen3.5:9b",
+ "generator_base_url": "http://localhost:11434/v1",
+ "generator_thinking": false,
+ "prompt_sha": "cb4b917eebd6",
+ "jev_model": "jev-1.14.0",
+ "decider": "http://localhost:8009",
+ "answerer": "http://localhost:8009",
+ "evidence_k": 15,
+ "noul_thresholds": [
+  0.35,
+  0.65
+ ],
+ "max_steps": 3,
+ "split_rule": "dev = int(sha1(persona), 16) % 3 == 0",
+ "n_decisions": 543,
+ "program_status": {
+  "no_dependency": 526,
+  "invalid": 2,
+  "dependency": 15
+ },
+ "python": "3.12.15",
+ "versions": {
+  "typesafe-sdk": "0.7.5",
+  "openai": "2.54.0",
+  "sentence-transformers": "5.7.0",
+  "numpy": "2.5.4"
+ }
+}

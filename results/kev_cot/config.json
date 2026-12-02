@@ -1,0 +1,8 @@
+{
+ "cot_model": "Qwen/Qwen3-0.6B-Base",
+ "cot_decoding": "greedy",
+ "max_new_tokens": 200,
+ "decider": "Kev server http://localhost:8009",
+ "inputs": "results/sequential_cod_p2w/frozen_inputs.jsonl",
+ "written": "2026-11-25 10:33:50"
+}

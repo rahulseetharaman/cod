@@ -1,0 +1,9 @@
+{
+ "decomposer": "Qwen/Qwen3-0.6B-Base (Kev-0.6B backbone, adapter off)",
+ "decoding": "greedy",
+ "repetition_penalty": 1.15,
+ "max_new_tokens": 160,
+ "max_subquestions": 4,
+ "answerer_and_decider": "Kev server http://localhost:8009",
+ "written": "2026-11-25 10:44:10"
+}

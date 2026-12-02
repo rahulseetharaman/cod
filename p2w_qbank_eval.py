@@ -104,7 +104,8 @@ JEV_MODEL = "jev-1.14.0"   # pinned so pilots stay comparable if the server defa
 def _typesafe_client(base_url: str | None) -> TypeSafeClient:
     """Cloud Jev (pinned model) by default; a local Kev server when a base URL is given."""
     if base_url:   # local server: generous timeout (the SDK default of 10 s fails under load)
-        return TypeSafeClient(api_key=_jev_api_key(), base_url=base_url, timeout=120.0)
+        # KEV_API_KEY: bearer key of a remote Kev endpoint (e.g. Modal); local servers accept any key
+        return TypeSafeClient(api_key=os.environ.get("KEV_API_KEY") or _jev_api_key(), base_url=base_url, timeout=120.0)
     return TypeSafeClient(api_key=_jev_api_key(), model=JEV_MODEL, timeout=60.0)
 
 

@@ -1,0 +1,9 @@
+{
+ "decomposer": "Qwen/Qwen3-0.6B-Base with Qwen-9B decompositions as few-shot examples (3 shots, other personas, same slot type preferred, 5 history lines each)",
+ "decoding": "greedy",
+ "repetition_penalty": null,
+ "max_new_tokens": 320,
+ "max_subquestions": 4,
+ "answerer_and_decider": "Kev server http://localhost:8009",
+ "written": "2026-11-25 13:19:58"
+}
