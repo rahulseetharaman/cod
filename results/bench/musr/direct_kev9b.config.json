@@ -1,0 +1,15 @@
+{
+ "dataset": "musr",
+ "run": "direct_kev9b",
+ "n_sample": 747,
+ "arm": "direct",
+ "decider": "kev9b",
+ "writer": null,
+ "teacher": null,
+ "examples_file": "results/musr/examples_9b.jsonl",
+ "n_examples": 0,
+ "max_steps": 3,
+ "branching": 3,
+ "readout": null,
+ "started": "2026-12-05 10:29:41"
+}

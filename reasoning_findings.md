@@ -96,6 +96,45 @@ decision.
 7. **Jev in one pass beats a 4B model that reasons**, overall on both MuSR (72.2% vs 64.7%) and CLadder (88.8% vs
    84.2%); the 4B reasoner is ahead only on CLadder rungs 1–2.
 
+## Kev-9B, BIG-Bench Hard and CRUXEval (100 questions per dataset; details in [bench/RESULTS.md](bench/RESULTS.md))
+
+| Method | MuSR | CLadder | BBH | CRUXEval | **Pooled (400)** |
+|---|---|---|---|---|---|
+| Qwen3.5-9B thinking → readout | 67.0% | 87.0% | 87.0% | 98.0% | **84.8%** |
+| Qwen3.5-4B thinking → readout | 65.0% | 86.0% | 84.0% | 99.0% | 83.5% |
+| Jev + ToT (Kev-9B backbone writes) | 70.0% | 90.0% | 86.0% | 82.0% | 82.0% |
+| Jev direct | 71.0% | 88.0% | 88.0% | 79.0% | 81.5% |
+| Jev + ToT (Kev-4B backbone writes) | 68.0% | 85.0% | 86.0% | 80.0% | 79.8% |
+| Kev-9B direct | 52.0% | 68.0% | 65.0% | 64.0% | 62.3% |
+| Kev-9B + ToT | 50.0% | 67.0% | 65.0% | 65.0% | 61.8% |
+| Kev-4B + ToT | 52.0% | 66.0% | 64.0% | 57.0% | 59.8% |
+| Kev-4B direct | 52.0% | 61.0% | 64.0% | 56.0% | 58.2% |
+
+- **Tree of thought does not help Kev at either size** (pooled: Kev-4B +1.6, p = 0.54; Kev-9B −0.5, p = 0.89).
+- **A bigger Kev helps a little** (+4.1 pooled, p = 0.08); **reasoning-to-readout helps a lot** (+22 to +25, p < 0.0001),
+  and at 9B it edges past Jev (84.8% vs 81.5%, p = 0.13), mainly on CRUXEval.
+- **Better step writers stop the tree hurting Jev** (9B writer +0.5 vs 4B writer −1.7), but do not help it measurably.
+
+### Why Kev-4B's small tree gains do not transfer to Kev-9B (diagnosis, 400 questions)
+
+Holding each tree's kept steps fixed and swapping who answers them and who decides (`bench/diagnose_tot.py`):
+
+| Steps written by | Answered by | Decided by | Direct → with steps |
+|---|---|---|---|
+| 9B backbone | Kev-4B | Kev-4B | 58.2 → 61.0% (+2.8) |
+| 9B backbone | Kev-9B | Kev-9B | 61.8 → 61.8% (0.0) |
+| 9B backbone | **Jev** | Kev-4B | 58.2 → **67.2% (+9.0, p < 0.001)** |
+| 9B backbone | **Jev** | Kev-9B | 61.8 → **65.8% (+4.0, p = 0.06)** |
+
+- **Not the questions:** Kev-9B's backbone writes steps at least as useful as Kev-4B's.
+- **The step answers are the bottleneck at both sizes:** with Jev answering, the tree becomes a real gain; Kev-9B
+  answers steps no better than Kev-4B (82% vs 81% agreement with Jev) and more confidently, so its wrong step
+  answers cancel its right ones (27 fixed / 27 broken).
+- **Kev-9B has less to fix:** half of the 4B tree's fixes are questions Kev-9B already gets right, and Kev-4B's
+  CLadder gain was mostly correcting its own "no" bias (35% yes vs 52% gold), which Kev-9B does not have. Both
+  deciders react to steps about equally (a step flips the pick 22% vs 25% of the time).
+- **Implication:** improve step answering (distil a stronger answerer into Kev), not step writing.
+
 ## Next experiment (proposed, not run): distilling into Kev
 
 Distilling Jev's intermediate steps so that Kev + tree of thought reaches Jev would be a strong result only if

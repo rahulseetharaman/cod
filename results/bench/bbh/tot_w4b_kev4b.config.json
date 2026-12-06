@@ -1,0 +1,15 @@
+{
+ "dataset": "bbh",
+ "run": "tot_w4b_kev4b",
+ "n_sample": 506,
+ "arm": "tot",
+ "decider": "kev4b",
+ "writer": "4b",
+ "teacher": null,
+ "examples_file": "results/bench/bbh/examples_9b.jsonl",
+ "n_examples": 45,
+ "max_steps": 3,
+ "branching": 3,
+ "readout": null,
+ "started": "2026-12-06 05:17:01"
+}

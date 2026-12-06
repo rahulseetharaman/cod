@@ -1,0 +1,20 @@
+{
+ "dataset": "crux",
+ "run": "readout_q4b",
+ "n_sample": 500,
+ "arm": "readout",
+ "decider": null,
+ "writer": null,
+ "teacher": "q4b",
+ "examples_file": "results/bench/crux/examples_9b.jsonl",
+ "n_examples": 0,
+ "max_steps": 3,
+ "branching": 3,
+ "readout": {
+  "chat": true,
+  "think": true,
+  "n": 2,
+  "max_new_tokens": 1536
+ },
+ "started": "2026-12-06 05:16:57"
+}

@@ -1,0 +1,15 @@
+{
+ "dataset": "musr",
+ "run": "tot_w9b_kev9b",
+ "n_sample": 747,
+ "arm": "tot",
+ "decider": "kev9b",
+ "writer": "9b",
+ "teacher": null,
+ "examples_file": "results/musr/examples_9b.jsonl",
+ "n_examples": 9,
+ "max_steps": 3,
+ "branching": 3,
+ "readout": null,
+ "started": "2026-12-06 05:16:58"
+}

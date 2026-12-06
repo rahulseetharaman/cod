@@ -96,7 +96,7 @@ def parse_chain(text: str) -> list[dict]:
 
 
 def ask_9b(prompt: str) -> str:
-    body = json.dumps({"model": "qwen3.5:9b", "temperature": 0, "reasoning_effort": "none",
+    body = json.dumps({"model": "qwen3.5:9b", "temperature": 0, "reasoning_effort": "none", "max_tokens": 600,
                        "messages": [{"role": "user", "content": prompt}]}).encode()
     req = urllib.request.Request(OLLAMA, data=body, headers={"content-type": "application/json"})
     with urllib.request.urlopen(req, timeout=900) as r:

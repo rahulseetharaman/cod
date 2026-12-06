@@ -2,8 +2,8 @@
 
 Does a decision model (cloud Jev, or the open Kev family) decide better if it first works through intermediate
 steps (clarification questions, chains of decisions, tree of thought), and does it matter who writes and who
-answers them? Tested on Persona2Web (149 personalised web tasks), MuSR (747 narrative reasoning questions) and
-CLadder (500 causal-inference questions).
+answers them? Tested on Persona2Web (149 personalised web tasks), MuSR (747 narrative reasoning questions),
+CLadder (500 causal-inference questions), BIG-Bench Hard (506) and CRUXEval-O (500), with Kev-4B, Kev-9B and Jev.
 
 **Results:**
 - **Reasoning helps most when the model that reasons also gives the answer** (reasoning-to-readout,
@@ -17,7 +17,7 @@ CLadder (500 causal-inference questions).
 
 Start with **[reasoning_findings.md](reasoning_findings.md)** (all benchmarks). Per-benchmark details are in
 [question_findings.md](question_findings.md), [musr/RESULTS.md](musr/RESULTS.md),
-[cladder/RESULTS.md](cladder/RESULTS.md) and [seq_cod/RESULTS.md](seq_cod/RESULTS.md).
+[cladder/RESULTS.md](cladder/RESULTS.md), [bench/RESULTS.md](bench/RESULTS.md) and [seq_cod/RESULTS.md](seq_cod/RESULTS.md).
 
 ## Layout
 
@@ -35,6 +35,7 @@ Start with **[reasoning_findings.md](reasoning_findings.md)** (all benchmarks). 
 | `kev_cot/` | Kev-only reasoning on Persona2Web (CoT, decomposition, chain, tree, graph of thought); `gen_modal.py` Modal text generation + `/readout` endpoint; `paired_qbank.py` paired scorer |
 | `musr/` | MuSR: Kev direct, chain / tree of thought / fixed-question controls, reasoning-to-readout |
 | `cladder/` | CLadder: Kev direct, reasoning-to-readout, tree of thought with Kev or Jev deciding |
+| `bench/` | One grid over MuSR, CLadder, BIG-Bench Hard and CRUXEval-O: Kev-4B / Kev-9B / Jev, direct vs tree of thought vs reasoning readout, full traces (`run_bench.py`), Modal runner (`modal_runner.py`), tree-of-thought diagnosis (`diagnose_tot.py`); results in `bench/RESULTS.md` |
 | `results/` | Raw results for every run (Persona2Web question runs, Kev-0.6B / Kev-4B reasoning runs, MuSR, CLadder) |
 
 ## Setup
@@ -90,6 +91,8 @@ MuSR and CLadder data (not included):
 ```bash
 hf download TAUR-Lab/MuSR --type dataset --local-dir data/musr_raw
 hf download causal-nlp/CLadder data/full_v1.5_default.csv --type dataset --local-dir data/cladder_raw
+hf download cruxeval-org/cruxeval --type dataset --local-dir data/crux_raw
+# BIG-Bench Hard: the bbh/*.json files of github.com/suzgunmirac/BIG-Bench-Hard into data/bbh_raw/
 ```
 
 Kev-4B was served on Modal with the Kev skill's `kev_modal.py` (L40S, bearer key in `KEV_API_KEY`); text generation

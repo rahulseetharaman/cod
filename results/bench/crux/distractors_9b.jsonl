@@ -1,0 +1,524 @@
+{"id": "sample_54", "distractors": ["-1", "0", "2"], "raw": ["-1\n0\n2\n4\nh"]}
+{"id": "sample_608", "distractors": ["{1: 2, 2: 3, 3: 1}", "{1: 3, 2: 1, 3: 2}", "{1: 1, 2: 3, 3: 2}"], "raw": ["{1: 1, 2: 2, 3: 3}\n{1: 1, 2: 2, 3: 3}\n{1: 1, 2: 2, 3: 3}\n{1: 1, 2: 2, 3: 3}\n{1: 1, 2: 2, 3: 3}", "{1: 1, 2: 2, 3: 3}\n{1: 2, 2: 3, 3: 1}\n{1: 3, 2: 1, 3: 2}\n{1: 1, 2: 3, 3: 2}\n{1: 2, 2: 1, 3: 3}"]}
+{"id": "sample_205", "distractors": ["\"fiu##nk#he###wumun##\"", "\"fiu##nk#he###wumu\"", "\"fiu##nk#he###wum\""], "raw": ["\"fiu##nk#he###wumun##\"\n\"fiu##nk#he###wumun\"\n\"fiu##nk#he###wumu\"\n\"fiu##nk#he###wum\"\n\"\""]}
+{"id": "sample_313", "distractors": ["\"urecord=\"", "\"urecord==\"", "\"urecord= \""], "raw": ["\"urecord=\"\n\"urecord\"\n\"urecord==\"\n\"urecord= \"\n\"urecord====\""]}
+{"id": "sample_141", "distractors": ["[1, 1, 1, 3, 1, 1, 1, 1, 1, 1, 1]", "[1, 4, 1, 3, 1, 1, 1, 1, 1, 1, 1]", "[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]"], "raw": ["[1, 1, 1, 3, 1, 1, 1, 1, 1, 1, 1]\n[1, 4, 1, 3, 1, 1, 1, 1, 1, 1, 1]\n[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]\n[1, 2, 1, 3, 1, 1, 1, 1, 1, 1, 1]\n[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]"]}
+{"id": "sample_706", "distractors": ["[\"ab\", \"xy\"]", "[\"ab\"]", "[\"xy\"]"], "raw": ["[\"ab\", \"xy\"]\n[\"xy\", \"ab\"]\n[\"ab\"]\n[\"xy\"]\n[]"]}
+{"id": "sample_447", "distractors": ["\"|a\"", "\"a\"", "\"\\t|a\""], "raw": ["\"|a\"\n\"a\"\n\"\\t|a\"\n\"||a\"\n\"| |a\""]}
+{"id": "sample_56", "distractors": ["False", "None"], "raw": ["True\nFalse\nNone\n0\n1", "True\nFalse\nNone\n0\n1"]}
+{"id": "sample_530", "distractors": ["\"@\"", "\"!?\"", "\"no\""], "raw": ["\"@\"\n\"!?\"\n\"ff\"\n\"no\"\n\"@!?\""]}
+{"id": "sample_563", "distractors": ["0", "4", "6"], "raw": ["0\n2\n4\n6\n8"]}
+{"id": "sample_375", "distractors": ["'zierizam'", "'sierizam'", "'z'"], "raw": ["'zierizam'\n'sierizam'\n'sierizam'\n'z'\n''"]}
+{"id": "sample_459", "distractors": ["{'vzjmc': 'b'}", "{'f': 'vzjmc'}", "{'ae': 'f'}"], "raw": ["{'vzjmc': 'b'}\n{'f': 'vzjmc'}\n{'ae': 'f'}\n{'0': 'ae'}\n{'vzjmc': 'b', 'f': 'vzjmc', 'ae': 'f', '0': 'ae'}"]}
+{"id": "sample_67", "distractors": ["6,8,8", "6,6,8", "8,8,6"], "raw": ["6,8,8\n6,6,8\n8,8,6\n6,8,6\n8,6,8"]}
+{"id": "sample_420", "distractors": ["False", "None"], "raw": ["True\nFalse\nNone\n1\n0", "True\nFalse\nNone\n1\n0"]}
+{"id": "sample_214", "distractors": ["\"present\"", "\"here\"", "\"car\""], "raw": ["\"present\"\n\"here\"\n\"car\"\n\"car%2F\"\n\"present/here/car%2Fwe\""]}
+{"id": "sample_715", "distractors": ["True", "\"True\"", "2"], "raw": ["True\nFalse\n1\n0\n\"True\"", "True\nFalse\n1\n2\n3"]}
+{"id": "sample_786", "distractors": ["'9kefp71'", "'19kefp7'", "'k9efp71'"], "raw": ["'9kefp71'\n'19kefp7'\n'k9efp71'\n'19kef7p'\n''"]}
+{"id": "sample_34", "distractors": ["[2, 7, 7, 6, 8, 4, 5, 21]", "[2, 7, 7, 6, 8, 4, 5, 21, 3]", "[2, 7, 7, 6, 8, 4, 5, 21, 1]"], "raw": ["[2, 7, 7, 6, 8, 4, 5, 21]\n[2, 7, 7, 6, 8, 4, 5, 21, 3]\n[2, 7, 7, 6, 8, 4, 5, 21, 1]\n[2, 7, 7, 6, 8, 4, 5, 21, 3, 1]\n[]"]}
+{"id": "sample_473", "distractors": ["'scedvtvotkwqfn'", "'scedvtvotkwqfqn'", "'scedvtvotkwqfoq'"], "raw": ["'scedvtvotkwqfn'\n'scedvtvotkwqfqn'\n'scedvtvotkwqfoq'\n'scedvtvotkwqfo'\n'scedvtvotkwqf'"]}
+{"id": "sample_791", "distractors": ["\"00\"", "\"8999\"", "\"008999\""], "raw": ["\"00\"\n\"8999\"\n\"008999\"\n\"899900\"\n\"0000\""]}
+{"id": "sample_357", "distractors": ["'wrec'", "'crew'", "'wre'"], "raw": ["'wrec'\n'crew'\n'wre'\n'c'\n''"]}
+{"id": "sample_104", "distractors": ["{'a': 0}", "{}", "{'a': 2}"], "raw": ["{'a': 1}\n{'a': 0}\n{}\n{'a': 2}\n['a']"]}
+{"id": "sample_232", "distractors": ["\"yesss\"", "\"fssnvd\"", "\"yesfss\""], "raw": ["\"yesss\"\n\"fssnvd\"\n\"yesyes\"\n\"yesfss\"\n\"yesnvd\""]}
+{"id": "sample_396", "distractors": ["{1: 1}", "{0: 0}", "{None: None}"], "raw": ["{}\n{1: 1}\n{0: 0}\n{None: None}\n{True: True}"]}
+{"id": "sample_69", "distractors": ["56", "None", "{}"], "raw": ["'Name unknown'\n56\nNone\n{}\n''"]}
+{"id": "sample_536", "distractors": ["3", "0", "1"], "raw": ["3\n5\n0\n1\n2"]}
+{"id": "sample_304", "distractors": ["{'87': 7, '2': 3}", "{'18': 6, '87': 7}", "{'17': 3, '18': 6}"], "raw": ["{'87': 7, '2': 3}\n{'18': 6, '87': 7}\n{'17': 3, '18': 6}\n{'87': 7, '16': 6}\n{'17': 3, '16': 6}"]}
+{"id": "sample_518", "distractors": ["False", "None"], "raw": ["True\nFalse\nNone\n1\n0", "True\nFalse\n1\n0\nNone"]}
+{"id": "sample_615", "distractors": ["-1", "0", "2"], "raw": ["-1\n0\n2\n3\n4"]}
+{"id": "sample_322", "distractors": ["['d', 't', 't', 's', 'lsi']", "['s', 't', 't', 'd', 'lsi']", "['t', 't', 'd', 's', 'lsi']"], "raw": ["['d', 't', 't', 's', 'lsi']\n['lsi', 's', 't', 't', 'd']\n['s', 't', 't', 'd', 'lsi']\n['d', 't', 't', 's', 'lsi']\n['t', 't', 'd', 's', 'lsi']"]}
+{"id": "sample_336", "distractors": ["'234dsfssdfs333324314s'", "\"234dsfssdfs333324314ss\"", "\"234dsfssdfs333324314sss\""], "raw": ["'234dsfssdfs333324314'\n'234dsfssdfs333324314s'\n'234dsfssdfs333324314s'\n'234dsfssdfs333324314s'\n'234dsfssdfs333324314s'", "\"234dsfssdfs333324314\"\n\"234dsfssdfs333324314s\"\n\"234dsfssdfs333324314ss\"\n\"234dsfssdfs333324314sss\"\n\"234dsfssdfs333324314ssss\""]}
+{"id": "sample_793", "distractors": ["6", "8", "9"], "raw": ["6\n8\n9\n10\n12"]}
+{"id": "sample_635", "distractors": ["True", "None"], "raw": ["True\nFalse\nNone\nError\nUndefined", "True\nFalse\nNone\n1\n0"]}
+{"id": "sample_87", "distractors": ["-19312", "-1931", "\"-1931-2\""], "raw": ["-1931-2\n-139-2\n-19312\n-193-2\n-1931", "\"-1931-2\"\n\"1931-2\"\n\"2139-1\"\n\"-19312\"\n\"19312\""]}
+{"id": "sample_474", "distractors": ["\"  #[)[]>[^e> \"", "\"  8  \""], "raw": ["\"  #[)[]>[^e> \"\n\"  8  \"", "\"  #[)[]>[^e> \"\n\"  #[)[]>[^e> \"\n\"  #[)[]>[^e> \"\n\"  #[)[]>[^e> \"\n\"  #[)[]>[^e> \""]}
+{"id": "sample_96", "distractors": ["False", "None"], "raw": ["True\nFalse\nNone\n1\n0", "True\nFalse\nNone\n1\n0"]}
+{"id": "sample_789", "distractors": ["''", "'R'", "'b'"], "raw": ["'bR'\n''\n'R'\n'b'\nNone"]}
+{"id": "sample_579", "distractors": ["\" \"", "\"0\"", "\"1\""], "raw": ["\"\"\n\" \"\n\"0\"\n\"1\"\n\"2\""]}
+{"id": "sample_578", "distractors": ["{'R': 0, 'T': -3, 'F': 6, 'K': 0}", "{'R': 0, 'T': 3, 'F': -6, 'K': 0}", "{'R': 0, 'T': 3, 'F': 6, 'K': 0}"], "raw": ["{'R': 0, 'T': -3, 'F': 6, 'K': 0}\n{'R': 0, 'T': 3, 'F': -6, 'K': 0}\n{'R': 0, 'T': -3, 'F': -6, 'K': 0}\n{'R': 0, 'T': 3, 'F': 6, 'K': 0}\n{'R': 0, 'T': -3, 'F': 6, 'K': 0}"]}
+{"id": "sample_370", "distractors": ["True", "None", "\"False\""], "raw": ["True\nFalse\nNone\n1\n0", "True\nNone\n0\n1\n\"False\""]}
+{"id": "sample_237", "distractors": ["'uzlwaqiaju'", "'uzlwaqiajuu'", "'uzlwaqiaj'"], "raw": ["'uzlwaqiaju'\n'uuzlwaqiaj'\n'uzlwaqiajuu'\n'uzlwaqiaj'\n''"]}
+{"id": "sample_760", "distractors": ["[1, 2, 3, 4]", "[4, 3, 2, 1]", "[1, 3, 2, 4]"], "raw": ["[1, 2, 3, 4]\n[4, 3, 2, 1]\n[1, 3, 2, 4]\n[4, 2, 3, 1]\n[]"]}
+{"id": "sample_552", "distractors": ["{0.76: 2, 3: 5, 6: 5, 9: 5, 12: 5}", "{0.76: 2, 5: [3, 6, 9, 12]}", "{2: 0.76, 3: 5, 6: 5, 9: 5, 12: 5}"], "raw": ["{0.76: 2, 3: 5, 6: 5, 9: 5, 12: 5}\n{2: 0.76, 5: [3, 6, 9, 12]}\n{0.76: 2, 5: [3, 6, 9, 12]}\n{2: 0.76, 3: 5, 6: 5, 9: 5, 12: 5}\n{}"]}
+{"id": "sample_278", "distractors": ["{'0': [], '132': [5, 32]}", "{'0': [5], '132': [5, 32]}", "{'0': [5, 991, 32, 997], '132': [5, 32]}"], "raw": ["{'0': [], '132': [5, 32]}\n{'0': [5], '132': [5, 32]}\n{'0': [5, 991, 32, 997], '132': [5, 32]}\n{'0': [], '132': []}\n{'0': [5, 32], '132': [5, 32]}"]}
+{"id": "sample_658", "distractors": ["[\"swims like a bull\", \"swims like a bull\", \"swims like a bull\", \"swims like a bull\", \"swims like a bull\"]", "[\"swims like a bull\", 2, 'c', True, 5]", "[None, None, None, None, None]"], "raw": ["[\"swims like a bull\", None, None, None, None]\n[\"swims like a bull\", \"swims like a bull\", \"swims like a bull\", \"swims like a bull\", \"swims like a bull\"]\n[\"swims like a bull\", 2, 'c', True, 5]\n[None, None, None, None, None]\n[]"]}
+{"id": "sample_57", "distractors": ["0", "2", "3"], "raw": ["0\n1\n2\n3\n4"]}
+{"id": "sample_52", "distractors": ["\"e i q d \"", "\"e iq d \"", "\"e i q d\""], "raw": ["\"e i q d \"\n\"e iq d \"\n\"e i q d\"\n\"e i q d27\"\n\"seiq7229 d27\""]}
+{"id": "sample_72", "distractors": ["False", "None"], "raw": ["True\nFalse\nNone\n0\n1", "True\nFalse\nNone\n1\n0"]}
+{"id": "sample_352", "distractors": ["-7", "0", "-3"], "raw": ["-5\n-7\n0\n-3\n-1"]}
+{"id": "sample_181", "distractors": ["['32912a23', 7]", "['32912', 5]", "['32912a23', 6]"], "raw": ["['32912a23', 7]\n['3291223', 7]\n['32912', 5]\n['32912a23', 6]\n['3291223', 6]"]}
+{"id": "sample_296", "distractors": ["\"https://www.ekapusta.com/image/url\"", "\"www.ekapusta.com/image/url\"", "\"ekapusta.com/image/url\""], "raw": ["\"https://www.www.ekapusta.com/image/url\"\n\"https://www.ekapusta.com/image/url\"\n\"www.ekapusta.com/image/url\"\n\"ekapusta.com/image/url\"\n\"\""]}
+{"id": "sample_512", "distractors": ["True", "None", "\"True\""], "raw": ["True\nFalse\n1\n0\nNone", "True\nFalse\nNone\n\"True\"\n\"False\""]}
+{"id": "sample_631", "distractors": ["'a'", "''", "\"aaaaaaaaaaaaaaaaaaaaaaa\""], "raw": ["'*'\n'a'\n'*' * 19\n'*' * 8 + 'a' + '*' * 8\n''", "\"aaaaaaaaaaaaaaaaaaaaaaa\"\n\"*aaaaaaaaaaaaaaaaaaaa*\"\n\"aaaaaaaaaaaaaaaaaaaaaa\"\n\"*aaaaaaaaaaaaaaaaaaaaa*\"\n\"aaaaaaaaaaaaaaaaaaaaaa\""]}
+{"id": "sample_94", "distractors": ["{'w': 5, 'wi': 10}", "{'w': 8, 'wi': 10}", "{'w': 5, 'wi': 3}"], "raw": ["{'w': 3, 'wi': 10}\n{'w': 5, 'wi': 10}\n{'w': 8, 'wi': 10}\n{'w': 5, 'wi': 3}\n{}"]}
+{"id": "sample_646", "distractors": ["\"cZyS, cBa\"", "\"SzY, cBa\"", "\"cBa, ,SzY\""], "raw": ["\"cZyS, cBa\"\n\"aBc, ,SzY\"\n\"SzY, cBa\"\n\"cBa, ,SzY\"\n\"aBc, SzY\""]}
+{"id": "sample_622", "distractors": ["'galgu'", "'.galgu'", "', galgu'"], "raw": ["'galgu'\n'.galgu'\n', galgu'\n'galgu,'\n'galgu.'"]}
+{"id": "sample_568", "distractors": ["\"bwmm7h\"", "\"wmbm7h\"", "\"bwm7h\""], "raw": ["\"bwmm7h\"\n\"wmbm7h\"\n\"bwm7h\"\n\"\"\n\"7h\""]}
+{"id": "sample_508", "distractors": [], "raw": ["'ertubwi'\n'ertubwi'\n'ertubwi'\n'ertubwi'\n'ertubwi'", "\"ertubwi\"\n\"ertubwi\"\n\"ertubwi\"\n\"ertubwi\"\n\"ertubwi\""]}
+{"id": "sample_708", "distractors": ["\"jcmfxv\"", "\"jcmfxv \"", "\"jcmfxv   \""], "raw": ["\"jcmfxv\"\n\"jcmfxv \"\n\"jcmfxv   \"\n\"    jcmfxv\"\n\"\""]}
+{"id": "sample_35", "distractors": ["[3]", "[2]", "[4]"], "raw": ["[3]\n[2]\n[4]\n[]\n[1]"]}
+{"id": "sample_349", "distractors": ["{'noeohqhk': 623}", "{1049: 55}", "{}"], "raw": ["{'noeohqhk': 623, 1049: 55}\n{'noeohqhk': 623}\n{1049: 55}\n{}\n{'noeohqhk': 623, 1049: 55, 'noeohqhk': 623}"]}
+{"id": "sample_781", "distractors": ["\"0\"", "\"0m\"", "\"0mo\""], "raw": ["\"0\"\n\"0m\"\n\"0mo\"\n\"0mont\"\n\"0monto\""]}
+{"id": "sample_661", "distractors": ["\"SS\"", "\"ee\"", "\"SS ee\""], "raw": ["\"SS\"\n\"ee\"\n\"SS ee\"\n\"elrts,SS ee\"\n\"\""]}
+{"id": "sample_217", "distractors": ["\"ascii encoded is allowed for this language\"", "\"Str zahrnuje anglo-ameri\u00e6ske vasi piscina and kuca!\"", "None"], "raw": ["\"ascii encoded is allowed for this language\"\n\"more than ASCII\"\n\"Str zahrnuje anglo-ameri\u00e6ske vasi piscina and kuca!\"\nNone\nTraceback (most recent call last):"]}
+{"id": "sample_388", "distractors": ["\"28in\"", "\"_28in\"", "\"2nm\""], "raw": ["\"2nm_28in\"\n\"28in\"\n\"_28in\"\n\"2nm\"\n\"\""]}
+{"id": "sample_517", "distractors": ["'SzHjifnzog'", "'SzHjifnz'", "'SzHjifn'"], "raw": ["'SzHjifnzog'\n'SzHjifnzo'\n'SzHjifnz'\n'SzHjifn'\n''"]}
+{"id": "sample_514", "distractors": ["\"stew corn beans in soup .\"", "\"stew corn and beans in soup .\"", "\"stew---corn-and-beans-in soup-.-\""], "raw": ["\"stew corn beans in soup .\"\n\"stew corn and beans in soup .\"\n\"stew---corn-and-beans-in soup-.-\"\n\"stew corn and beans in soup\"\n\"\""]}
+{"id": "sample_393", "distractors": ["\"---s---a---l---a\"", "\"a---l---a---s\"", "\"s---a---l---a\""], "raw": ["\"---s---a---l---a\"\n\"a---l---a---s\"\n\"s---a---l---a\"\n\"---s---a---l---a---\"\n\"a---l---a---s---\""]}
+{"id": "sample_337", "distractors": ["\"5Ll6\"", "\"5LL6\"", "\"5ll6\""], "raw": ["\"LL\"\n\"5Ll6\"\n\"5LL6\"\n\"5ll6\"\n\"5Ll6\""]}
+{"id": "sample_621", "distractors": ["'\\x80\\x81\\x82\\x83\\x84\\x85\\x86\\x87\\x88\\x89\\x8a\\x8b\\x8c\\x8d\\x8e\\x8f\\x90\\x91\\x92\\x93\\x94\\x95\\x96\\x97\\x98\\x99\\x9a\\x9b\\x9c\\x9d\\x9e\\x9f\\xa0\\xa1\\xa2\\xa3\\xa4\\xa5\\xa6\\xa7\\xa8\\xa9\\xaa\\xab\\xac\\xad\\xae\\xaf\\xb0\\xb1\\xb2\\xb3\\xb4\\xb5\\xb6\\xb7\\xb8\\xb9\\xba\\xbb\\xbc\\xbd\\xbe\\xbf\\xc0\\xc1\\xc2\\xc3\\xc4\\xc5\\xc6\\xc7\\xc8\\xc9\\xca\\xcb\\xcc\\xcd\\xce\\xcf\\xd0\\xd1\\xd2\\xd3\\xd4\\xd5\\xd6\\xd7\\xd8\\xd9\\xda\\xdb\\xdc\\xdd\\xde\\xdf\\xe0\\xe1\\xe2\\xe3\\xe4\\xe5\\xe6\\xe7\\xe8\\xe9\\xea\\xeb\\xec\\xed\\xee\\xef\\xf0\\xf1\\xf2\\xf3\\xf4\\xf5\\xf6\\xf7\\xf8\\xf9\\xfa\\xfb\\xfc\\xfd\\xfe\\xff'", "b'\\xe2\\x80\\x9d\\xe2\\x80\\x9c'", "b'\\x83\\x45\\x56'"], "raw": ["b'13:45:56'\n'\\x80\\x81\\x82\\x83\\x84\\x85\\x86\\x87\\x88\\x89\\x8a\\x8b\\x8c\\x8d\\x8e\\x8f\\x90\\x91\\x92\\x93\\x94\\x95\\x96\\x97\\x98\\x99\\x9a\\x9b\\x9c\\x9d\\x9e\\x9f\\xa0\\xa1\\xa2\\xa3\\xa4\\xa5\\xa6\\xa7\\xa8\\xa9\\xaa\\xab\\xac\\xad\\xae\\xaf\\xb0\\xb1\\xb2\\xb3\\xb4\\xb5\\xb6\\xb7\\xb8\\xb9\\xba\\xbb\\xbc\\xbd\\xbe\\xbf\\xc0\\xc1\\xc2\\xc3\\xc4\\xc5\\xc6\\xc7\\xc8\\xc9\\xca\\xcb\\xcc\\xcd\\xce\\xcf\\xd0\\xd1\\xd2\\xd3\\xd4\\xd5\\xd6\\xd7\\xd8\\xd9\\xda\\xdb\\xdc\\xdd\\xde\\xdf\\xe0\\xe1\\xe2\\xe3\\xe4\\xe5\\xe6\\xe7\\xe8\\xe9\\xea\\xeb\\xec\\xed\\xee\\xef\\xf0\\xf1\\xf2\\xf3\\xf4\\xf5\\xf6\\xf7\\xf8\\xf9\\xfa\\xfb\\xfc\\xfd\\xfe\\xff'\n'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x", "b'\\xe2\\x80\\x9d\\xe2\\x80\\x9c'\nb'\\x83\\x45\\x56'\nb'\\x13\\x45\\x56'\nb'\\xe2\\x80\\x9d\\xe2\\x80\\x9c\\xe2\\x80\\x9d'\nb'\\x83\\x45\\x56\\x83\\x45\\x56'"]}
+{"id": "sample_321", "distractors": ["{'desciduous': 4}", "{'desciduous': 0}", "{}"], "raw": ["{'desciduous': 2}\n{'desciduous': 4}\n{'desciduous': 0}\n{}\n{'desciduous': None}"]}
+{"id": "sample_92", "distractors": ["True", "None", "\"True\""], "raw": ["True\nFalse\nNone\n\"True\"\n\"False\""]}
+{"id": "sample_555", "distractors": ["\"odes\\ncode\\nwell\"", "\"odescodewell\"", "\"odes\\tcode\\twell\""], "raw": ["\"odes  code  well\"\n\"odes\\ncode\\nwell\"\n\"odescodewell\"\n\"odes\\tcode\\twell\"\n\"odes   code   well\""]}
+{"id": "sample_30", "distractors": ["[]", "[\"a\"]", "[\"b\"]"], "raw": ["[\"a\", \"b\", \"c\"]\n[]\n[\"a\"]\n[\"b\"]\n[\"c\"]"]}
+{"id": "sample_136", "distractors": ["\"  a  \"", "\" bc \"", "\"   \""], "raw": ["\"  a  \"\n\" bc \"\n\"   \"\n\" d  \"\n\"ef  \""]}
+{"id": "sample_702", "distractors": ["[0, -5, -4]", "[-4, 0, -5]", "[-5, -4, 0]"], "raw": ["[0, -5, -4]\n[-4, 0, -5]\n[-5, -4, 0]\n[0, -4, -5]\n[-5, 0, -4]"]}
+{"id": "sample_612", "distractors": ["{'a': 42, 'b': 1337, 'c': -1, 'd': 6}", "{'a': 42, 'b': 1337, 'c': -1, 'd': 5, 'e': 0}", "{'a': 42, 'b': 1337, 'c': -1, 'd': 5, 'f': 9}"], "raw": ["{'a': 42, 'b': 1337, 'c': -1, 'd': 5}\n{'a': 42, 'b': 1337, 'c': -1, 'd': 5}\n{'a': 42, 'b': 1337, 'c': -1, 'd': 5}\n{'a': 42, 'b': 1337, 'c': -1, 'd': 5}\n{'a': 42, 'b': 1337, 'c': -1, 'd': 5}", "{'a': 42, 'b': 1337, 'c': -1, 'd': 5}\n{'a': 42, 'b': 1337, 'c': -1, 'd': 6}\n{'a': 42, 'b': 1337, 'c': -1, 'd': 5, 'e': 0}\n{'a': 42, 'b': 1337, 'c': -1, 'd': 5, 'f': 9}\n{'a': 42, 'b': 1337, 'c': -1, 'd': 5, 'g': 8}"]}
+{"id": "sample_263", "distractors": ["[]"], "raw": ["[\"gloss\", \"banana\", \"barn\", \"lawn\"]\n[]\n[\"gloss\", \"banana\", \"barn\", \"lawn\"]\n[\"gloss\", \"banana\", \"barn\", \"lawn\"]\n[\"gloss\", \"banana\", \"barn\", \"lawn\"]", "[\"gloss\", \"banana\", \"barn\", \"lawn\"]\n[\"gloss\", \"banana\", \"barn\", \"lawn\"]\n[\"gloss\", \"banana\", \"barn\", \"lawn\"]\n[\"gloss\", \"banana\", \"barn\", \"lawn\"]\n[\"gloss\", \"banana\", \"barn\", \"lawn\"]"]}
+{"id": "sample_742", "distractors": ["True", "None", "\"True\""], "raw": ["True\nFalse\nNone\n\"True\"\n0"]}
+{"id": "sample_651", "distractors": ["\"e wrestled evil until upperfeat\"", "\"E WRESTLED EVIL UNTIL UPPERFEAT\"", "\"E Wrestled Evil Until Upperfeat\""], "raw": ["\"e wrestled evil until upperfeat\"\n\"E WRESTLED EVIL UNTIL UPPERFEAT\"\n\"E Wrestled Evil Until Upperfeat\"\n\"E wrestled Evil Until Upperfeat\"\n\"E WrestleD Evil Until UpperFeAt\""]}
+{"id": "sample_385", "distractors": ["[0, 2, 1]", "[0, 2, 6]", "[0, 2, 3]"], "raw": ["[0, 2, 1]\n[0, 2, 2]\n[0, 2, 6]\n[0, 2, 3]\n[]"]}
+{"id": "sample_139", "distractors": ["['no']", "[1, 2, 1, 1, 1, 2]", "[1, 2, 1]"], "raw": ["['no']\n[1, 2, 1, 1, 1, 2]\n[1, 2, 1]\n[1, 1, 2]\nNone"]}
+{"id": "sample_492", "distractors": ["\"\"", "\"abkeban\"", "\"abbkebaniuwur\""], "raw": ["\"abbkebaniuwurzvr\"\n\"\"\n\"abkeban\"\n\"abbkebaniuwur\"\n\"abbkebaniuwurzvrm\""]}
+{"id": "sample_345", "distractors": ["('ml', 'mv')", "('m', 'l')", "('m', 'v')"], "raw": ["('mv', 'ml')\n('ml', 'mv')\n('m', 'l')\n('m', 'v')\n('mlmv',)"]}
+{"id": "sample_592", "distractors": ["[11, 3]", "[]", "[None, None]"], "raw": ["[3, 11]\n[11, 3]\n[]\n[None, None]\n[11, 11]"]}
+{"id": "sample_503", "distractors": ["[None]", "[None, None]", "[None, None, None]"], "raw": ["[]\n[None]\n[None, None]\n[None, None, None]\n[None, None, None, None]"]}
+{"id": "sample_176", "distractors": ["\"e text\"", "\"me text\"", "\"ome text\""], "raw": ["\"e text\"\n\"me text\"\n\"ome text\"\n\"\"\n\"some text\""]}
+{"id": "sample_709", "distractors": ["\"a loved\"", "\"love d a\"", "\"d love a\""], "raw": ["\"loved a\"\n\"a loved\"\n\"love d a\"\n\"d love a\"\n\"l o v e d a\""]}
+{"id": "sample_421", "distractors": ["\"\"", "None", "\"ry.\""], "raw": ["\"try.\"\n\"\"\nNone\n\"ry.\"\nError"]}
+{"id": "sample_796", "distractors": ["\"uiyh\"", "\"ni\"", "\"\""], "raw": ["\"uiyh\"\n\"fnuiyh\"\n\"ni\"\n\"\"\n\"fn\""]}
+{"id": "sample_81", "distractors": ["[('bulls', 23), ('white sox', 45)]", "[('bulls', 23), ('White Sox', 45)]", "[('Bulls', 23), ('white sox', 45)]"], "raw": ["[('bulls', 23), ('white sox', 45)]\n[('bulls', 23), ('White Sox', 45)]\n[('Bulls', 23), ('white sox', 45)]\n[('bulls', 23), ('white sox', 45)]\n[]"]}
+{"id": "sample_549", "distractors": ["[[1, 1, 1, 1], [1, 1, 1, 1]]", "[]", "[None]"], "raw": ["[[1, 1, 1, 1]]\n[[1, 1, 1, 1], [1, 1, 1, 1]]\n[]\n[None]\nError: 'list' object is not callable"]}
+{"id": "sample_637", "distractors": ["\"yes\"", "None", "[]"], "raw": ["\"no\"\n\"yes\"\nNone\n[]\n\"\""]}
+{"id": "sample_437", "distractors": ["{'john': None, 'doe': None, 'the': None}", "{}", "None"], "raw": ["{'john': None, 'doe': None, 'the': None}\n{}\nNone\n{'john': {'doe': None}, 'the': None}\n['john', 'doe', 'the']"]}
+{"id": "sample_354", "distractors": ["'R, None!!!'", "'R, '", "'R, None'"], "raw": ["'R, R!!!'\n'R, None!!!'\n'R, '\n'R, None'\n''"]}
+{"id": "sample_371", "distractors": ["-34", "-22", "-10"], "raw": ["-34\n-22\n-10\n-6\n-4"]}
+{"id": "sample_485", "distractors": ["\"avdropj gsd\"", "\"gsd     avdropj\"", "\"gsd    avdropj\""], "raw": ["\"avdropj gsd\"\n\"gsd     avdropj\"\n\"gsd    avdropj\"\n\"gsd   avdropj\"\n\"gsd  avdropj\""]}
+{"id": "sample_521", "distractors": ["[9, 0, 2, 5, 77, 4, 0, 43, 77]", "[77, 43, 0, 4, 77, 5, 2, 0, 9]", "[43, 0, 4, 77, 5, 2, 0, 9, 77]"], "raw": ["[9, 0, 2, 5, 77, 4, 0, 43, 77]\n[77, 43, 0, 4, 77, 5, 2, 0, 9]\n[9, 0, 2, 5, 77, 4, 0, 43, 77]\n[77, 43, 0, 4, 77, 5, 2, 0, 9]\n[9, 0, 2, 5, 77, 4, 0, 43, 77]", "[77, 9, 0, 2, 5, 77, 4, 0, 43]\n[43, 0, 4, 77, 5, 2, 0, 9, 77]\n[0, 9, 0, 2, 5, 77, 4, 0, 43]\n[77, 9, 0, 2, 5, 77, 4, 0, 43]\n[43, 0, 4, 77, 5, 2, 0, 9, 77]"]}
+{"id": "sample_325", "distractors": ["False", "None"], "raw": ["True\nFalse\nNone\nError\nUndefined", "True\nFalse\nNone\n1\n0"]}
+{"id": "sample_151", "distractors": ["\"697 this is the ultimate 0 address to attack\"", "\"697 this is the ultimate . address to attack.\"", "\"697 this is the ultimate 0 address to attack.\""], "raw": ["\"697 this is the ultimate 0 address to attack\"\n\"697 this is the ultimate . address to attack.\"\n\"697 this is the ultimate 0 address to attack.\"\n\"697 this is the ultimate 0 address to attack\"\n\"697 this is the ultimate 0 address to attack\""]}
+{"id": "sample_442", "distractors": ["[2, 4]", "[1, 3]", "[]"], "raw": ["[1, 2, 3, 4]\n[2, 4]\n[1, 3]\n[]\n[1, 2, 3, 4, 5]"]}
+{"id": "sample_466", "distractors": ["\"\\t\\n\\tt\"", "\"h\\n----\"", "\"-----\\t\""], "raw": ["\"-----\"\n\"\\t\\n\\tt\"\n\"h\\n----\"\n\"-----\\t\"\n\"th\\n--\""]}
+{"id": "sample_61", "distractors": ["\"\"", "None", "[]"], "raw": ["\"\"\n\"nada\"\nNone\n[]\n0"]}
+{"id": "sample_392", "distractors": ["None", "\"ALL UPPERCASE\"", "\"HELLO IS IT MY CLASS\""], "raw": ["HELLO IS IT MY CLASS\nhello is it my class\nHello Is It My Class\nALL UPPERCASE\nNone", "\"ALL UPPERCASE\"\n\"HELLO IS IT MY CLASS\"\n\"hello is it my class\"\n\"Hello Is It My Class\"\n\"HELLO IS IT MYCLASS\""]}
+{"id": "sample_353", "distractors": ["3", "2", "1"], "raw": ["4\n3\n2\n1\n-1"]}
+{"id": "sample_500", "distractors": ["'ds'", "'sdj osq wi w'", "'wi w'"], "raw": ["'ds'\n'sdj osq wi w'\n'wi w'\n'osq'\n''"]}
+{"id": "sample_167", "distractors": ["\"aaQWbbQWccQWde\"", "\"aaQWbbQWccQWdeXXXX\"", "\"aaQWbbQWccQWdeQW\""], "raw": ["\"aaQWbbQWccQWde\"\n\"aaQWbbQWccQWde\"\n\"aaQWbbQWccQWde\"\n\"aaQWbbQWccQWde\"\n\"aaQWbbQWccQWde\"", "\"aaQWbbQWccQWde\"\n\"aaQWbbQWccQWdeXXXX\"\n\"aaQWbbQWccQWdeQW\"\n\"aaQWbbQWccQWdeQWQW\"\n\"aaQWbbQWccQWdeQWQWQW\""]}
+{"id": "sample_410", "distractors": ["[1, 1, 3, -1, 1, -2, 6]", "[1, 1, 3, 3, -1, 1, -2, 6]", "[1, 1, 1, 3, -1, 1, -2, 6]"], "raw": ["[1, 1, 3, -1, 1, -2, 6]\n[1, 1, 3, 3, -1, 1, -2, 6]\n[1, 1, 1, 3, -1, 1, -2, 6]\n[1, 1, 1, 1, 3, -1, 1, -2, 6]\n[1, 1, 1, 1, 1, 3, -1, 1, -2, 6]"]}
+{"id": "sample_261", "distractors": ["[[], [12, 516, 5, 214, 51]]", "[12, 516, 5, 214, 51]", "[2, 3, 5], [12, 516, 214, 51]"], "raw": ["[[], [12, 516, 5, 214, 51]]\n[12, 516, 5, 214, 51]\n[2, 3, 5], [12, 516, 214, 51]\n[2, 3], [12, 516, 5, 214, 51]\n[[], []]"]}
+{"id": "sample_769", "distractors": ["\"aKa?rIu\"", "\"AkA?Riu\"", "\"akA?riu\""], "raw": ["\"AKa?RIU\"\n\"aKa?rIu\"\n\"AkA?Riu\"\n\"akA?riu\"\n\"AKa?RIu\""]}
+{"id": "sample_527", "distractors": ["\"!!\"", "\"?!\"", "\"???\""], "raw": ["\"!?\"\n\"!!\"\n\"?!\"\n\"???\"\n\"!?\""]}
+{"id": "sample_413", "distractors": ["'cwcj'", "'bcwc'", "'cwc'"], "raw": ["'cwcj'\n'bcwc'\n'cwc'\n'jcwc'\n'cwcj'"]}
+{"id": "sample_448", "distractors": ["True", "None", "'kG'"], "raw": ["True\nFalse\nNone\n'kG'\n''"]}
+{"id": "sample_787", "distractors": ["'XZD'", "'XzD'", "'xzd'"], "raw": ["'Xzd'\n'XZD'\n'XzD'\n'xzd'\n''"]}
+{"id": "sample_415", "distractors": ["None", "{(8, 5): None}", "{(8, 5): (8, 2)}"], "raw": ["None\n{(8, 5): None}\n{(8, 5): (8, 2)}\n{(8, 5): (5, 3)}\n{8: 5}"]}
+{"id": "sample_431", "distractors": ["[1]", "[1, 2]", "[1, 2, 3]"], "raw": ["[]\n[1]\n[1, 2]\n[1, 2, 3]\nNone"]}
+{"id": "sample_239", "distractors": ["\"t 1cos \"", "\"t 1cos\"", "\"t 1cos \\n\""], "raw": ["\"t 1cos \"\n\"t 1cos\"\n\"t 1cos \\n\"\n\"0 t 1cos \"\n\"\""]}
+{"id": "sample_301", "distractors": ["[0, 6, 2, -1, -2, 0, 0]", "[0, 6, 2, -1, -2, 0, 0, 0, 0]", "[0, 6, 2, -1, -2, 0, 0, 0, 0, 0, 0]"], "raw": ["[0, 6, 2, -1, -2, 0, 0]\n[0, 6, 2, -1, -2, 0, 0, 0, 0]\n[0, 6, 2, -1, -2, 0, 0, 0, 0, 0, 0]\n[0, 6, 2, -1, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0]\n[-2, -2, -1, -1, 2, 2, 6, 6, 0, 0]"]}
+{"id": "sample_382", "distractors": ["\"15 Qltuf 12 Rwrepny\"", "\"12 Rwrepny 15 Qltuf\"", "\"Qltuf 15 Rwrepny 12\""], "raw": ["\"15 Qltuf 12 Rwrepny\"\n\"12 Rwrepny 15 Qltuf\"\n\"Qltuf 15 Rwrepny 12\"\n\"Rwrepny 12 Qltuf 15\"\n\"15 12 Qltuf Rwrepny\""]}
+{"id": "sample_445", "distractors": ["\"Carrot, Banana, And Strawberry\"", "\"Carrot, Banana, + Strawberry\"", "\"Carrot, Banana, And+ Strawberry\""], "raw": ["\"Carrot, Banana, And Strawberry\"\n\"Carrot, Banana, + Strawberry\"\n\"Carrot, Banana, And Strawberry\"\n\"Carrot, Banana, And Strawberry\"\n\"Carrot, Banana, And Strawberry\"", "\"Carrot, Banana, And Strawberry\"\n\"Carrot, Banana, + Strawberry\"\n\"Carrot, Banana, And+ Strawberry\"\n\"Carrot, Banana, And Strawberry+\"\n\"Carrot, Banana, AND Strawberry\""]}
+{"id": "sample_251", "distractors": ["\"+353;Marie;Nelson;Oscar\"", "\"+353 Marie Nelson Oscar\"", "\"+353MarieNelsonOscar\""], "raw": ["\"+353;Marie;Nelson;Oscar\"\n\"+353 Marie Nelson Oscar\"\n\"+353MarieNelsonOscar\"\n\"Marie Nelson Oscar\"\n\"+353;Marie;Nelson;Oscar;+353\""]}
+{"id": "sample_674", "distractors": ["\"\"", "\"q\"", "\"qqq\""], "raw": ["\"qq\"\n\"\"\n\"q\"\n\"q\"\n\"q\"", "\"q\"\n\"\"\n\"qqq\"\n\"x\"\n\"z\""]}
+{"id": "sample_273", "distractors": ["\".TEN\"", "\".TNE\"", "\".NET\""], "raw": ["\".TEN\"\n\".TNE\"\n\".NET\"\n\"TE.N\"\n\".N.TE\""]}
+{"id": "sample_653", "distractors": ["0", "2", "3"], "raw": ["0\n1\n2\n3\n4"]}
+{"id": "sample_295", "distractors": ["['pear']", "[]", "['pear', 'banana']"], "raw": ["['pear']\n[]\n['pear', 'banana']\n['apple', 'pear', 'banana', 'pear', 'orange']\nNone"]}
+{"id": "sample_293", "distractors": ["False", "True", "None"], "raw": ["False\nTrue\nno\nNo\nNone"]}
+{"id": "sample_572", "distractors": ["[None, None, None]", "[]", "[2, 10]"], "raw": ["[2: 10, 3: 1]\n[1: 9, 2: 10, 3: 1]\n[None, None, None]\n[2: 10, 3: 1, 1: None]\n[]", "[2, 10]\n[3, 1]\n[1, 9]\n[2, 10, 3, 1]\n[1, 9, 2, 10, 3, 1]"]}
+{"id": "sample_137", "distractors": ["[3]", "[2]", "[0]"], "raw": ["[3]\n[2]\n[0]\n[]\n[3, 2, 0, 0, 2, 3]"]}
+{"id": "sample_272", "distractors": ["[9, 7, 5, 3, 1, 2, 4, 6, 8, 0]", "[9, 7, 5, 3, 1, 2, 4, 6, 8, 0, 9]", "[9, 7, 5, 3, 1, 2, 4, 6, 8, 0, 9, 7]"], "raw": ["[9, 7, 5, 3, 1, 2, 4, 6, 8, 0]\n[9, 7, 5, 3, 1, 2, 4, 6, 8, 0, 9]\n[9, 7, 5, 3, 1, 2, 4, 6, 8, 0, 9, 7]\n[9, 7, 5, 3, 1, 2, 4, 6, 8, 0, 9, 7, 5]\n[9, 7, 5, 3, 1, 2, 4, 6, 8, 0, 9, 7, 5, 3]"]}
+{"id": "sample_407", "distractors": ["1", "2", "3"], "raw": ["0\n1\n2\n3\n4"]}
+{"id": "sample_45", "distractors": ["0", "1", "3"], "raw": ["0\n1\n2\n3\n4"]}
+{"id": "sample_524", "distractors": ["{1: 0, 2: 1, 3: 2, 4: 3, 5: 4}", "{1: 0, 2: 1, 3: 2, 4: 3, 5: 5}", "{1: 0, 2: 1, 3: 2, 4: 3, 5: 6}"], "raw": ["{1: 0, 2: 1, 3: 2, 4: 3, 5: 4}\n{1: 0, 2: 1, 3: 2, 4: 3, 5: 4}\n{1: 0, 2: 1, 3: 2, 4: 3, 5: 4}\n{1: 0, 2: 1, 3: 2, 4: 3, 5: 4}\n{1: 0, 2: 1, 3: 2, 4: 3, 5: 4}", "{1: 0, 2: 1, 3: 2, 4: 3, 5: 4}\n{1: 0, 2: 1, 3: 2, 4: 3, 5: 5}\n{1: 0, 2: 1, 3: 2, 4: 3, 5: 6}\n{1: 0, 2: 1, 3: 2, 4: 3, 5: 7}\n{1: 0, 2: 1, 3: 2, 4: 3, 5: 8}"]}
+{"id": "sample_89", "distractors": ["'o'", "None", "''"], "raw": ["'o'\n'O'\nNone\n''\n111"]}
+{"id": "sample_629", "distractors": ["'catN'", "'ca'", "'c'"], "raw": ["'catN'\n'cat'\n'ca'\n'c'\n''"]}
+{"id": "sample_783", "distractors": ["1", "2", "3"], "raw": ["0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\n36\n37\n38\n39\n40\n41\n42\n43\n44\n45\n46\n47\n48\n49\n50\n51\n52\n53\n54\n55\n56\n57\n58\n59\n60\n61\n62\n63\n64\n65\n66\n67\n68\n69\n70\n71\n72\n73\n74\n75\n76\n77\n78\n79\n80\n81\n82\n83\n84\n85\n86\n87\n88\n89\n90\n91\n92\n93\n94\n95\n96\n97\n98\n99\n100\n101\n102\n103\n104\n105\n106\n107\n108\n109\n110\n111\n112\n113\n114\n115\n116\n117\n118\n119\n120\n121\n122\n123\n124\n125\n126\n127\n128\n129\n130\n131\n132\n133\n134\n135\n136\n137\n138\n139\n140\n141\n142\n143\n144\n145\n146\n147\n148\n149\n150\n151\n152\n153\n154\n155\n156\n157\n158\n159\n160\n161\n162\n163\n164\n165\n166\n167\n168\n169\n170\n171\n172\n173\n174\n175\n176\n17"]}
+{"id": "sample_180", "distractors": ["[-1, 5, 3, -2, -6, 8, 8]", "[5, 3, -2, -6, 8, 8]", "[3, -2, -6, 8, 8]"], "raw": ["[-1, 5, 3, -2, -6, 8, 8]\n[5, 3, -2, -6, 8, 8]\n[3, -2, -6, 8, 8]\n[-2, -6, 8, 8]\n[]"]}
+{"id": "sample_316", "distractors": ["'| I am your father |'", "'| i|am|your|father |'", "'|i am your father|'"], "raw": ["'| i am your father |'\n'| I am your father |'\n'| i|am|your|father |'\n'|i am your father|'\n'|  i am your father  |'"]}
+{"id": "sample_632", "distractors": ["[0, 0, 1, 4, 5, 7, 25, 63, 87]", "[63, 0, 1, 5, 9, 87, 0, 7, 25, 4]", "[63, 0, 1, 5, 9, 87, 0, 7, 4, 25]"], "raw": ["[0, 0, 1, 4, 5, 7, 25, 63, 87]\n[0, 0, 1, 4, 5, 7, 25, 63, 87]\n[0, 0, 1, 4, 5, 7, 25, 63, 87]\n[0, 0, 1, 4, 5, 7, 25, 63, 87]\n[0, 0, 1, 4, 5, 7, 25, 63, 87]", "[63, 0, 1, 5, 9, 87, 0, 7, 25, 4]\n[63, 0, 1, 5, 9, 87, 0, 7, 4, 25]\n[63, 0, 1, 5, 9, 87, 0, 7, 25, 4]\n[63, 0, 1, 5, 9, 87, 0, 7, 25, 4]\n[63, 0, 1, 5, 9, 87, 0, 7, 25, 4]"]}
+{"id": "sample_238", "distractors": ["None", "83", "9"], "raw": ["[1, 9, 4]\nNone\n83\n9\n[83, 0, 5]"]}
+{"id": "sample_243", "distractors": ["False", "None", "'yes'"], "raw": ["True\nFalse\nNone\n'yes'\n'no'"]}
+{"id": "sample_738", "distractors": ["\"r;r;r;r;r;r;r;r;r\"", "\"x.r;r;r;r;r;r;r;r\"", "\"\""], "raw": ["\"r;r;r;r;r;r;r;r;r\"\n\"x.r;r;r;r;r;r;r;r\"\n\"\"\n\"r;r;r;r;r;r;r;r\"\n\"x.r;x.r;x.r;x.r;x.r;x.r;x.r;x.r;x.r\""]}
+{"id": "sample_668", "distractors": ["'mearllyomfreh'", "'yellomyfriendear'", "'ellomyfriendearh'"], "raw": ["'mearllyomfreh'\n'yellomyfriendear'\n'ellomyfriendearh'\n'ellomyfriendareh'\n'ellomyfriendearh'"]}
+{"id": "sample_270", "distractors": ["None", "0"], "raw": ["{}\nNone\nKeyError\nRuntimeError\nValueError", "None\n{}\n0\nFalse\nNone"]}
+{"id": "sample_576", "distractors": ["['x', -2]", "['x', -2, -1]", "['x', -2, -1, -2]"], "raw": ["['x', -2]\n['x', -2, -1]\n['x', -2, -1, -2]\n['x', -2, -1, -2, -1]\n[-2, -1, -2, -1]"]}
+{"id": "sample_147", "distractors": ["[1, 1, 1, 1]", "[]", "[1]"], "raw": ["[1, 1, 1]\n[1, 1, 1]\n[1, 1, 1]\n[1, 1, 1]\n[1, 1, 1]", "[1, 1, 1]\n[1, 1, 1, 1]\n[]\n[1]\nNone"]}
+{"id": "sample_797", "distractors": ["[('c', 3), ('b', 2), ('a', 1)]", "[('a', 1), ('c', 3), ('b', 2)]", "[('a', 1), ('b', 2)]"], "raw": ["[('a', 1), ('b', 2), ('c', 3)]\n[('c', 3), ('b', 2), ('a', 1)]\n[('a', 1), ('c', 3), ('b', 2)]\n[('a', 1), ('b', 2)]\n[('a': 1, 'b': 2, 'c': 3)]"]}
+{"id": "sample_114", "distractors": ["['a', 'b']", "['a-', '.-.b']", "['a-.-.', 'b']"], "raw": ["['a', 'b']\n['a-', '.-.b']\n['a-.-.', 'b']\n['a', '-.', '.b']\n['a-.-.b', '']"]}
+{"id": "sample_705", "distractors": ["['Somewhere Sydney', 'Somewhere Hong Kong', 'Somewhere Melbourne', 'Somewhere Sao Paolo', 'Somewhere Istanbul']", "['Somewhere Boston']", "['Sydney', 'Hong Kong', 'Melbourne', 'Sao Paolo', 'Istanbul', 'Boston']"], "raw": ["['Somewhere Sydney', 'Somewhere Hong Kong', 'Somewhere Melbourne', 'Somewhere Sao Paolo', 'Somewhere Istanbul']\n['Somewhere Boston']\n[]\n['Sydney', 'Hong Kong', 'Melbourne', 'Sao Paolo', 'Istanbul', 'Boston']\n['Somewhere ', 'Sydney', 'Hong Kong', 'Melbourne', 'Sao Paolo', 'Istanbul', 'Boston']"]}
+{"id": "sample_152", "distractors": ["0", "10", "-1"], "raw": ["20\n0\n10\n-1\n42"]}
+{"id": "sample_283", "distractors": ["'Captain America'", "'Black Panther'", "'Thor'"], "raw": ["'Captain America'\n'Black Panther'\n'Thor'\n'Ant-Man'\n'Iron Man'"]}
+{"id": "sample_230", "distractors": ["\"xoq\"", "\"xoz\"", "\"102x0zoq\""], "raw": ["\"xoq\"\n\"xoz\"\n\"102x0zoq\"\n\"zox\"\n\"\""]}
+{"id": "sample_664", "distractors": ["\"3 5 \"", "\"3 4 5 \"", "\"3:3 4:5 \""], "raw": ["\"3 4 \"\n\"3 5 \"\n\"3 4 5 \"\n\"3:3 4:5 \"\n\"3 4\""]}
+{"id": "sample_377", "distractors": ["\"BYE\\nNO\\nWAY\"", "[\"BYE\", \"NO\", \"WAY\"]", "\"BYE NO WAY\""], "raw": ["\"BYE, NO, WAY\"\n\"BYE\\nNO\\nWAY\"\n[\"BYE\", \"NO\", \"WAY\"]\n\"BYE NO WAY\"\nNone"]}
+{"id": "sample_219", "distractors": ["True", "None", "\"Hello)\""], "raw": ["True\nFalse\nNone\n\"Hello)\"\n1"]}
+{"id": "sample_614", "distractors": ["0", "3", "6"], "raw": ["-1\n0\n3\n6\n9"]}
+{"id": "sample_108", "distractors": ["1", "2", "3"], "raw": ["0\n1\n2\n3\n4"]}
+{"id": "sample_144", "distractors": ["[[]]", "[[0]]", "[[1]]"], "raw": ["[]\n[[]]\n[[0]]\n[[1]]\n[[2]]"]}
+{"id": "sample_109", "distractors": ["[1, 9, 0, 1, 1]", "[1, 0, 9, 1, 1]", "[1, 0, 1, 9, 1]"], "raw": ["[9, 1, 0, 1, 1]\n[1, 9, 0, 1, 1]\n[1, 0, 9, 1, 1]\n[1, 0, 1, 9, 1]\n[1, 0, 1, 1, 9]"]}
+{"id": "sample_29", "distractors": ["-123314", "123314", "-123"], "raw": ["-123+314\n-123314\n123314\n-123\n314"]}
+{"id": "sample_636", "distractors": ["{'3': 'A3', '1': 'A1', '2': 'A2'}", "{}"], "raw": ["{'3': 'A3', '1': 'A1', '2': 'A2'}\n{'1': 'A1', '2': 'A2', '3': 'A3'}\n{'3': 'A3', '2': 'A2', '1': 'A1'}\n{'1': 'A1', '3': 'A3', '2': 'A2'}\n{}", "{'3': 'A3', '1': 'A1', '2': 'A2'}\n{'1': 'A1', '2': 'A2', '3': 'A3'}\n{'2': 'A2', '1': 'A1', '3': 'A3'}\n{'3': 'A3', '2': 'A2', '1': 'A1'}\n{'1': 'A1', '3': 'A3', '2': 'A2'}"]}
+{"id": "sample_129", "distractors": ["[17]", "[20, 17]", "[17, 20]"], "raw": ["[17]\n[20, 17]\n[17, 20]\n[20, 17, 14]\n[]"]}
+{"id": "sample_78", "distractors": ["\"mtywlmwb\"", "\"mtywlmlb\"", "\"mtywl\""], "raw": ["\"mtywlmwb\"\n\"mtywlmlb\"\n\"mtywlmwb\"\n\"mtywlmwb\"\n\"mtywlmwb\"", "\"mtywlmwb\"\n\"mtywl\"\n\"mtywlm\"\n\"mtywlmwb\"\n\"mtywlmwb\""]}
+{"id": "sample_107", "distractors": ["\"UA6Hajq\"", "\"ua6hajq\"", "False"], "raw": ["\"UA6HAJQ\"\n\"UA6Hajq\"\n\"ua6hajq\"\nFalse\nNone"]}
+{"id": "sample_381", "distractors": ["'19'", "'00000'", "'19000'"], "raw": ["'00019'\n'19'\n'00000'\n'19000'\n'00190'"]}
+{"id": "sample_128", "distractors": ["\"Maomhmt\"", "\"Mammoth\"", "\"mammoth\""], "raw": ["\"Maomhmt\"\n\"Mammoth\"\n\"mammoth\"\n\"MaomHmT\"\n\"\""]}
+{"id": "sample_160", "distractors": ["{1: 47698}", "{}", "None"], "raw": ["{1: 47698}\n{}\nNone\n[1: 47698]\n{1: 32849}"]}
+{"id": "sample_699", "distractors": ["['some', '1']", "['', 'some']", "['1', '']"], "raw": ["['1', 'some']\n['some', '1']\n['', 'some']\n['1', '']\n['some', '']"]}
+{"id": "sample_765", "distractors": ["4", "0", "1"], "raw": ["3\n4\n0\n1\n2"]}
+{"id": "sample_417", "distractors": ["[7, 8, 2]", "[2, 8, 7]", "[8, 2, 8, 7]"], "raw": ["[7, 8, 2]\n[8, 2, 8]\n[2, 8, 7]\n[8, 2, 8, 7]\n[7, 8, 2, 8]"]}
+{"id": "sample_584", "distractors": ["\"005123807309875480094949830\"", "\"51238073098754800949498300\"", "\"00000000000000000000\""], "raw": ["\"5123807309875480094949830\"\n\"005123807309875480094949830\"\n\"51238073098754800949498300\"\n\"00000000000000000000\"\n\"512380730987548009494983000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"]}
+{"id": "sample_733", "distractors": ["''", "'nn'", "'n '"], "raw": ["'n'\n''\n'nn'\n'n '\n' n'"]}
+{"id": "sample_315", "distractors": ["\"czyw,\"", "\"czywz,\"", "\"czyw,z\""], "raw": ["\"czyw,\"\n\"czywz\"\n\"czyw,\"\n\"czyw,\"\n\"czyw,\"", "\"czyw,\"\n\"czywz,\"\n\"czyw,z\"\n\"czyw,,\"\n\"czywz\""]}
+{"id": "sample_368", "distractors": ["\"004327 4327 4327 4327 4327 4327\"", "\"4327 4327 4327 4327 4327 4327\"", "\"004327 004327 004327 004327 004327 004327\""], "raw": ["\"004327 4327 4327 4327 4327 4327\"\n\"4327 4327 4327 4327 4327 4327\"\n\"004327 004327 004327 004327 004327 004327\"\n\"4327 004327 4327 4327 4327 4327\"\n\"004327 4327 004327 4327 4327 4327\""]}
+{"id": "sample_6", "distractors": ["[('11', 52), ('65', 34)]", "[('a', 12), ('4', 52)]", "[('11', 52), ('a', 12)]"], "raw": ["[('11', 52), ('65', 34)]\n[('a', 12), ('4', 52)]\n[('11', 52), ('a', 12)]\n[]\n[('11', 52), ('65', 34), ('a', 12), ('4', 52), ('74', 31)]"]}
+{"id": "sample_605", "distractors": ["None", "[2, 5, 1, 7, 9, 3]", "[]"], "raw": ["quack\nNone\n[2, 5, 1, 7, 9, 3]\n[]\nError"]}
+{"id": "sample_124", "distractors": ["'i like you '", "'i like you\\n'", "''"], "raw": ["'i like you'\n'i like you '\n'i like you\\n'\n''\nNone"]}
+{"id": "sample_339", "distractors": ["0", "-1", "3"], "raw": ["2\n0\n-1\n3\n4"]}
+{"id": "sample_11", "distractors": ["{'foo': 'bar'}", "['foo', 'bar']", "{'foo': ['bar'], 'bar': ['foo']}"], "raw": ["{'foo': ['bar']}\n{'foo': 'bar'}\n['foo', 'bar']\n{'foo': ['bar'], 'bar': ['foo']}\nNone"]}
+{"id": "sample_403", "distractors": ["3", "4", "1"], "raw": ["2\n3\n4\n1\n0"]}
+{"id": "sample_657", "distractors": ["\"DJHASGHASGDHA\"", "\"no\"", "None"], "raw": ["\"DJHASGHASGDHA\"\n\"no\"\n\"Djhasghasgdha\"\nNone\n\"\""]}
+{"id": "sample_426", "distractors": ["[1, 2, 3, 8, 8]", "[1, 2, 3, 8, 9]", "[1, 2, 3, 4, 5, 6, 7, 8]"], "raw": ["[1, 2, 3, 8]\n[1, 2, 3, 8, 8]\n[1, 2, 3, 8, 9]\n[1, 2, 3, 4, 5, 6, 7, 8]\n[]"]}
+{"id": "sample_768", "distractors": ["\"bab\"", "\"baba\"", "\"abba\""], "raw": ["\"bab\"\n\"baba\"\n\"abba\"\n\"bababba\"\n\"None\""]}
+{"id": "sample_116", "distractors": ["None"], "raw": ["{}\nNone\nKeyError\nRuntimeError\nValueError", "{}\nNone\nError\nKeyError\nRuntimeError"]}
+{"id": "sample_751", "distractors": ["\"WWWWHHHTTTPP\"", "\"WWWWHHHTTTpP\"", "\"wwwwhhhtttPP\""], "raw": ["\"WWWWHHHTTTPP\"\n\"wwwwhhhtttpp\"\n\"WWWWHHHTTTpP\"\n\"wwwwhhhtttPP\"\n\"WWWWHHHTTTpp\""]}
+{"id": "sample_732", "distractors": ["{'u': 10, 'v': 5, 'b': 7, 'w': 3, 'x': 3}", "{'u': 9, 'v': 4, 'b': 6, 'w': 2, 'x': 2}", "{'u': 10, 'v': 2, 'b': 3, 'w': 1, 'x': 2}"], "raw": ["{'u': 10, 'v': 2, 'b': 3, 'w': 1, 'x': 1}\n{'u': 10, 'v': 5, 'b': 7, 'w': 3, 'x': 3}\n{'u': 9, 'v': 4, 'b': 6, 'w': 2, 'x': 2}\n{'u': 10, 'v': 2, 'b': 3, 'w': 1, 'x': 2}\n{'u': 10, 'v': 2, 'b': 3, 'w': 1, 'x': 1}"]}
+{"id": "sample_794", "distractors": ["\"normal chars qwet42\"", "\"\"", "\"\\\"\\\\%$ normal chars $%~ qwet42'\""], "raw": ["\"normal chars qwet42\"\n\"normalcharsqwet42\"\n\"normal chars qwet42\"\n\"\"\n\"\\\"\\\\%$ normal chars $%~ qwet42'\""]}
+{"id": "sample_236", "distractors": ["['ac8']", "'ac8qk6'", "'ac8ac8'"], "raw": ["['ac8']\n'ac8qk6'\n'ac8ac8'\n'ac89wg'\n['ac8', 'qk6', '9wg']"]}
+{"id": "sample_48", "distractors": ["\"[]\"", "\"[[]]\"", "\"None\""], "raw": ["\"\"\n\"[]\"\n\"[[]]\"\n\"None\"\n\"Error\""]}
+{"id": "sample_210", "distractors": ["47", "48", "49"], "raw": ["46\n47\n48\n49\n50"]}
+{"id": "sample_486", "distractors": ["{1: 1, 2: 2, 3: 3}", "{1: 1, 2: 6, 3: 9}", "{1: 1, 2: 4, 3: 6}"], "raw": ["{1: 1, 2: 4, 3: 9}\n{1: 1, 2: 2, 3: 3}\n{1: 1, 2: 6, 3: 9}\n{1: 1, 2: 4, 3: 6}\n{1: 1, 2: 8, 3: 27}"]}
+{"id": "sample_211", "distractors": ["3", "4", "5"], "raw": ["3\n4\n5\n6\n7"]}
+{"id": "sample_291", "distractors": ["{'a': 2}", "{}", "{'a': []}"], "raw": ["{'a': [2]}\n{'a': 2}\n{}\n{'a': []}\n{'a': ['a']}"]}
+{"id": "sample_395", "distractors": ["2", "-1", "1"], "raw": ["2\n-1\n0\n1\n3"]}
+{"id": "sample_99", "distractors": ["['aa+++', 'bb']", "['aa++', 'b', 'bb']", "['aa', '+', '+', 'bb']"], "raw": ["['aa+++', 'bb']\n['aa++', 'b', 'bb']\n['aa', '+', '+', 'bb']\n['aa+++bb']\n[]"]}
+{"id": "sample_361", "distractors": ["2", "0", "3"], "raw": ["2\n1\n0\n3\n4"]}
+{"id": "sample_314", "distractors": ["\"-90 244, 105\"", "\"105, -90 244\"", "\"244, 105, -90 0\""], "raw": ["\"-90 244, 105\"\n\"105, -90 244\"\n\"244, 105, -90 0\"\n\", 244, 105, -90 0\"\n\"-90 244, 105 0\""]}
+{"id": "sample_159", "distractors": ["\"tRiGm\"", "\"rTiGm\"", "\"rtIGM\""], "raw": ["\"tRiGm\"\n\"rTiGm\"\n\"rtIGM\"\n\"RTigM\"\n\"rTIGm\""]}
+{"id": "sample_182", "distractors": ["['a', 'b']", "[('b', 1), ('a', 2)]", "{'a': 2, 'b': 1}"], "raw": ["['a', 'b']\n[('a', 2), ('b', 1)]\n[('b', 1), ('a', 2)]\n{'a': 2, 'b': 1}\n[]"]}
+{"id": "sample_356", "distractors": ["[1, 2]", "[1, 2, 1, 2]", "[2, 1, 2, 1]"], "raw": ["[1, 2]\n[2, 1]\n[1, 2, 1, 2]\n[2, 1, 2, 1]\n[]"]}
+{"id": "sample_260", "distractors": ["[1, 2, 3, 4, 5, 6]", "[1, 2, 3, 6, 5, 4]", "[1, 2, 3, 4, 5, 7]"], "raw": ["[1, 2, 3, 4, 5, 6]\n[1, 2, 3, 4, 6, 5]\n[1, 2, 3, 6, 5, 4]\n[1, 2, 3, 4, 5, 7]\n[1, 2, 3, 4, 6, 7]"]}
+{"id": "sample_543", "distractors": ["\".,,,,,. \u0645\u0646\u0628\u062a\"", "\". ,,,, . \u0645\u0646\u0628\u062a\"", "\"! ,,,, . \u0645\u0646\u0628\u062a\""], "raw": ["\".,,,,,. \u0645\u0646\u0628\u062a\"\n\". ,,,, . \u0645\u0646\u0628\u062a\"\n\"! ,,,, . \u0645\u0646\u0628\u062a\"\n\"? ,,,, . \u0645\u0646\u0628\u062a\"\n\",,,,,. \u0645\u0646\u0628\u062a\""]}
+{"id": "sample_86", "distractors": ["['drcr']", "['dr2c']", "['sdfs']"], "raw": ["['drcr']\n['dr2c']\n['sdfs']\n['2e']\n['QWERTY']"]}
+{"id": "sample_528", "distractors": ["-1", "0", "1"], "raw": ["-1\n0\n1\n2\n3"]}
+{"id": "sample_529", "distractors": ["[1, 2]", "[1, 3]", "[2, 3]"], "raw": ["[1, 2, 3]\n[1, 2]\n[1, 3]\n[2, 3]\n[]"]}
+{"id": "sample_753", "distractors": ["{0: 1}", "{}", "{0: 0}"], "raw": ["{0: 5}\n{0: 1}\n{}\n{0: 0}\n{1: 1}"]}
+{"id": "sample_687", "distractors": ["\"rjug:nzufe\"", "\"rj:ugnzufe\"", "\"rjug:nzuf:e\""], "raw": ["\"rjug:nzufe\"\n\"rj:ugnzufe\"\n\"rjug:nzuf:e\"\n\"rjug:nzufE\"\n\"rjug:nzufE:rjug nzufE\""]}
+{"id": "sample_531", "distractors": ["\"Ibaskdjgblw asdl \"", "\"Ibaskdjgblw asd\"", "\"Ibaskdjgblw\""], "raw": ["\"Ibaskdjgblw asdl \"\n\"Ibaskdjgblw asd\"\n\"Ibaskdjgblw\"\n\"Ibaskdjgblw a\"\n\"Ibaskdjgblw as\""]}
+{"id": "sample_292", "distractors": ["\"*****3****\"", "\"5**********\"", "\"*******2***\""], "raw": ["*5**********\n5**********\n5f83u23saa\n5*f8*u2*s*a*a\n5f83u23saa*", "\"*****3****\"\n\"5**********\"\n\"*******2***\"\n\"5*8*3*2*aa\"\n\"5f83u23saa\""]}
+{"id": "sample_665", "distractors": ["\"ACBCEd\"", "\"ACBCED\"", "\"ACBCeD\""], "raw": ["\"ACBCEd\"\n\"ACBCED\"\n\"ACBCeD\"\n\"acbcEd\"\n\"AcBcEd\""]}
+{"id": "sample_28", "distractors": ["False", "None"], "raw": ["True\nFalse\nNone\nError\nUndefined", "True\nFalse\nNone\n1\n0"]}
+{"id": "sample_558", "distractors": ["True", "None", "\"Error\""], "raw": ["True\nFalse\nNone\nError\nUndefined", "True\nFalse\nNone\n\"Error\"\n[3, 1, 2, 1, 4]"]}
+{"id": "sample_276", "distractors": ["[]", "None", "1"], "raw": ["[]\n[0]\nNone\nError\n<list_iterator object at 0x...>", "[0]\n[]\nNone\n1\n2"]}
+{"id": "sample_233", "distractors": ["[3, 2, 1]", "[2, 3, 1]", "[1, 3, 2]"], "raw": ["[1, 2, 3]\n[3, 2, 1]\n[2, 3, 1]\n[1, 3, 2]\n[3, 1, 2]"]}
+{"id": "sample_200", "distractors": ["\"houseajao mt\"", "\"houseaomtj\"", "\"houseajamot\""], "raw": ["\"houseajao mt\"\n\"houseaomtj\"\n\"houseajamot\"\n\"housemtoaj\"\n\"house\""]}
+{"id": "sample_49", "distractors": ["816", "8", "1"], "raw": ["816\n8\n1\n6\n81"]}
+{"id": "sample_88", "distractors": ["\"hel\"", "\"helo\"", "\"hell\""], "raw": ["\"hello\"\n\"hel\"\n\"helo\"\n\"hell\"\n\"\""]}
+{"id": "sample_166", "distractors": ["{'': {}}", "{None: {}}", "{0: {}}"], "raw": ["{}\n{'': {}}\n{None: {}}\n{0: {}}\n{1: {}}"]}
+{"id": "sample_140", "distractors": ["\"Hi\"", "\"there\"", "\"\""], "raw": ["\"Hi\"\n\"Hey\"\n\"there\"\n\"\"\nNone"]}
+{"id": "sample_681", "distractors": ["[1, 5, 8, 2, 0, 3, 7]", "[1, 5, 7, 8, 2, 0, 3]", "[1, 5, 8, 2, 7, 0, 3]"], "raw": ["[1, 5, 8, 2, 0, 3, 7]\n[1, 5, 7, 8, 2, 0, 3]\n[1, 5, 8, 2, 7, 0, 3]\n[1, 5, 8, 2, 0, 7, 3]\n[1, 5, 8, 2, 0, 3, 7]"]}
+{"id": "sample_26", "distractors": ["1", "None", "0"], "raw": ["1\nerror\n.\nNone\n0"]}
+{"id": "sample_484", "distractors": ["['182', '32', 'r6', 'r5', 'gre', '', 'f', 'f1q', '-2']", "[182, 32, 'r6', 'r5', 'gre', '', 'f', 'f1q', '-2']", "['182', 32, 'r6', 'r5', 'gre', '', 'f', 'f1q', '-2']"], "raw": ["['182', '32', 'r6', 'r5', 'gre', '', 'f', 'f1q', '-2']\n[182, 32, 'r6', 'r5', 'gre', '', 'f', 'f1q', '-2']\n['182', 32, 'r6', 'r5', 'gre', '', 'f', 'f1q', '-2']\n[182, 32, 6, 5, 'reg', '', 'f', 'f1q', -2]\n['182', 32, 6, 5, 'reg', '', 'f', 'f1q', -2]"]}
+{"id": "sample_570", "distractors": ["[1, 2]", "[1, 3, 2]", "[1, 2, 2]"], "raw": ["[1, 2]\n[1, 3, 2]\n[1, 2, 2]\n[0, 2]\n[1, 2, 2]"]}
+{"id": "sample_158", "distractors": ["[3, 6, 4, -2, 5]", "[6, 4, -2]", "[]"], "raw": ["[3, 6, 4, -2, 5]\n[6, 4, -2]\n[]\n[3, 6, 4, -2, 5, 6, 4, -2]\n[6, 4, -2, 6, 4, -2]"]}
+{"id": "sample_535", "distractors": ["True", "None", "\"Error\""], "raw": ["True\nFalse\nNone\nError\nUndefined", "True\nFalse\nNone\n\"Error\"\n1"]}
+{"id": "sample_519", "distractors": ["{}", "{'luck': 42}", "None"], "raw": ["{1: False, 2: 0}\n{}\n{'luck': 42}\nNone\n[1, 2]"]}
+{"id": "sample_8", "distractors": ["'UPPER'", "'CHCCRE'", "b'CHCCRE'"], "raw": ["'UppEr'\n'UPPER'\n'CHCCRE'\nb'CHCCRE'\n'chccre'"]}
+{"id": "sample_5", "distractors": ["(0, 'axSxWexxEqTxQdCMMGpqur')", "(2, 'axSxWexxEqTxQdCMMGpqur')", "(1, 'axSxWexxEqTxQdCMMGpqur')"], "raw": ["(0, 'axSxWexxEqTxQdCMMGpqur')\n(2, 'axSxWexxEqTxQdCMMGpqur')\n(1, 'axSxWexxEqTxQdCMMGpqur')\n(3, 'axSxWexxEqTxQdCMMGpqur')\n(0, 'DSUWeqExTQdCMGpqur')"]}
+{"id": "sample_307", "distractors": ["'p|xcz|n|y|f'", "'p|x|c|z|n|y|f'", "'pxcznyf'"], "raw": ["'p|xcz|n|y|f'\n'p|x|c|z|n|y|f'\n'pxcznyf'\n'p|xcznyf'\n'|pxcznyf'"]}
+{"id": "sample_595", "distractors": ["\"Jdmstudentamxupuihbuztn\"", "\"Qdhstudentamxupuihbuztnjdm\"", "\"qdhstudentamxupuihbuztn\""], "raw": ["\"Qdhstudentamxupuihbuztn\"\n\"Jdmstudentamxupuihbuztn\"\n\"Qdhstudentamxupuihbuztnjdm\"\n\"Jdmstudentamxupuihbuztn\"\n\"qdhstudentamxupuihbuztn\""]}
+{"id": "sample_780", "distractors": ["\"2 5\"", "\"2 3 5\"", "\"2 4 5 89\""], "raw": ["\"2 5\"\n\"2 3 5\"\n\"2 4 5 89\"\n\"2 3 4 5 89\"\n\"\""]}
+{"id": "sample_25", "distractors": ["{\"l\": 1, \"x:\": 3}", "{\"t\": 2, \"x:\": 3}", "{\"l\": 1, \"t\": 2, \"x:\": 3}"], "raw": ["{\"l\": 1, \"t\": 2}\n{\"l\": 1, \"x:\": 3}\n{\"t\": 2, \"x:\": 3}\n{\"l\": 1, \"t\": 2, \"x:\": 3}\n{}"]}
+{"id": "sample_750", "distractors": ["''", "None", "'hb d'"], "raw": ["'hbd'\n''\nNone\n'hb d'\n'hello'"]}
+{"id": "sample_117", "distractors": ["0", "1", "2"], "raw": ["-1\n0\n1\n2\n3"]}
+{"id": "sample_471", "distractors": ["0", "4", "6"], "raw": ["-1\n0\n4\n6\n7"]}
+{"id": "sample_463", "distractors": ["{-1: -1, 5: 5, 3: 6, -4: -4}", "{5: 5, 3: 6, -4: -4}", "{}"], "raw": ["{-1: -1, 5: 5, 3: 6, -4: -4}\n{5: 5, 3: 6, -4: -4}\n{}\n{-1: -1, 3: 6}\n{5: 5, 3: 6}"]}
+{"id": "sample_156", "distractors": ["'tqzymc'", "'tqzymcc'", "'tqzymccc'"], "raw": ["'tqzym'\n'tqzymc'\n'tqzymcc'\n'tqzymccc'\n'tqzymcccc'"]}
+{"id": "sample_511", "distractors": ["{'ct': 'cx', 'c': '', 'ca': 'cx'}", "{'ct': '', 'c': 'cx', 'ca': 'cx'}", "{'ct': 'cx', 'c': 'cx', 'ca': 'cx'}"], "raw": ["{'ct': '', 'c': '', 'ca': 'cx'}\n{'ct': 'cx', 'c': '', 'ca': 'cx'}\n{'ct': '', 'c': 'cx', 'ca': 'cx'}\n{'ct': 'cx', 'c': 'cx', 'ca': 'cx'}\n{'ct': '', 'c': '', 'ca': ''}"]}
+{"id": "sample_470", "distractors": ["['A', 'C', 'E']", "['B', 'D', 'F']", "[]"], "raw": ["['B', 'D']\n['A', 'C', 'E']\n['B', 'D', 'F']\n[]\n['A', 'B', 'C', 'D', 'E']"]}
+{"id": "sample_673", "distractors": ["\"ca\"", "\"CA\"", "\"C\""], "raw": ["\"cA\"\n\"ca\"\n\"CA\"\n\"C\"\n\"a\""]}
+{"id": "sample_90", "distractors": ["[[1, 2, 3], [1, 2, 3], [1, 2, 3]]", "[[], [], []]"], "raw": ["[[1, 2, 3], [], [1, 2, 3]]\n[[1, 2, 3], [1, 2, 3], [1, 2, 3]]\n[[], [], []]\n[[1, 2, 3], [1, 2, 3], [1, 2, 3]]\n[[1, 2, 3], [1, 2, 3], [1, 2, 3]]", "[[1, 2, 3], [1, 2, 3], [1, 2, 3]]\n[[], [], []]\n[[1, 2, 3], [1, 2, 3], [1, 2, 3]]\n[[1, 2, 3], [1, 2, 3], [1, 2, 3]]\n[[1, 2, 3], [], [1, 2, 3]]"]}
+{"id": "sample_38", "distractors": ["\"1Oe-Errbzz-Bmm\"", "\"1oe-errbzz-bmm\"", "\"1OE-ERRBZZ-BMM\""], "raw": ["\"1Oe-Errbzz-Bmm\"\n\"1oe-errbzz-bmm\"\n\"1OE-ERRBZZ-BMM\"\n\"1oE-errbzz-bmm\"\n\"1Oe-ErRbZz-BmM\""]}
+{"id": "sample_178", "distractors": ["[0, 0, 1, 2, 2, 2, 2]", "[1, 2, 2, 2, 2]", "[]"], "raw": ["[2, 2, 2]\n[0, 0, 1, 2, 2, 2, 2]\n[1, 2, 2, 2, 2]\n[]\n[2, 2, 2, 2]"]}
+{"id": "sample_412", "distractors": ["4", "5", "6"], "raw": ["4\n5\n6\n7\n8"]}
+{"id": "sample_449", "distractors": ["False", "None", "\"True\""], "raw": ["True\nFalse\nNone\nError\nUndefined", "True\nFalse\nNone\n\"True\"\n0"]}
+{"id": "sample_363", "distractors": ["[1, 1]", "[1, 1, 1]", "[]"], "raw": ["[1]\n[1, 1]\n[1, 1, 1]\n[]\n[1, 1, 1, 1]"]}
+{"id": "sample_499", "distractors": ["'.......magazine.......'", "'magazine...............'", "'...............magazine'"], "raw": ["'.......magazine.......'\n'magazine...............'\n'...............magazine'\n'magazine................'\n'.magazine..............'"]}
+{"id": "sample_221", "distractors": ["\"24fc5.bpxa.\"", "\"24fc5.bpxa\"", "\"bpxa.24fc5\""], "raw": ["\"24fc5.bpxa.\"\n\".bpxa24fc5\"\n\"24fc5.bpxa\"\n\"bpxa.24fc5\"\n\"24fc5.bpxa.\""]}
+{"id": "sample_735", "distractors": ["'A(bB)'", "'a(bB)'", "'(A(bB))'"], "raw": ["'A(bB)'\n'a(bB)'\n'(A(bB))'\n'A(B)'\n''"]}
+{"id": "sample_125", "distractors": ["\"Leap and the net will appear!123\"", "\"Leap and the net will appear!123!123\"", "\"Leap and the net will appear!123!\""], "raw": ["\"Leap and the net will appear!123\"\n\"Leap and the net will appear!123!123\"\n\"Leap and the net will appear!123!\"\n\"Leap and the net will appear!123!123!123\"\n\"Leap and the net will appear!123!123!123!123\""]}
+{"id": "sample_423", "distractors": ["[4, 2, 5, 1, 3]", "[4, 2, 5, 1, 3, 6]", "[]"], "raw": ["[4, 2, 5, 1, 3]\n[4, 2, 5, 1, 3, 6]\n[4, 2, 5, 1, 3, 2]\n[]\n[4, 2, 5, 1, 3, 2, 6]"]}
+{"id": "sample_598", "distractors": ["'abc'", "'a'", "'b'"], "raw": ["'abc'\n'a'\n'b'\n'c'\n''"]}
+{"id": "sample_123", "distractors": ["[1, 2, 3, 5, 6, 6, 8]", "[1, 2, 3, 5, 8, 6]", "[1, 2, 3, 5, 6, 5, 8]"], "raw": ["[1, 2, 3, 5, 6, 8]\n[1, 2, 3, 5, 6, 6, 8]\n[1, 2, 3, 5, 8, 6]\n[1, 2, 3, 5, 6, 5, 8]\n[1, 2, 3, 5, 8, 5, 6]"]}
+{"id": "sample_491", "distractors": ["[4, 8, 8, 5, 5, 5, 5, 5]", "[4, 8, 8, 5, 5, 5, 5, 5, 5, 5]", "[4, 8, 8, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]"], "raw": ["[4, 8, 8, 5, 5, 5, 5, 5]\n[4, 8, 8, 5, 5, 5, 5, 5, 5, 5]\n[4, 8, 8, 5, 5, 5, 5, 5, 5, 5, 5, 5]\n[4, 8, 8, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]\n[4, 8, 8, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]"]}
+{"id": "sample_685", "distractors": ["3", "-1", "0"], "raw": ["3\n-1\n0\n4\n-2"]}
+{"id": "sample_571", "distractors": ["\"ab\"", "\"a    b\"", "\"a\\tb\""], "raw": ["\"ab\"\n\"a    b\"\n\"a\\tb\"\n\"a   b\"\n\"a     b\""]}
+{"id": "sample_401", "distractors": ["''", "None", "'example'"], "raw": ["'mathematics'\n''\nNone\n'example'\n'mathematicsexample'"]}
+{"id": "sample_146", "distractors": ["[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]", "[]", "[5]"], "raw": ["[1, 2, 3, 4, 6, 7, 8, 9, 10]\n[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\n[]\n[5]\n[1, 2, 3, 4, 5, 6, 7, 8, 9]"]}
+{"id": "sample_682", "distractors": ["\"hy_ym\"", "\"hy_ni\"", "\"hypernimovichyp\""], "raw": ["\"hy\"\n\"hy_ym\"\n\"hy_ni\"\n\"hypernimovichyp\"\n\"hy_\""]}
+{"id": "sample_548", "distractors": ["'spid'", "'spide'", "''"], "raw": ["'spider'\n'spid'\n'spide'\n''\nNone"]}
+{"id": "sample_743", "distractors": ["-4", "-10", "-2"], "raw": ["-6\n-4\n-10\n-2\n-8"]}
+{"id": "sample_262", "distractors": ["\"AB\"", "\"BE\"", "\"AE\""], "raw": ["\"BA\"\n\"AB\"\n\"BE\"\n\"AE\"\n\"BB\""]}
+{"id": "sample_386", "distractors": ["{'0': 'q', '1': 'f', '2': 'w'}", "{'0': 'q', '1': 'f', '3': 'i'}", "{'0': 'q', '2': 'w', '3': 'i'}"], "raw": ["\"Done!\"\n{'0': 'q', '1': 'f', '2': 'w'}\n{'0': 'q', '1': 'f', '3': 'i'}\n{'0': 'q', '2': 'w', '3': 'i'}\n{}"]}
+{"id": "sample_602", "distractors": ["0", "2", "8"], "raw": ["4\n0\n2\n8\n-4"]}
+{"id": "sample_562", "distractors": ["False", "\"True\"", "None"], "raw": ["True\nFalse\n1\n0\n\"True\"", "True\nFalse\nNone\n1\n0"]}
+{"id": "sample_155", "distractors": ["\"dskjs\\nhjcd\\njnhj\\nicnn\"", "\"dskjs hjcdjnxhjicnn\"", "\"dskjs\\nhjcdjnxhjicnn\""], "raw": ["\"dskjs\\nhjcd\\njnhj\\nicnn\"\n\"dskjs hjcdjnxhjicnn\"\n\"dskjs\\nhjcdjnxhjicnn\"\n\"dskjs\\nhjcd\\njnhjicnn\"\n\"dskjs\\nhjcd\\njnhj\\nicn\""]}
+{"id": "sample_134", "distractors": ["\"104104372359\"", "\"104372359\"", "\"104104104372359\""], "raw": ["\"104104372359\"\n\"104372359\"\n\"372359\"\n\"104104104372359\"\n\"1043723590\""]}
+{"id": "sample_252", "distractors": ["'\\foo'", "''", "'foo'"], "raw": ["'\\foo'\n''\n'foo'\n'\\\\foo'\nNone"]}
+{"id": "sample_302", "distractors": ["'wdeejjjzsjsjjsxjjhaystddaddddddefsfh'", "'wdeejjjzsjsjjsxjjhaystacks'", "'haystacks'"], "raw": ["'wdeejjjzsjsjjsxjjhaystddaddddddefsfh'\n'wdeejjjzsjsjjsxjjneddaddddddefsfd'\n'wdeejjjzsjsjjsxjjhaystacks'\n'haystacks'\n''"]}
+{"id": "sample_757", "distractors": ["'n2a8'", "'a1an2'", "'a1a8n2'"], "raw": ["'n2a8'\n'a1an2'\n'a1a8n2'\n'a1a8'\n''"]}
+{"id": "sample_130", "distractors": ["'l=4,h=6,o=9'", "'o=9,h=6,l=4'", "'h=6,l=4,o=9'"], "raw": ["'l=4,h=6,o=9'\n'o=9,h=6,l=4'\n'h=6,l=4,o=9'\n'l=4,o=9,h=6'\n'o=9,l=4,h=6'"]}
+{"id": "sample_259", "distractors": ["\"RexExlibrary.\"", "\"RexExlibrary.-\"", "\"String matching is a big part of RexEx library.\""], "raw": ["\"RexExlibrary.\"\n\"RexExlibrary.-\"\n\"String matching is a big part of RexEx library.\"\n\"-RexExlibrary.\"\n\"RexExlibrary-\""]}
+{"id": "sample_402", "distractors": ["{'aaa': 10}", "{'bbb': 20}", "{'aaa': 20, 'bbb': 30}"], "raw": ["{}\n{'aaa': 10}\n{'bbb': 20}\n{'aaa': 20, 'bbb': 30}\n{'aaa': 10, 'bbb': 20}"]}
+{"id": "sample_639", "distractors": ["\"yes no yes no yes no \"", "\"no no no no no no \"", "\"yes yes yes yes yes yes \""], "raw": ["\"yes no yes no yes no \"\n\"no no no no no no \"\n\"yes yes yes yes yes yes \"\n\"yes no yes no yes no \"\n\"\""]}
+{"id": "sample_788", "distractors": ["'hello.txt/'", "'hello.txt//'", "''"], "raw": ["'hello.txt/'\n'hello.txt'\n'hello.txt//'\n''\nNone"]}
+{"id": "sample_10", "distractors": ["\"\u00c4\u00e4\u00cf\u00ef\u00d6\u00f6\u00dc\u00fc\"", "\"0123456789\"", "\"\u00c4\u00e4\u00cf\u00ef\u00d6\u00f6\u00dc\u00fc0123456789\""], "raw": ["\"\"\n\"\u00c4\u00e4\u00cf\u00ef\u00d6\u00f6\u00dc\u00fc\"\n\"0123456789\"\n\"\u00c4\u00e4\u00cf\u00ef\u00d6\u00f6\u00dc\u00fc0123456789\"\n\" \""]}
+{"id": "sample_662", "distractors": ["['Angela', 'Dan', 'Joe', 'Linda', 'Pete']", "['Dan', 'Joe', 'Dusty', 'Angela', 'Linda', 'Pete']", "['Angela', 'Dan', 'Joe', 'Linda', 'Pete', 'Dusty']"], "raw": ["['Angela', 'Dan', 'Dusty', 'Joe', 'Linda', 'Pete']\n['Angela', 'Dan', 'Joe', 'Linda', 'Pete']\n['Dan', 'Joe', 'Dusty', 'Angela', 'Linda', 'Pete']\n['Angela', 'Dan', 'Dusty', 'Joe', 'Linda', 'Pete']\n['Angela', 'Dan', 'Dusty', 'Joe', 'Linda', 'Pete']", "['Angela', 'Dan', 'Dusty', 'Joe', 'Linda', 'Pete']\n['Angela', 'Dan', 'Joe', 'Linda', 'Pete', 'Dusty']\n['Angela', 'Dan', 'Dusty', 'Joe', 'Linda', 'Pete']\n['Angela', 'Dan', 'Dusty', 'Joe', 'Linda', 'Pete']\n['Angela', 'Dan', 'Dusty', 'Joe', 'Linda', 'Pete']"]}
+{"id": "sample_792", "distractors": ["{'a': 'car', 'b': 'dog'}", "{'a': 'dog', 'b': 'car'}", "{}"], "raw": ["{'a': 'car', 'b': 'dog'}\n{'a': ['car', 'dog'], 'b': ['car', 'dog']}\n{'a': 'dog', 'b': 'car'}\n{}\n['a': 'car', 'b': 'dog']"]}
+{"id": "sample_198", "distractors": ["'tcmfsmj'", "'mjsmfct'", "'mjsmftc'"], "raw": ["'tcmfsmj'\n'mjsmfct'\n'mjsmftc'\n'cfj'\n''"]}
+{"id": "sample_213", "distractors": ["[\"[ac]\"]", "\"[[ac]]\"", "\"[ac\""], "raw": ["[\"[ac]\"]\n\"[ac]\"\n\"[[ac]]\"\n\"[ac\"\n\"[ac)\""]}
+{"id": "sample_274", "distractors": ["2", "4", "6"], "raw": ["2\n3\n4\n6\n0"]}
+{"id": "sample_638", "distractors": ["'a'", "'b'", "''"], "raw": ["'ababa'\n'a'\n'b'\n''\nNone"]}
+{"id": "sample_451", "distractors": ["''", "'p'", "['n']"], "raw": ["'n'\n''\n'p'\n['n']\nNone"]}
+{"id": "sample_758", "distractors": ["True", "None", "\"error\""], "raw": ["True\nFalse\nNone\n1\n0", "True\nFalse\nNone\n1\n\"error\""]}
+{"id": "sample_541", "distractors": ["False", "None", "\"True\""], "raw": ["True\nFalse\nNone\n1\n0", "True\nFalse\n1\n0\n\"True\""]}
+{"id": "sample_660", "distractors": ["10", "14", "20"], "raw": ["10\n14\n20\n6\n8"]}
+{"id": "sample_577", "distractors": ["[{(1, 'pos')}]", "[{'pos': (1, 'pos')}]", "[{'pos': None}]"], "raw": ["[{}]\n[{(1, 'pos')}]\n[{}]\n[{}]\n[{}]", "[{'pos': (1, 'pos')}]\n[{}]\n[{'pos': None}]\n[{'pos': (1, 'pos'), 'key': None}]\n[[]]"]}
+{"id": "sample_17", "distractors": ["-1", "0", "2"], "raw": ["-1\n0\n2\n4\n6"]}
+{"id": "sample_257", "distractors": ["['Hello World\\n\"I am String\"\\n']", "[['Hello World\\n\"I am String\"\\n']]", "['Hello World', '\"I am String\"']"], "raw": ["['Hello World\\n\"I am String\"\\n']\n[['Hello World\\n\"I am String\"\\n']]\n['Hello World', '\"I am String\"']\n['Hello World\\n', '\"I am String\"\\n']\n['Hello World\\n\"I am String\"', '']"]}
+{"id": "sample_271", "distractors": ["\"uuf\"", "\"uufl\"", "\"uuhf\""], "raw": ["\"uufh\"\n\"uufh\"\n\"uuf\"\n\"uufl\"\n\"uuhf\""]}
+{"id": "sample_522", "distractors": ["[0.0]", "[0.1]", "[0.2]"], "raw": ["[0.0]\n[]\n[0.1]\n[0.2]\n[0.3]"]}
+{"id": "sample_258", "distractors": ["[1, 2, 7, 9, 3]", "[1, 2, 7, 9, 3, 8]", "[1, 2, 7, 3, 9, 8]"], "raw": ["[1, 2, 7, 9, 3]\n[1, 2, 7, 3, 9]\n[1, 2, 7, 9, 3, 8]\n[1, 2, 7, 3, 9, 8]\n[1, 2, 7, 9, 3, 8, 4]"]}
+{"id": "sample_591", "distractors": ["[0, 0, 1, 0, 1, 1, 0, 1, 0], [3, 4, 6, 7, 8]", "[0, 0, 1, 0, 1, 1, 0, 1, 0], [6, 3, 0, 7, 4, 8]", "[0, 0, 1, 0, 1, 1, 0, 1, 0], []"], "raw": ["[0, 0, 1, 0, 1, 1, 0, 1, 0], [3, 4, 6, 7, 8]\n[0, 0, 1, 0, 1, 1, 0, 1, 0], [6, 3, 0, 7, 4, 8]\n[0, 0, 1, 0, 1, 1, 0, 1, 0], []\n[0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 4, 6, 7, 8]\n[0, 0, 1, 0, 1, 1, 0, 1, 0], [3, 4, 6, 7, 8, 3, 4, 6, 7, 8]"]}
+{"id": "sample_440", "distractors": ["\"yes\"", "None", "True"], "raw": ["\"yes\"\n\"no\"\nNone\nTrue\nFalse"]}
+{"id": "sample_235", "distractors": ["['']", "[None]", "['a', 'b']"], "raw": ["[]\n['']\n[None]\nError\n<lambda>", "[]\n['']\n['a', 'b']\n[None]\n['x', '', 'y']"]}
+{"id": "sample_723", "distractors": ["['dga nqdk\\rull qcha kl']", "['dga nqdk', 'rull qcha kl']", "['dga nqdk rull qcha kl']"], "raw": ["['dga nqdk\\rull qcha kl']\n['dga nqdk', 'rull qcha kl']\n['dga nqdk rull qcha kl']\n['dga nqdk\\rull qcha kl', '']\n['dga nqdk', 'rull qcha kl', '']"]}
+{"id": "sample_550", "distractors": ["[1, 1, 4, 16]", "[1, 1, 4, 16, 256]", "[1, 1, 4, 16, 256, 65536]"], "raw": ["[1, 1, 4, 16]\n[1, 1, 4, 16, 256]\n[1, 1, 4, 16, 256, 65536]\n[1, 1, 4, 16, 256, 65536, 4294967296]\n[1, 1, 4, 16, 256, 65536, 4294967296, 18446744073709551616]"]}
+{"id": "sample_378", "distractors": ["0", "1", "2"], "raw": ["0\nNo such key!\n1\n2\n3"]}
+{"id": "sample_590", "distractors": ["\"25000   $\"", "\"000   $\"", "\"00   $\""], "raw": ["\"25000   $\"\n\"5000   $\"\n\"000   $\"\n\"00   $\"\n\"0   $\""]}
+{"id": "sample_7", "distractors": ["[None]", "[1]", "[2]"], "raw": ["[]\n[None]\nError\n[]\n[1]", "[]\n[1]\n[2]\n[3]\n[4]"]}
+{"id": "sample_303", "distractors": ["\"mjkLbn\"", "\"mjklbn\"", "\"MJKLBN\""], "raw": ["\"mjkLbn\"\n\"mjklbn\"\n\"MJKLBN\"\n\"mJkLbN\"\n\"mJkLbn\""]}
+{"id": "sample_479", "distractors": ["[1, 5, 2, 6]", "[1, 5, 3, 6]", "[1, 2, 3, 6]"], "raw": ["[1, 5, 2, 6]\n[1, 5, 3, 6]\n[1, 2, 3, 6]\n[1, 5, 2, 3]\n[1, 5, 2, 3, 6]"]}
+{"id": "sample_115", "distractors": ["b'115; 48; 114; 100; 97; 103; 120; 53; '", "b'os||agx5;'", "b'111; 115; 111; 114; 100; 97; 103; 120; 53; '"], "raw": ["b'115; 48; 114; 100; 97; 103; 120; 53; '\nb'os||agx5;'\nb'111; 115; 111; 114; 100; 97; 103; 120; 53; '\nb'os||agx5'\nb''"]}
+{"id": "sample_306", "distractors": ["[0, 6, '1', '2', 0]", "[0, 6, 1, 2]", "[0, 6, 1, 2, 0, 0]"], "raw": ["[0, 6, 1, 2, 0]\n[0, 6, '1', '2', 0]\n[0, 6, 1, 2]\n[0, 6, 1, 2, 0, 0]\n[]"]}
+{"id": "sample_489", "distractors": ["'cisfysu'", "'scisci'", "''"], "raw": ["'cisfysu'\n'scisci'\n''\n'coscifysu'\n'cosci'"]}
+{"id": "sample_264", "distractors": ["\"PAPERA\"", "\"papara\"", "\"pApera\""], "raw": ["\"pApArA\"\n\"PAPERA\"\n\"papara\"\n\"pApera\"\n\"papera\""]}
+{"id": "sample_390", "distractors": ["None", "1", "2"], "raw": ["0\nNone\n1\n2\n3"]}
+{"id": "sample_391", "distractors": ["['+', '+']", "['+', '9', '+']", "['r', '+', '9', '+']"], "raw": ["['+', '+']\n['+', '9', '+']\n['r', '+', '9', '+']\n['+', 'r', '+', '9', '+']\n['+', '9', '+', 'r', '+']"]}
+{"id": "sample_240", "distractors": ["\"3.12\"", "\"3.120\"", "\"3.1200\""], "raw": ["\"3.12\"\n\"3.120\"\n\"3.121\"\n\"3.1200\"\n\"3.1210\""]}
+{"id": "sample_439", "distractors": ["'cscfysu'", "'cosciysu'", "'coscisfu'"], "raw": ["'coscifysu'\n'cscfysu'\n'cosciysu'\n'coscisfu'\n''"]}
+{"id": "sample_477", "distractors": ["('xduaisf', 'r')", "('', '|', 'xduaisf')", "('xduaisf', 'p')"], "raw": ["('xduaisf', 'r')\n('', '|', 'xduaisf')\n('xduaisf', 'p')\n(None, None)\n('xduaisf', 'u')"]}
+{"id": "sample_666", "distractors": ["8", "6", "10"], "raw": ["8\n4\n6\n10\n0"]}
+{"id": "sample_398", "distractors": ["{'2': ['2'], '0': ['0'], '1': ['1']}", "{'2': ['2', '1'], '0': ['0']}", "{'2': 2, '0': 1, '1': 2}"], "raw": ["{'2': ['2'], '0': ['0'], '1': ['1']}\n{'2': ['2', '1'], '0': ['0']}\n{'2': 2, '0': 1, '1': 2}\n{'2': ['2', '1'], '0': ['0'], '1': ['1']}\n{'2': ['2'], '0': ['0'], '1': ['1'], '2': ['2', '1']}"]}
+{"id": "sample_619", "distractors": ["\"rock paper scissors\"", "\"rock paper scisscors\"", "\"rockpaper scissors\""], "raw": ["\"rock paper scissors\"\n\"rock paper scisscors\"\n\"rockpaper scissors\"\n\"rock paper scissors \"\n\"rock paper scissors\""]}
+{"id": "sample_464", "distractors": ["-40", "-100", "-140"], "raw": ["-40\n-100\n-140\nNAN\n0"]}
+{"id": "sample_268", "distractors": ["'h /ateful k'", "'h grate/ful k'", "'h grateful k/'"], "raw": ["'h /ateful k'\n'h grate/ful k'\n'h grateful k/'\n'h grateful k/'\n'h grateful k'"]}
+{"id": "sample_502", "distractors": ["\"FredSmith\"", "\"Fred,Smith\"", "\"fred smith\""], "raw": ["Fred*Smith\nFred Smith\nFred-Smith\nfred smith\nFRED SMITH", "\"FredSmith\"\n\"Fred,Smith\"\n\"fred smith\"\n\"Fred Smith\"\n\"Fred-Smith\""]}
+{"id": "sample_164", "distractors": ["[1, 3, 5]", "[0, 1, 8]", "[5, 8, 1]"], "raw": ["[0, 1, 3]\n[1, 3, 5]\n[0, 1, 8]\n[5, 8, 1]\n[0, 3, 5]"]}
+{"id": "sample_764", "distractors": ["\"any any string\"", "\"any some string\"", "\"some test string\""], "raw": ["\"any test string\"\n\"any any string\"\n\"any some string\"\n\"some test string\"\n\"any any any string\""]}
+{"id": "sample_600", "distractors": ["['n']", "['nn']", "['n', 'n']"], "raw": ["[]\n['n']\n['nn']\n['n', 'n']\nNone"]}
+{"id": "sample_659", "distractors": ["3", "2", "1"], "raw": ["4\n3\n2\n1\n0"]}
+{"id": "sample_384", "distractors": ["\"asfdellos\"", "\"sdellos\"", "\"dellos\""], "raw": ["\"asfdellos\"\n\"sfdellos\"\n\"sdellos\"\n\"dellos\"\n\"\""]}
+{"id": "sample_369", "distractors": ["\"int\"", "\"float\"", "\"str\""], "raw": ["\"int\"\n\"float\"\n\"str\"\n\"char\"\n\"tuple\""]}
+{"id": "sample_312", "distractors": ["\"False\"", "777", "None"], "raw": ["\"True\"\n\"False\"\n777\nNone\n[]"]}
+{"id": "sample_663", "distractors": ["[2]", "None", "[None]"], "raw": ["[]\n[2]\nNone\nError\n<list_iterator object at 0x...>", "[]\n[2]\n[None]\n['2']\n[1, 2, 3]"]}
+{"id": "sample_331", "distractors": ["0", "None", "''"], "raw": ["-1\n0\nNone\n''\n'abc'"]}
+{"id": "sample_355", "distractors": ["'123x John '", "'123x John z'", "''"], "raw": ["'123x John '\n'123x John z'\n''\n'John z'\n'z'"]}
+{"id": "sample_255", "distractors": ["'no aswj'", "'no aswjj'", "'no asw'"], "raw": ["'no aswj'\n'no aswjj'\n'no asw'\n'j'\n''"]}
+{"id": "sample_599", "distractors": ["['a', '']", "['a ', ' ']", "['a b', 'b']"], "raw": ["['a', '']\n['a ', ' ']\n['a b', 'b']\n['a b c', 'c']\n['a b c', '']"]}
+{"id": "sample_472", "distractors": ["['1', '1', '1', '1', '1']", "['1', '1', '1', '1', '5']", "['1', '1', '1', '1', 'c']"], "raw": ["['1', '1', '1', '1', '1']\n['1', '1', '1', '1', '5']\n['1', '1', '1', '1', 'c']\n['1', '1', '1', '1', 'x']\n['1', '1', '1', '1', 'y']"]}
+{"id": "sample_726", "distractors": ["(0, 37)", "(1, 37)", "(2, 37)"], "raw": ["(0, 37)\n(1, 37)\n(2, 37)\n(3, 37)\n(4, 37)"]}
+{"id": "sample_372", "distractors": ["['v',]", "['v,',]", "['v,v,',]"], "raw": ["['%s,' % 'v']\n['v',]\n['v,',]\n['v,v,',]\n[]"]}
+{"id": "sample_326", "distractors": ["1", "2", "3"], "raw": ["0\n1\n2\n3\n4\n5"]}
+{"id": "sample_207", "distractors": ["{'brown': 2, 'blue': 5}", "{'brown': 2, 'bright': 4}", "{'blue': 5, 'bright': 4}"], "raw": ["{'brown': 2, 'blue': 5, 'bright': 4}\n{'brown': 2, 'blue': 5}\n{'brown': 2, 'bright': 4}\n{'blue': 5, 'bright': 4}\n{}"]}
+{"id": "sample_784", "distractors": ["{'read': 'Is'}", "None", "()"], "raw": ["('read', 'Is')\n{'read': 'Is'}\nNone\n()\nKeyError"]}
+{"id": "sample_647", "distractors": ["['/alcm@ an)t//eprw)/e!/d\\nujv']", "['/alcm@ an)t//eprw)/e!', 'd\\nujv']", "['/alcm@ an)t//eprw)/e!/', 'd\\nujv']"], "raw": ["['/alcm@ an)t//eprw)/e!/d\\nujv']\n['/alcm@ an)t//eprw)/e!', 'd\\nujv']\n['/alcm@ an)t//eprw)/e!/', 'd\\nujv']\n['/alcm@ an)t//eprw)/e!\\n', 'd']\n['/alcm@ an)t//eprw)/e!\\nd', 'ujv']"]}
+{"id": "sample_741", "distractors": ["7", "2", "8"], "raw": ["7\n2\n8\n5\n9"]}
+{"id": "sample_305", "distractors": ["'o horetso'", "'o horesot'", "'o horseot'"], "raw": ["'o horetso'\n'o horesot'\n'o horseot'\n'o horseto'\n'horseot'"]}
+{"id": "sample_344", "distractors": ["[2, 4, 6, 8, 15]", "[15, 8, 6, 4, 2]"], "raw": ["[2, 4, 6, 8, 15]\n[6, 4, 2, 8, 15]\n[15, 8, 6, 4, 2]\n[2, 4, 6, 8, 15]\n[6, 4, 2, 8, 15]", "[6, 4, 2, 8, 15]\n[6, 4, 2, 8, 15]\n[6, 4, 2, 8, 15]\n[6, 4, 2, 8, 15]\n[6, 4, 2, 8, 15]"]}
+{"id": "sample_712", "distractors": ["['[', ')', 'c', 'i', 'h', '(', 'A']", "[]", "['[', 'h', 'c', 'u', 'p', ')', 'A']"], "raw": ["['[', ')', 'c', 'i', 'h', '(', 'A']\n['[', ')', 'c', 'i', 'h', '(', 'A']\n['[', ')', 'c', 'i', 'h', '(', 'A']\n[]\n['[', ')', 'c', 'i', 'h', '(', 'A']", "['[', 'h', 'c', 'u', 'p', ')', 'A']\n['[', 'h', 'c', 'u', 'p', ')', 'A']\n['[', 'h', 'c', 'u', 'p', ')', 'A']\n['[', 'h', 'c', 'u', 'p', ')', 'A']\n['[', 'h', 'c', 'u', 'p', ')', 'A']"]}
+{"id": "sample_279", "distractors": ["\"(\"", "\")\"", "\"(|)\""], "raw": ["\"\"\n\"(\"\n\")\"\n\"(|)\"\n\"((|))\""]}
+{"id": "sample_185", "distractors": ["[16, 14, 12, 7, 9, 11]", "[11, 9, 7, 12, 14, 16]", "[16, 11, 12, 7, 9, 14]"], "raw": ["[16, 14, 12, 7, 9, 11]\n[11, 9, 7, 12, 14, 16]\n[16, 11, 12, 7, 9, 14]\n[11, 14, 12, 7, 9, 16]\n[16, 14, 11, 7, 9, 12]"]}
+{"id": "sample_644", "distractors": ["[1, 6]", "[6]", "[1]"], "raw": ["[6, 1]\n[1, 6]\n[6]\n[1]\n[]"]}
+{"id": "sample_580", "distractors": ["[0]", "[2]", "[0, 2]"], "raw": ["[0]\n[2]\n[0, 2]\n[0, 1]\n[0, 2, 4]"]}
+{"id": "sample_389", "distractors": ["[1, 2, 3, 'nammo']", "[1, 2, 3, 'nammo', 'nammo']", "[1, 2, 3, 'nammo', 'nammo', 'nammo']"], "raw": ["[1, 2, 3, 'n', 'a', 'm', 'm', 'o']\n[1, 2, 3, 'nammo']\n[1, 2, 3, 'nammo', 'nammo']\n[1, 2, 3, 'nammo', 'nammo', 'nammo']\n[1, 2, 3]"]}
+{"id": "sample_53", "distractors": ["['b', 'c', 'd', 'e', 'f']", "['U', 'R', 'W', 'r', 'N', 'B']", "['a', 'b', 'c', 'd', 'e', 'f']"], "raw": ["['b', 'c', 'd', 'e', 'f']\n['U', 'R', 'W', 'r', 'N', 'B']\n['a', 'b', 'c', 'd', 'e', 'f']\n['b', 'c', 'd', 'e', 'f', 'g']\n[]"]}
+{"id": "sample_74", "distractors": ["[44, 34, 23, 82, 24, 11, 63, 99, 15]", "[44, 34, 23, 82, 24, 11, 63, 99, 15, 15]", "[44, 34, 23, 82, 15, 24, 11, 63, 99, 15]"], "raw": ["[44, 34, 23, 82, 15, 24, 11, 63, 99]\n[44, 34, 23, 82, 24, 11, 63, 99, 15]\n[44, 34, 23, 82, 24, 11, 63, 99, 15, 15]\n[44, 34, 23, 82, 15, 24, 11, 63, 99, 15]\n[44, 34, 23, 82, 24, 11, 63, 99, 15, 15, 15]"]}
+{"id": "sample_538", "distractors": ["'0574zzzzz'", "'0574     '", "'0574      '"], "raw": ["'0574zzzzz'\n'0574     '\n'0574      '\n'0574       '\n'0574        '"]}
+{"id": "sample_110", "distractors": ["2", "3", "4"], "raw": ["1\n2\n3\n4\n0"]}
+{"id": "sample_443", "distractors": ["\"lorm ipum\"", "\"lorem ipm\"", "\"lorem ipsm\""], "raw": ["\"lorem ipsum\"\n\"lorm ipum\"\n\"lorem ipm\"\n\"lorem ipsm\"\n\"lorem ipms\""]}
+{"id": "sample_328", "distractors": ["[1, 2, 3]", "[1, 2, 3, 1]", "[1, 2, 3, 2]"], "raw": ["[1, 2, 3]\n[1, 2, 3, 1]\n[1, 2, 3, 2]\n[1, 2, 3, 3]\n[1, 2, 3, 4]"]}
+{"id": "sample_678", "distractors": ["{'H': 1, 'I': 1}", "{'h': 2, 'i': 2}", "{'h': 1, 'i': 0}"], "raw": ["{'h': 1, 'i': 1}\n{'H': 1, 'I': 1}\n{'h': 2, 'i': 2}\n{'h': 1, 'i': 0}\n{}"]}
+{"id": "sample_679", "distractors": ["False", "None", "2"], "raw": ["True\nFalse\nNone\n1\n0", "True\nFalse\nNone\n1\n2"]}
+{"id": "sample_588", "distractors": ["2", "-1", "0"], "raw": ["2\n-1\n0\n3\n4"]}
+{"id": "sample_507", "distractors": ["1", "2", "3"], "raw": ["-0\n1\n2\n3\n4"]}
+{"id": "sample_60", "distractors": ["'Raruwa'", "'raruwa'", "'RARUWA'"], "raw": ["'Raruwa'\n'raruwa'\n'RARUWA'\n'-'\nNone"]}
+{"id": "sample_611", "distractors": ["[-6, -2, 1, -3, 0, 1]", "[-1, -2, 1, -3, 0, 1]", "[1, -3, 1, -2, -6]"], "raw": ["[-6, -2, 1, -3, 0, 1]\n[1, 0, -3, 1, -2, -6]\n[-1, -2, 1, -3, 0, 1]\n[1, 0, -3, 1, -2, -6]\n[-6, -2, 1, -3, 0, 1]", "[-6, -2, 1, -3, 0, 1]\n[1, -3, 1, -2, -6]\n[-3, 1, -2, -6, 1]\n[0, 1, -3, 1, -2, -6]\n[-2, -6, 1, -3, 0, 1]"]}
+{"id": "sample_346", "distractors": ["True", "None", "'cdo.cdo'"], "raw": ["True\nFalse\nNone\nError\n'cdo.cdo'"]}
+{"id": "sample_509", "distractors": ["\"05\"", "\"-5\"", "\"\""], "raw": ["\"5\"\n\"05\"\n\"-5\"\n\"\"\n\"5 \""]}
+{"id": "sample_269", "distractors": ["['0', '0', '0']", "['0', '0', 2]", "[9, '0', '0']"], "raw": ["['0', '0', '0']\n['0', '0', 2]\n[9, '0', '0']\n['0', 2, '0']\n['0', '0', '0', 2]"]}
+{"id": "sample_525", "distractors": ["(7, 3)", "(3, 7)", "(None, None)"], "raw": ["(7, 3)\n(3, 7)\n(None, None)\n(0, 0)\n(7, 7)"]}
+{"id": "sample_475", "distractors": ["2", "3", "4"], "raw": ["1\n2\n3\n4\n5"]}
+{"id": "sample_554", "distractors": ["[2, 0, 1, 9999, 3, -5]", "[-5, 3, 1, 9999, 0, 2]", "[9999, 1, 0, 2, -5, 3]"], "raw": ["[-5, 3, 9999, 1, 0, 2]\n[2, 0, 1, 9999, 3, -5]\n[-5, 3, 1, 9999, 0, 2]\n[9999, 1, 0, 2, -5, 3]\n[-5, 3, 9999, 1, 0, 2]"]}
+{"id": "sample_432", "distractors": ["'.,f6bg0G5'", "''", "None"], "raw": ["'.,f6bg0G5'\nFalse\n''\nNone\n'G5ogb6f,c7e.EMm'"]}
+{"id": "sample_183", "distractors": ["['echo', 'nice!']", "['echo', 'hello!!!', 'nice!']", "['echo hello!!! nice!', '']"], "raw": ["['echo', 'nice!']\n['echo', 'hello!!!', 'nice!']\n['echo hello!!! nice!', '']\n['echo', 'hello!!!', 'nice!', '']\n['echo hello!!! nice!']"]}
+{"id": "sample_98", "distractors": ["0", "2", "3"], "raw": ["0\n1\n2\n3\n4\n5"]}
+{"id": "sample_772", "distractors": ["\"serjgpoDFdbcA.\"", "\"DFdbcA\"", "\". \""], "raw": ["\"serjgpoDFdbcA.\"\n\"DFdbcA\"\n\". \"\n\"\"\n\"serjgpo\""]}
+{"id": "sample_566", "distractors": ["b'towaru'", "None", "\"\""], "raw": ["\"towaru\"\nb'towaru'\nNone\n\"\"\n\"towaru\\n\""]}
+{"id": "sample_609", "distractors": ["{1}", "[1]", "None"], "raw": ["{}\n{1}\n[1]\nNone\nError"]}
+{"id": "sample_532", "distractors": ["[[1, 2, 3]]", "[[1, 2, 3], [1, 2, 3, 1, 2, 3], [1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3]]", "[[1, 2, 3], [1, 2, 3, 1, 2, 3], [1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3], [1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3]]"], "raw": ["[[1, 2, 3]]\n[[1, 2, 3], [1, 2, 3, 1, 2, 3]]\n[[1, 2, 3], [1, 2, 3, 1, 2, 3], [1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3]]\n[[1, 2, 3], [1, 2, 3, 1, 2, 3], [1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3], [1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3]]\n[[1, 2, 3], [1, 2, 3, 1, 2, 3], [1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3], [1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3], [1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3]]"]}
+{"id": "sample_112", "distractors": ["\"XYZ LittleRedRidingHood LiTTleBIGGeXEiT fault\"", "\"XYZ LittleRedRidingHood LiTTleBIGGeXEiT f\"", "\"XYZ LittleRedRidingHood LiTTleBIGGeXEiT fa\""], "raw": ["\"XYZ LittleRedRidingHood LiTTleBIGGeXEiT fault\"\n\"XYZ LittleRedRidingHood LiTTleBIGGeXEiT f\"\n\"XYZ LittleRedRidingHood LiTTleBIGGeXEiT fa\"\n\"XYZ LittleRedRidingHood LiTTleBIGGeXEiT fal\"\n\"\""]}
+{"id": "sample_450", "distractors": ["\"zB K\"", "\"kZ Bk\"", "\"zBK k\""], "raw": ["\"zB K\"\n\"kZ Bk\"\n\"zBK k\"\n\"K zbk\"\n\"zBK k\""]}
+{"id": "sample_42", "distractors": ["[8, 6, 4, 2, 4, -2, 8, 4]", "[0, 0, 0, 0, 0, 0, 0, 0]", "[4, 3, 2, 1, 2, -1, 4, 2]"], "raw": ["[8, 6, 4, 2, 4, -2, 8, 4]\n[]\n[0, 0, 0, 0, 0, 0, 0, 0]\n[4, 3, 2, 1, 2, -1, 4, 2]\n[-1, -1, -1, -1, -1, -1, -1, -1]"]}
+{"id": "sample_725", "distractors": ["0", "4", "3"], "raw": ["5\n0\n4\n3\n6"]}
+{"id": "sample_216", "distractors": ["0", "1", "3"], "raw": ["0\n1\n2\n3\n4"]}
+{"id": "sample_347", "distractors": ["'hzhczc'", "'hzhczcw'", "'hzhczcww'"], "raw": ["'hzhczc'\n'hzhczcw'\n'hzhczcww'\n'hzhczcwwww'\n'hzhczcwwwwww'"]}
+{"id": "sample_586", "distractors": ["4", "3", "1"], "raw": ["4\n3\n2\n1\n0"]}
+{"id": "sample_299", "distractors": ["'kstaovk'", "'kkstaovk'", "'kkkstaovk'"], "raw": ["'kstaovk'\n'kkstaovk'\n'kkkstaovk'\n'kkkkstaovk'\n'kkkkkstaovk'"]}
+{"id": "sample_250", "distractors": ["'wlace A'", "'wlace Awl'", "'wlace Awlace'"], "raw": ["'wlace A'\n'wlace Awl'\n'wlace Awlace'\n'wlace AwlaceAwl'\n'wlace AwlaceAwlaceAwl'"]}
+{"id": "sample_229", "distractors": ["['9m', 'mA']", "['9m', 'Lk', '10K', 'Lk']", "['9m', '10K', 'Lk', '10K']"], "raw": ["[9m]\n['9m', 'mA']\n['9m', 'Lk', '10K', 'Lk']\n['9m', '10K', 'Lk', '10K']\n['9m', '10K', 'Lk', '10K', '10K']"]}
+{"id": "sample_438", "distractors": ["'1  \\t\\t\\t3'", "\"1          3\"", "\"1         3\""], "raw": ["'1  \\t\\t\\t3'\n'1  \\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t", "\"1          3\"\n\"1         3\"\n\"1        3\"\n\"1       3\"\n\"1      3\""]}
+{"id": "sample_650", "distractors": ["\"A\"", "None", "[]"], "raw": ["\"\"\n\"A\"\nNone\nError\n[]"]}
+{"id": "sample_284", "distractors": ["\"bestest\"", "None", "\"stest\""], "raw": ["\"bestest\"\nNone\n\"\"\n\"stest\"\n\"test\""]}
+{"id": "sample_201", "distractors": ["'152'", "'1524'", "'15244'"], "raw": ["'152'\n'1524'\n'15244'\n'152446'\n'644251'"]}
+{"id": "sample_416", "distractors": ["\"1ysrhfm ojwesf xgwwdyr dlrul ymba bpq\"", "\"jysrhfm ojwesf xgwwdyr dlrul ymba 1pq\"", "\"1ysrhfm ojwesf xgwwdyr dlrul ymba 1pq\""], "raw": ["\"1ysrhfm ojwesf xgwwdyr dlrul ymba bpq\"\n\"jysrhfm ojwesf xgwwdyr dlrul ymba 1pq\"\n\"1ysrhfm ojwesf xgwwdyr dlrul ymba 1pq\"\n\"1ysrhfm ojwesf xgwwdyr dlrul ymba bpq\"\n\"jysrhfm ojwesf xgwwdyr dlrul ymba bpq\""]}
+{"id": "sample_778", "distractors": ["'mjqwmjsqjwisojqwiso'", "'mjs'", "'mjsmjsqjwisojqwiso'"], "raw": ["'mjqwmjsqjwisojqwiso'\n'mjsmjqwmjsqjwisojqwiso'\n'mjs'\n'mjsmjsqjwisojqwiso'\n'mjsqjwisojqwiso'"]}
+{"id": "sample_197", "distractors": ["\"0 oC\"", "\"1234567890 oC\"", "\"0 1234567890\""], "raw": ["\"0 oC\"\n\"1234567890 0\"\n\"1234567890 oC\"\n\"0 1234567890\"\n\"1234567890 oC\""]}
+{"id": "sample_31", "distractors": ["0", "1", "2"], "raw": ["0\n1\n2\n3\n4"]}
+{"id": "sample_113", "distractors": ["\"987YhNsHAsHsd 93275YrGsGbGsShFbSfB\"", "\"987yhNSHAshd 93275yrgSgbgSshfbsfB\"", "\"987YhNsHaShD 93275YrGsGbGsShFbSfB\""], "raw": ["\"987YhNsHAsHsd 93275YrGsGbGsShFbSfB\"\n\"987yhNSHAshd 93275yrgSgbgSshfbsfB\"\n\"987YhNsHaShD 93275YrGsGbGsShFbSfB\"\n\"987yhnsHAsHsd 93275yrGSGBGSSHFBSFB\"\n\"987yHnSHaShd 93275yRgSgbgSshfbsfB\""]}
+{"id": "sample_476", "distractors": ["True", "None", "\"boot-class\""], "raw": ["True\nFalse\nNone\nError\n\"boot-class\""]}
+{"id": "sample_782", "distractors": ["True", "None"], "raw": ["True\nFalse\nNone\n1\n0", "True\nFalse\nNone\n1\n0"]}
+{"id": "sample_43", "distractors": ["4", "36", "0"], "raw": ["4\n-1\n36\n0\nNone"]}
+{"id": "sample_701", "distractors": ["\"let it!31849 pass!\"", "\"31849 let it!31849 pass\"", "\"31849 let it!31849 pa\""], "raw": ["\"let it!31849 pass!\"\n\"31849 let it!31849 pass!\"\n\"31849 let it!31849 pass\"\n\"31849 let it!31849 pa\"\n\"31849 let it!31849 p\""]}
+{"id": "sample_44", "distractors": ["'+*+n+z+h'", "'+n*z+o*h'", "'n+z+o*h'"], "raw": ["'+*+n+z+h'\n'+n*z+o*h'\n'n+z+o*h'\n'+n+z+o+h'\n'+n*z+o*h'"]}
+{"id": "sample_510", "distractors": ["'o3Jwus'", "'ii5p'", "'lot9L'"], "raw": ["'o3Jwus'\n'ii5p'\n'lot9L'\n'04g'\n'Wjf'"]}
+{"id": "sample_460", "distractors": ["'| GENERAL NAGOOR |'", "'|GENERAL NAGOOR|'", "'|GENERAL NAGOOR '"], "raw": ["'| GENERAL NAGOOR |'\n'|GENERAL NAGOOR|'\n'GENERAL NAGOOR'\n'|GENERAL NAGOOR '\n'GENERAL NAGOOR|'"]}
+{"id": "sample_289", "distractors": ["\"148: 49 52 56\"", "\"148: 0x31 0x34 0x38\"", "\"148: 148.0\""], "raw": ["\"148: b'148'\"\n\"148: 49 52 56\"\n\"148: 0x31 0x34 0x38\"\n\"148: 148.0\"\n\"148: <class 'bytes'>\""]}
+{"id": "sample_756", "distractors": ["\"integer\"", "None", "True"], "raw": ["\"integer\"\n\"string\"\nNone\nTrue\nFalse"]}
+{"id": "sample_320", "distractors": ["\"uSaR\"", "\"UsAr\"", "\"usar\""], "raw": ["\"uSaR\"\n\"UsAr\"\n\"usar\"\n\"USA R\"\n\"USaR\""]}
+{"id": "sample_494", "distractors": ["\"01\"", "\"100\"", "\"010\""], "raw": ["\"001\"\n\"01\"\n\"100\"\n\"010\"\n\"1\""]}
+{"id": "sample_351", "distractors": ["'nnet loLp'", "'a_A_b_B3 nnet loLp'", "''"], "raw": ["'a_A_b_B3 '\n'nnet loLp'\n'a_A_b_B3 nnet loLp'\n''\nNone"]}
+{"id": "sample_376", "distractors": ["\"two programmers\"", "\"o programmers\"", "\" programmers\""], "raw": ["\"two programmers\"\n\"o programmers\"\n\" programmers\"\n\"no\"\n\"\""]}
+{"id": "sample_171", "distractors": ["[3]", "[4, 1, 2, 3]", "[]"], "raw": ["[3]\n[4, 1, 2, 3]\n[1, 2, 3]\n[]\n[3, 4, 1, 2, 3]"]}
+{"id": "sample_19", "distractors": ["\"sdasdnakjsda80\"", "\"9123456789\"", "\"9123456789sdasdnakjsda80\""], "raw": ["\"\"\n\"sdasdnakjsda80\"\n\"9123456789\"\n\"9123456789sdasdnakjsda80\"\n\"sdasdnakjsda809123456789\""]}
+{"id": "sample_422", "distractors": ["[1, 2, 1]"], "raw": ["[1, 4, 1]\n[1, 4, 1]\n[1, 2, 1]\n[1, 4, 1]\n[1, 4, 1]", "[1, 4, 1]\n[1, 2, 1]\n[1, 4, 1]\n[1, 2, 1]\n[1, 4, 1]"]}
+{"id": "sample_254", "distractors": ["\"upper case\"", "\"lower case\"", "\"UPPER CASE\""], "raw": ["\"upper case\"\n\"lower case\"\n\"UPPER CASE\"\n\"LOWER CASE\"\n\"\""]}
+{"id": "sample_526", "distractors": ["'rp'", "'s'", "'ekwiesrpg'"], "raw": ["'rp'\n'rpg'\n's'\n'ekwiesrpg'\n'ekwies'"]}
+{"id": "sample_618", "distractors": ["'889'", "'98'", "'9'"], "raw": ["'889'\n'98'\n'89'\n'9'\n''"]}
+{"id": "sample_544", "distractors": ["\"        tab tab tabulates\"", "\"\\t\\t\\ttab tab tabulates\"", "\"    \\t\\t\\ttab tab tabulates\""], "raw": ["\"        tab tab tabulates\"\n\"\\t\\t\\ttab tab tabulates\"\n\"    \\t\\t\\ttab tab tabulates\"\n\"tab tab tabulates\"\n\"\""]}
+{"id": "sample_559", "distractors": ["\"first_second_third\"", "\"f-irst-second-third\"", "\"first-second-third\""], "raw": ["\"first_second_third\"\n\"f-irst-second-third\"\n\"first-second-third\"\n\".first-second-third\"\n\"fist-second-third\""]}
+{"id": "sample_677", "distractors": ["\"I got\"", "\"I got \"", "\"I got 1\""], "raw": ["\"I got\"\n\"I got \"\n\"I got 1\"\n\"I got 1 \"\n\"I got 1a\""]}
+{"id": "sample_175", "distractors": ["\"  \"", "\"\\n\\n\"", "\"  \\n\""], "raw": ["\"  \"\n\"\\n\\n\"\n\"  \\n\"\n\"\"\n\"   \""]}
+{"id": "sample_749", "distractors": ["\"ll\\nll\"", "\" l \\n l \"", "\"l\\nl\""], "raw": ["\"ll\\nll\"\n\" l \\n l \"\n\"l\\nl\"\n\"l\\n l\"\n\" ll\\nll\""]}
+{"id": "sample_242", "distractors": ["\"udhv zcvi nhtnfyd erwuyawa pun\"", "\"udhv zcvi nhtnfyd erwuyawa\"", "\"udhv zcvi nhtnfyd :erwuyawa\""], "raw": ["\"udhv zcvi nhtnfyd erwuyawa pun\"\n\"udhv zcvi nhtnfyd :erwuyawa pun\"\n\"udhv zcvi nhtnfyd erwuyawa\"\n\"udhv zcvi nhtnfyd :erwuyawa\"\n\"udhv zcvi nhtnfyd :erwuyawa pun \""]}
+{"id": "sample_594", "distractors": ["-1", "0", "2"], "raw": ["-1\n0\n2\n3\n4"]}
+{"id": "sample_246", "distractors": ["0", "1", "2"], "raw": ["0\n-1\n1\n2\n3"]}
+{"id": "sample_575", "distractors": ["30", "72", "10"], "raw": ["30\n72\n10\n4\n0"]}
+{"id": "sample_50", "distractors": ["['a', 'c', 'v']", "[]", "['a', 'c', 'v', 1]"], "raw": ["['a', 'c', 'v']\n[1]\n[]\n['a', 'c', 'v', 1]\n[1, 1, 1, 1, 1]"]}
+{"id": "sample_55", "distractors": ["[89, 43, 17, 14, 8, 4, 0]", "[4, 8, 17, 89, 43, 14]", "[89, 43, 17, 14, 8, 4, -1]"], "raw": ["[89, 43, 17, 14, 8, 4]\n[89, 43, 17, 14, 8, 4, 0]\n[4, 8, 17, 89, 43, 14]\n[89, 43, 17, 14, 8, 4, -1]\n[]"]}
+{"id": "sample_212", "distractors": ["[-3, 6, 2, 7, -9, 1]", "[3, -3, 6, 2, 7, -9, 1]", "[6, 2, 7, -9, 1, -3, 3]"], "raw": ["[1, -9, 7, 2, 6, -3, 3]\n[-3, 6, 2, 7, -9, 1]\n[3, -3, 6, 2, 7, -9, 1]\n[6, 2, 7, -9, 1, -3, 3]\n[-9, 7, 2, 6, -3, 3, 1]"]}
+{"id": "sample_693", "distractors": ["\"x0\"", "\"x0x0x0\"", "\"x0x0x0x0\""], "raw": ["\"x0\"\n\"x0x0\"\n\"x0x0x0\"\n\"x0x0x0x0\"\n\"x0x0x0x0x0\""]}
+{"id": "sample_206", "distractors": ["'h e l l o   w o r l d!'", "'hello world!'", "'hello world !'"], "raw": ["'h e l l o   w o r l d!'\n'hello world!'\n'hello world !'\n' h e l l o   w o r l d! '\n'hello  world!'"]}
+{"id": "sample_168", "distractors": ["\"span\"", "\"spain\"", "\"sbain\""], "raw": ["\"span\"\n\"spain\"\n\"sbain\"\n\"sbaian\"\n\"spainb\""]}
+{"id": "sample_154", "distractors": ["'*  Hello'", "'*  There Hello'", "'*  Hello There'"], "raw": ["'*  Hello'\n'*  There Hello'\n'*  Hello There'\n'*  Hello There '\n'*Hello There'"]}
+{"id": "sample_36", "distractors": ["'h'", "'a'", "''"], "raw": ["'h'\n'a'\n''\nNone\n'h'"]}
+{"id": "sample_373", "distractors": ["[1, 2, 3, 100]", "[1, 2, 3, 100, 100]", "[1, 2, 3, 100, 1]"], "raw": ["[1, 2, 3, 100]\n[1, 2, 3]\n[1, 2, 3, 100, 100]\n[1, 2, 3, 100, 1]\n[1, 2, 3, 100, 2, 3]"]}
+{"id": "sample_267", "distractors": ["'sowpf       '", "'sowpf        '", "'sowpf         '"], "raw": ["'sowpf'\n'sowpf       '\n'sowpf        '\n'sowpf         '\n''"]}
+{"id": "sample_469", "distractors": ["'sdyuai'", "'sdyyai'", "'sdyuay'"], "raw": ["'sdyuai'\n'sdyyai'\n'sdyuay'\n'sduyaiy'\n'ydsuai'"]}
+{"id": "sample_604", "distractors": ["False", "\"True\"", "\"False\""], "raw": ["True\nFalse\n\"True\"\n\"False\"\nNone"]}
+{"id": "sample_24", "distractors": ["[35, 45, 3, 61, 39, 27, 47]", "[35, 45, 3, 61, 39, 27]", "[35, 45, 3, 61, 39, 27, 47, None]"], "raw": ["[45, 3, 61, 39, 27, 47]\n[35, 45, 3, 61, 39, 27, 47]\n[35, 45, 3, 61, 39, 27]\n[35, 45, 3, 61, 39, 27, 47, None]\n[35, 45, 3, 61, 39, 27, 47, 0]"]}
+{"id": "sample_641", "distractors": ["True", "None", "\"dummy33;d\""], "raw": ["True\nFalse\nNone\n\"dummy33;d\"\n0"]}
+{"id": "sample_374", "distractors": ["['ooH']", "['ee']", "['mb']"], "raw": ["['ooH']\n['ee']\n['mb']\n['deft']\n[]"]}
+{"id": "sample_734", "distractors": ["[5, 3, 7]", "[5, 3, 3]", "[]"], "raw": ["[5, 3, 3, 7]\n[5, 3, 7]\n[5, 3, 3]\n[]\n[3, 3, 7]"]}
+{"id": "sample_496", "distractors": ["1", "2", "3"], "raw": ["0\n1\n2\n3\n4"]}
+{"id": "sample_66", "distractors": ["'happy'", "'a'", "None"], "raw": ["'happy'\n'a'\n''\nNone\n'hap'"]}
+{"id": "sample_775", "distractors": ["[2, 6, 1, 3, 1]", "[3, 6, 1, 6, 2]", "[1, 3, 1, 2, 6]"], "raw": ["[1, 3, 1, 6, 2]\n[2, 6, 1, 3, 1]\n[1, 3, 1, 6, 2]\n[2, 6, 1, 3, 1]\n[1, 3, 1, 6, 2]", "[1, 3, 1, 6, 2]\n[2, 6, 1, 3, 1]\n[3, 6, 1, 6, 2]\n[1, 3, 1, 2, 6]\n[6, 3, 1, 6, 2]"]}
+{"id": "sample_280", "distractors": ["\"0000000000000000011011000110010101101110\"", "\"00000000 00000000 01101100 01100101 01101110\"", "\"00000000000000000i10i100i100i10i\""], "raw": ["\"0000000000000000011011000110010101101110\"\n\"00000000 00000000 01101100 01100101 01101110\"\n\"00000000000000000i10i100i100i10i\"\n\"0000000000000000011011000110010101101110\"\n\"00000000 00000000 0i10i100 0i100101 0i10i10i\""]}
+{"id": "sample_202", "distractors": ["[15]", "[]", "[2, 15, 15, 1]"], "raw": ["[15, 15]\n[15]\n[]\n[2, 15, 15, 1]\n[15, 1]"]}
+{"id": "sample_648", "distractors": ["[0, 4, 5, 6]", "[0, 4, 5]", "[0, 4]"], "raw": ["[0, 4, 5, 6]\n[0, 4, 5]\n[0, 4]\n[0]\nmissing"]}
+{"id": "sample_148", "distractors": ["\"2ioo 12 tfiqr.\"", "\"2im 12 tfiqr.\"", "\"2imo 12 tfiqr-\""], "raw": ["\"2ioo 12 tfiqr.\"\n\"2im 12 tfiqr.\"\n\"2imo 12 tfiqr-\"\n\"2imo 12 tfiqr.m\"\n\"2imo 12 tfiqr..m\""]}
+{"id": "sample_777", "distractors": ["['avc  a .d']", "['avc  a .de']", "[]"], "raw": ["[\"avc  a .d e\"]\n['avc  a .d']\n['avc  a .de']\n[]\n['avc  a .d e', '']"]}
+{"id": "sample_76", "distractors": ["[10, 3, 2, 2, 6]", "[6, 2, 2, 3, 10]", "[6, 2, 2, 3, 10, 0, 0, 0, 0, 0]"], "raw": ["[10, 3, 2, 2, 6]\n[6, 2, 2, 3, 10]\n[6, 2, 2, 3, 10, 0, 0, 0, 0, 0]\n[6, 2, 2, 3, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0]\n[]"]}
+{"id": "sample_513", "distractors": ["[2]", "[0]", "[1]"], "raw": ["[2]\n[]\n[0]\n[1]\n[-1]"]}
+{"id": "sample_454", "distractors": ["{'a': 2, 'b': [], 'c': {}}", "None", "{'a': 2, 'b': [1], 'c': {'x': 1}}"], "raw": ["{'a': 2, 'b': [], 'c': {}}\n{}\nNone\n{'a': 2, 'b': [1], 'c': {'x': 1}}\nError: count must be positive"]}
+{"id": "sample_688", "distractors": ["[3, 1, 9, 0, 2, 0, 8]", "[3, 1, 9, 0, 2]", "[3, 1, 9, 0, 2, 0, 8, 8]"], "raw": ["[3, 1, 9, 0, 2, 0, 8]\n[3, 1, 9, 0, 2]\n[3, 1, 9, 0, 2, 8]\n[3, 1, 9, 0, 2, 0, 8, 8]\n[]"]}
+{"id": "sample_567", "distractors": ["['one_two_three_four_five']", "['one_two_three', 'four_five']", "['one', 'two_three', 'four_five']"], "raw": ["['one_two_three_four_five']\n['one_two_three', 'four_five']\n['one', 'two_three', 'four_five']\n['one_two', 'three_four', 'five']\n['one', 'two', 'three_four_five']"]}
+{"id": "sample_18", "distractors": ["[5, 4, 3, 3, 2, 1, 0]", "[5, 4, 3, 2, 1, 0]", "[5, 4, 3, 2, 1, 0, 3]"], "raw": ["[5, 4, 3, 3, 2, 1, 0]\n[5, 4, 3, 2, 1, 0]\n[5, 4, 3, 2, 1, 0, 3]\n[5, 4, 3, 2, 1, 0, 3, 3]\n[5, 4, 3, 2, 1, 0, 3, 3, 3]"]}
+{"id": "sample_683", "distractors": ["{'disface': 9, 'cam': 7}", "{'disface': 5, 'cam': 7, 'mforce': 5}", "{'disface': 9, 'cam': 5, 'mforce': 5}"], "raw": ["{'disface': 9, 'cam': 7}\n{'disface': 9, 'cam': 7, 'mforce': 5}\n{'disface': 5, 'cam': 7, 'mforce': 5}\n{'disface': 9, 'cam': 5, 'mforce': 5}\n{'disface': 5, 'cam': 5, 'mforce': 5}"]}
+{"id": "sample_399", "distractors": ["\"-\"", "\"avacado\"", "\"av-\""], "raw": ["\"-\"\n\"avacado\"\n\"avacado\"\n\"avacado\"\n\"avacado\"", "\"avacado\"\n\"av-\"\n\"av--\"\n\"av---\"\n\"av----\""]}
+{"id": "sample_551", "distractors": ["['a', 'b', 'c', 'd']", "['a', 'b', 'c', 'd', 'inf']", "['a', 'b', 'c', 'd', 'inf', 'inf']"], "raw": ["['a', 'b', 'c', 'd']\n['a', 'b', 'c', 'inf']\n['a', 'b', 'c', 'd', 'inf']\n['a', 'b', 'c', 'd', 'inf', 'inf']\n['a', 'b', 'c', 'd', 'inf', 'inf', 'inf']"]}
+{"id": "sample_569", "distractors": ["3", "4", "2"], "raw": ["3\n4\n6\n2\n0"]}
+{"id": "sample_704", "distractors": ["\"99\"", "\".99\"", "\"99.\""], "raw": ["\"99\"\n\".\"\n\".99\"\n\"99.\"\n\"\""]}
+{"id": "sample_404", "distractors": ["0", "1", "2"], "raw": ["6\n0\n1\n2\n3"]}
+{"id": "sample_170", "distractors": ["1", "0", "3"], "raw": ["2\n1\n0\n3\n4"]}
+{"id": "sample_172", "distractors": ["[1]", "[2]", "[3]"], "raw": ["[]\n[1]\n[2]\n[3]\n[4]"]}
+{"id": "sample_642", "distractors": ["'no'", "None", "''"], "raw": ["'space'\n'no'\nNone\n''\nFalse"]}
+{"id": "sample_696", "distractors": ["6", "12", "9"], "raw": ["6\n3\n12\n9\n15"]}
+{"id": "sample_77", "distractors": ["\"i\"", "\"h ,lpvvkohh,u\"", "\"ii\""], "raw": ["\"\"\n\"i\"\n\"h ,lpvvkohh,u\"\n\"h ,lpvvkohh,u\"\n\"h ,lpvvkohh,u\"", "\"\"\n\"i\"\n\"ii\"\n\"h ,lpvvkohh,u\"\n\"hh\""]}
+{"id": "sample_4", "distractors": ["\"      \"", "\"     \"", "\"       \""], "raw": ["\"      \"\n\"     \"\n\"       \"\n\"        \"\n\"         \""]}
+{"id": "sample_654", "distractors": ["\"ap?id\"", "\"aphid\"", "\"?phid\""], "raw": ["\"ap?id\"\n\"aphid\"\n\"?phid\"\n\"aph?d\"\n\"??h?d\""]}
+{"id": "sample_300", "distractors": ["[1, 3, 3]", "[1, 2, 1]", "[3, 2, 3]"], "raw": ["[1, 2, 3]\n[1, 3, 3]\n[1, 2, 1]\n[3, 2, 3]\n[1, 1, 1]"]}
+{"id": "sample_686", "distractors": ["{}", "{\"lorem ipsum\": None, \"dolor\": None}", "[[\"lorem ipsum\", \"dolor\"]]"], "raw": ["{\"lorem ipsum\": 12, \"dolor\": 23}\n{}\n{\"lorem ipsum\": None, \"dolor\": None}\n[[\"lorem ipsum\", \"dolor\"]]\nNone"]}
+{"id": "sample_695", "distractors": ["{None}", "{0: []}", "{0: [{}]}"], "raw": ["{}\n{None}\n{0: []}\n{0: [{}]}\n{0: [{}, {}]}"]}
+{"id": "sample_106", "distractors": ["[4, 16, -4, 18, 6, 6, 6]", "[4, 16, -4, 18, 6, 6, 2, 8, -2, 9, 3, 3]", "[4, 16, -4, 18, 6, 6, 4, 16, -4, 18, 6, 6]"], "raw": ["[4, 16, -4, 18, 6, 6, 6]\n[4, 16, -4, 18, 6, 6, 6]\n[4, 16, -4, 18, 6, 6, 6]\n[4, 16, -4, 18, 6, 6, 6]\n[4, 16, -4, 18, 6, 6, 6]", "[4, 16, -4, 18, 6, 6, 2, 8, -2, 9, 3, 3]\n[4, 16, -4, 18, 6, 6, 4, 16, -4, 18, 6, 6]\n[4, 16, -4, 18, 6, 6, 2, 8, -2, 9, 3, 3, 4, 16, -4, 18, 6, 6]\n[4, 16, -4, 18, 6, 6, 2, 8, -2, 9, 3, 3, 2, 8, -2, 9, 3, 3]\n[4, 16, -4, 18, 6, 6, 2, 8, -2, 9, 3, 3, 4, 16, -4, 18, 6, 6, 2, 8, -2, 9, 3, 3]"]}
+{"id": "sample_275", "distractors": ["{-1: \"a\", 0: \"b\", 1: \"c\"}", "{\"a\": \"a\", \"b\": \"b\", \"c\": \"c\"}", "{1: \"a\", 2: \"b\", 3: \"c\"}"], "raw": ["{\"a\": -1, \"b\": 0, \"c\": 1}\n{-1: \"a\", 0: \"b\", 1: \"c\"}\n{\"a\": \"a\", \"b\": \"b\", \"c\": \"c\"}\n{1: \"a\", 2: \"b\", 3: \"c\"}\n{}"]}
+{"id": "sample_495", "distractors": ["'a1234'", "'\u00e5'", "'a1234\u00e5r'"], "raw": ["'a1234'\n'\u00e5'\n'a1234\u00e5r'\n'1234\u00e5'\n'\u00e5a123'"]}
+{"id": "sample_190", "distractors": ["\"jiojic kld\"", "\"jiojic kld094398\"", "\"jiojic kldIIl\""], "raw": ["\"jiojic kld\"\n\"jiojic kld094398\"\n\"jiojic kldIIl\"\n\"jiojic kld094398IIl \"\n\"\""]}
+{"id": "sample_222", "distractors": ["\"0abba0b\"", "\"0aa0b\"", "\"0a0b\""], "raw": ["\"0abba0b\"\n\"0aa0b\"\n\"0a0b\"\n\"0b\"\n\"0aabbaa0b\""]}
+{"id": "sample_728", "distractors": ["\"u\"", "\"r\"", "\"ur\""], "raw": ["\"u\"\n\"r\"\n\"ur\"\n\"\"\n\"ru\""]}
+{"id": "sample_234", "distractors": ["1", "2", "8"], "raw": ["0\n1\n2\n8\n-1"]}
+{"id": "sample_462", "distractors": ["\"oo\"", "\"ll\"", "\"dd\""], "raw": ["\"oo\"\n\"ll\"\n\"dd\"\n\"bb\"\n\"pp\""]}
+{"id": "sample_329", "distractors": ["False", "None", "\"True\""], "raw": ["True\nFalse\nNone\n\"True\"\n1"]}
+{"id": "sample_364", "distractors": ["[3, False]", "[1, True]", "[[0, False], [3, False], [0, False], [1, True]]"], "raw": ["[3, False]\n[1, True]\n[[0, False], [3, False], [0, False], [1, True]]\n'error - no numbers or all zeros!'\n[]"]}
+{"id": "sample_253", "distractors": ["'kumwwfv'", "''", "'k'"], "raw": ["'umwwfv'\n'kumwwfv'\n''\n'k'\nNone"]}
+{"id": "sample_335", "distractors": ["'sjbrlfqmw?'", "'sjbrlfqmw'", "'sjbrf?mw'"], "raw": ["'sjbrfqmw'\n'sjbrlfqmw?'\n'sjbrlfqmw'\n'sjbrf?mw'\n''"]}
+{"id": "sample_311", "distractors": ["\"yes\"", "None", "True"], "raw": ["\"yes\"\n\"no\"\nNone\nTrue\nFalse"]}
+{"id": "sample_359", "distractors": ["['  dZwbSR', ' wijHeq', ' qluVok', ' dxjxbF']", "['dZwbSR  ', 'wijHeq  ', 'qluVok  ', 'dxjxbF  ']", "['  dZwbSR  ', '  wijHeq  ', '  qluVok  ', '  dxjxbF  ']"], "raw": ["['  dZwbSR', ' wijHeq', ' qluVok', ' dxjxbF']\n['dZwbSR  ', 'wijHeq  ', 'qluVok  ', 'dxjxbF  ']\n['dZwbSR', 'wijHeq', 'qluVok', 'dxjxbF']\n['  dZwbSR  ', '  wijHeq  ', '  qluVok  ', '  dxjxbF  ']\n['dZwbSR', ' wijHeq', ' qluVok', ' dxjxbF']"]}
+{"id": "sample_383", "distractors": ["\"ellod!p.kyp.exa.bi.y.hain\"", "\"ellod!p.nkyp.exa.bi.y.hain.\"", "\"ellod!p.nkyp.exa.bi.y.hain..\""], "raw": ["\"ellod!p.kyp.exa.bi.y.hain\"\n\"ellod!p.nkyp.exa.bi.y.hain\"\n\"ellod!p.nkyp.exa.bi.y.hain.\"\n\"ellod!p.nkyp.exa.bi.y.hain..\"\n\"\""]}
+{"id": "sample_433", "distractors": ["\"T,Dmreh,Sspp,G ,.tB,Vxk,Cct\"", "\"T,Dmreh,Sspp,T,G ,.tB,Vxk,Cct\"", "\"T,Dmreh,Sspp,G ,.tB,Vxk,Cct,\""], "raw": ["\"T,Dmreh,Sspp,G ,.tB,Vxk,Cct\"\n\"T,Dmreh,Sspp,T,G ,.tB,Vxk,Cct\"\n\"T,Dmreh,Sspp,G ,.tB,Vxk,Cct,\"\n\"T,Dmreh,Sspp,G ,.tB,Vxk,Cct,T\"\n\"T,Dmreh,Sspp,G ,.tB,Vxk,Cct, \""]}
+{"id": "sample_630", "distractors": ["{-9: 1, -7: 0}", "{1: 2, 0: 3}", "{1: -9, 0: -7}"], "raw": ["{-9: 1, -7: 0}\n{1: 2, 0: 3}\n{1: -9, 0: -7}\n{2: 1, 3: 0}\n{}"]}
+{"id": "sample_434", "distractors": ["-8", "10", "'Nuk'"], "raw": ["-8\n10\n'Nuk'\nNone\n-1"]}
+{"id": "sample_465", "distractors": ["{'wise king': 'north'}", "{'young king': 'north'}", "{}"], "raw": ["{'wise king': 'north'}\n{'young king': 'north'}\n{}\n{'wise king': 'north', 'young king': 'north'}\n{'wise king': '', 'young king': ''}"]}
+{"id": "sample_290", "distractors": ["\"bixaaaily\"", "\"abixaaaily\"", "\"\""], "raw": ["\"bixaaaily\"\n\"abixaaaily\"\n\"ABIXAAAILY\"\n\"\"\n\"al\""]}
+{"id": "sample_480", "distractors": ["\"mi\"", "\"siast\"", "\"misiast\""], "raw": ["\"\"\n\"mi\"\n\"siast\"\n\"misiast\"\n\"miast\""]}
+{"id": "sample_187", "distractors": ["None", "27", "0"], "raw": ["39\nNone\n27\nKeyError\nIndexError", "39\n27\nNone\n0\n-1"]}
+{"id": "sample_285", "distractors": ["0", "1", "2"], "raw": ["0\n1\n2\n3\n4\n5"]}
+{"id": "sample_546", "distractors": ["\"[NEGMENDS]\"", "\"\"", "\"None\""], "raw": ["\"Do you know who the other was? [NEGMENDS]\"\n\"[NEGMENDS]\"\n\"\"\n\"None\"\n\"[CHARRUNNERS]Do you know who the other was? [NEGMENDS]\""]}
+{"id": "sample_132", "distractors": ["'abcdabc'", "None", "False"], "raw": ["'abc'\n'abcdabc'\nNone\nFalse\nTrue"]}
+{"id": "sample_105", "distractors": ["\"permission is granted\"", "\"PERMISSION IS GRANTED\"", "\"PermissioN Is GrantEd\""], "raw": ["\"Permission Is Granted\"\n\"permission is granted\"\n\"PERMISSION IS GRANTED\"\n\"PermissioN Is GrantEd\"\nNone"]}
+{"id": "sample_348", "distractors": ["{563: 555, 133: \"None\"}", "{563: 555, 133: 0}", "{563: 555, 133: []}"], "raw": ["{563: 555, 133: None}\n{563: 555, 133: None}\n{563: 555, 133: None}\n{563: 555, 133: None}\n{563: 555, 133: None}", "{563: 555, 133: None}\n{563: 555, 133: \"None\"}\n{563: 555, 133: 0}\n{563: 555, 133: False}\n{563: 555, 133: []}"]}
+{"id": "sample_20", "distractors": ["'was,'", "'saw,'", "'sa,w'"], "raw": ["'was,'\n'saw,'\n',saw'\n'sa,w'\n'w,s,a'"]}
+{"id": "sample_21", "distractors": ["[1, 1, 2, 2, 2, 2]", "[1, 1, 2, 2, 2, 2, 2]", "[1, 1, 2, 2, 2, 2, 2, 2]"], "raw": ["[1, 1, 2, 2, 2]\n[1, 1, 2, 2, 2, 2]\n[1, 1, 2, 2, 2, 2, 2]\n[1, 1, 2, 2, 2, 2, 2, 2]\n[1, 1, 2, 2, 2, 2, 2, 2, 2]"]}
+{"id": "sample_9", "distractors": ["True", "None", "\"Error\""], "raw": ["True\nFalse\nNone\nError\nUndefined", "True\nNone\n0\n1\n\"Error\""]}
+{"id": "sample_785", "distractors": ["\"1  \"", "\"1\"", "\"11\""], "raw": ["\"1  \"\n\"1\"\n\"11\"\n\"10\"\n\"12\""]}
+{"id": "sample_762", "distractors": ["'This and cpanel'", "'This And Cpanel'", "'This And CpAnel'"], "raw": ["'this and cpanel'\n'This and cpanel'\n'This And Cpanel'\n'This And CpAnel'\n'This And Cpanel'"]}
+{"id": "sample_79", "distractors": ["\"0,1,2,3,4\"", "\"\"", "\"1\""], "raw": ["\"1,2,3,4\"\n\"0,1,2,3,4\"\n\"\"\n\"1\"\nNone"]}
+{"id": "sample_716", "distractors": ["[2, 1, 2, 3, 1, 6, 3, 8]", "[2, 1, 2, 3, 1, 6, 3, 8, None]", "None"], "raw": ["[2, 1, 2, 3, 1, 6, 3, 8]\n[]\n[2, 1, 2, 3, 1, 6, 3, 8, None]\nNone\n[2, 1, 2, 3, 1, 6, 3, 8, 2, 1, 2, 3, 1, 6, 3, 8]"]}
+{"id": "sample_58", "distractors": ["[-1, 0, 0, 1, 1, -1]", "[-1, 0, 0, 1, 1, 0]", "[-1, 0, 0, 1, 1, 1]"], "raw": ["[-1, 0, 0, 1, 1, -1]\n[-1, 0, 0, 1, 1, 0]\n[-1, 0, 0, 1, 1, 0]\n[-1, 0, 0, 1, 1, 1]\n[-1, 0, 0, 1, 1, -1]"]}
+{"id": "sample_177", "distractors": ["\"heY dUdE tHiS $Nd^ &*&ThIs@#\"", "\"HeY DuDe ThIs $nD^ &*&tHiS@#\"", "\"hey dude this $nd^ &*&this@\""], "raw": ["\"heY dUdE tHiS $Nd^ &*&ThIs@#\"\n\"HeY DuDe ThIs $nD^ &*&tHiS@#\"\n\"hey dude this $nd^ &*&this@\"\n\"Hey Dude This $nd^ &*&This@\"\n\"HEy DUdE THis $ND^ &*&THIS@\""]}
+{"id": "sample_330", "distractors": ["\" m n o \"", "\"m n o\"", "\"m4n2o\""], "raw": ["\" m n o \"\n\"m n o\"\n\" 4 2 \"\n\"m4n2o\"\n\"\""]}
+{"id": "sample_539", "distractors": ["[]", "['_']", "['', '_']"], "raw": ["[]\n['_']\n['', '_']\n['_', '']\n['', '', '_']"]}
+{"id": "sample_418", "distractors": ["\"qqq#qqq\"", "\"qqq\"", "\"qqq#qq\""], "raw": ["\"qqq#qqq\"\n\"qqqqq\"\n\"qqq\"\n\"qqq#qq\"\n\"qqq#qqq#\""]}
+{"id": "sample_334", "distractors": ["'nU'", "'00nU'", "'nU00'"], "raw": ["'nU'\n'00nU'\n'nU00'\n'00 9 rCSAzw lpA5BOsizLi7rlVr'\n'00nU 9 rCSAzw lpA5BOsizLi7rlVr'"]}
+{"id": "sample_607", "distractors": ["False", "None"], "raw": ["True\nFalse\nNone\n1\n0", "True\nFalse\nNone\n1\n0"]}
+{"id": "sample_68", "distractors": ["\"meunhwpvr.dq.\"", "\".dq.omeunhwpvr\"", "\"dq.omeunhwpvr\""], "raw": ["\"meunhwpvr.dq.\"\n\".dq.omeunhwpvr\"\n\"dq.omeunhwpvr\"\n\"omeunhwpvr.dq\"\n\"omeunhwpvr.dq.\""]}
+{"id": "sample_131", "distractors": ["-2", "0", "3"], "raw": ["-2\n0\n1\n3\n4"]}
+{"id": "sample_441", "distractors": ["{'37': 'forty-five', '23': 'what?'}", "{37: 'forty-five', 23: 'what?'}", "{'23': 'what?', 37: 'what?'}"], "raw": ["{'37': 'forty-five', '23': 'what?'}\n{37: 'forty-five', 23: 'what?'}\n{'23': 'what?', 37: 'forty-five'}\n{'23': 'what?', 37: 'what?'}\n{'23': 'what?', 37: None}"]}
+{"id": "sample_669", "distractors": ["\"fub\"", "\"bar\"", "\"imbalanced\""], "raw": ["\"fub\"\n\"bar\"\n\"imbalanced\"\n\"fubarbaz\"\n\"\""]}
+{"id": "sample_405", "distractors": ["[5, 3, 4, 0, 2, 3, 5]", "[6, 3, 4, 1, 2, 3, 5]", "[5, 2, 3, 4, 1, 2, 3, 5]"], "raw": ["[5, 3, 4, 1, 2, 3, 5]\n[5, 3, 4, 0, 2, 3, 5]\n[5, 3, 4, 1, 2, 3, 5]\n[5, 3, 4, 1, 2, 3, 5]\n[5, 3, 4, 1, 2, 3, 5]", "[5, 3, 4, 1, 2, 3, 5]\n[6, 3, 4, 1, 2, 3, 5]\n[5, 2, 3, 4, 1, 2, 3, 5]\n[5, 3, 4, 1, 2, 3, 5, 6]\n[5, 3, 4, 1, 2, 3, 5, 7]"]}
+{"id": "sample_231", "distractors": ["3", "1", "0"], "raw": ["3\n1\n2\n0\n4"]}
+{"id": "sample_409", "distractors": ["\"quest\"", "\"querist\"", "\"Querist\""], "raw": ["\"quest\"\n\"querist\"\n\"Querist\"\n\"Querist\"\n\"queriSt\""]}
+{"id": "sample_467", "distractors": ["{\"a\": 0}", "{\"a\": 1}", "{\"a\": 2}"], "raw": ["{}\n{\"a\": 0}\n{\"a\": 1}\n{\"a\": 2}\n{\"a\": 3}"]}
+{"id": "sample_680", "distractors": ["\"we32r71g72ug94823658*324\"", "\"we@32r71g72ug94=(823658*!@324\"", "\"\""], "raw": ["\"we32r71g72ug94823658*324\"\n\"we@32r71g72ug94=(823658*!@324\"\n\"we32r71g72ug94823658324\"\n\"\"\n\"we32r71g72ug94823658*324!\""]}
+{"id": "sample_634", "distractors": ["\"bice\"", "\"biou\"", "\"boua\""], "raw": ["\"bice\"\n\"biou\"\n\"boua\"\n\"bica\"\n\"biao\""]}
+{"id": "sample_406", "distractors": ["True", "None", "\"True\""], "raw": ["True\nFalse\nNone\n\"True\"\n\"False\""]}
+{"id": "sample_83", "distractors": [], "raw": ["-1:-1\n2:3\n4:3\n0:3\n6:3", "-1:-1\n0:3\n1:2\n2:4\n3:5"]}
+{"id": "sample_697", "distractors": ["('not it', '', '')", "('n', 'o', 't')", "(None, None, None)"], "raw": ["('not it', '', '')\n('n', 'o', 't')\n('', '', 'not it')\n(None, None, None)\n('not', ' ', 'it')"]}
+{"id": "sample_102", "distractors": ["[0]", "[1]", "[2]"], "raw": ["[]\n[0]\n[1]\n[2]\n[3]"]}
+{"id": "sample_186", "distractors": ["\"p v t s o\"", "\"pvt so\"", "\"p vt so\""], "raw": ["\"pvtso\"\n\"p v t s o\"\n\"pvt so\"\n\"p vt so\"\n\"p v t s o \""]}
+{"id": "sample_286", "distractors": ["[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]", "[1, 2, 3, 4, 5, 6, 7, 8, 9, 11]", "None"], "raw": ["[1, 2, 3, 4, 11, 6, 7, 8, 9, 10]\n[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\nno\n[1, 2, 3, 4, 5, 6, 7, 8, 9, 11]\nNone"]}
+{"id": "sample_309", "distractors": ["'faqo osax f'", "'faqo osax'", "'faqo osax ff'"], "raw": ["'faqo osax f'\n'faqo osax'\n'faqo osax f'\n'faqo osax ff'\n''"]}
+{"id": "sample_203", "distractors": ["{'a': 3}", "{'b': -1}", "{'c': 'Dum'}"], "raw": ["{}\n{'a': 3}\n{'b': -1}\n{'c': 'Dum'}\nNone"]}
+{"id": "sample_121", "distractors": ["\"1\"", "\"001\"", "\"01\""], "raw": ["\"1\"\n\"001\"\n\"01\"\n\"none\"\n\"1,001\""]}
+{"id": "sample_737", "distractors": ["0", "2", "3"], "raw": ["0\n1\n2\n3\n4"]}
+{"id": "sample_100", "distractors": ["{'1': 'a', 1: 'b'}", "{}", "{'1': 'a'}"], "raw": ["{'1': 'a', 1: 'b'}\n{'1': 'b'}\n{}\n{'1': 'a'}\n{'1': 'b', 1: 'a'}"]}

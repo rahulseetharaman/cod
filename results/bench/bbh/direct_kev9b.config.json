@@ -1,0 +1,15 @@
+{
+ "dataset": "bbh",
+ "run": "direct_kev9b",
+ "n_sample": 506,
+ "arm": "direct",
+ "decider": "kev9b",
+ "writer": null,
+ "teacher": null,
+ "examples_file": "results/bench/bbh/examples_9b.jsonl",
+ "n_examples": 0,
+ "max_steps": 3,
+ "branching": 3,
+ "readout": null,
+ "started": "2026-12-05 10:29:41"
+}

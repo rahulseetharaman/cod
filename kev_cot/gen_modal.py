@@ -15,13 +15,14 @@ import os
 import modal
 
 GEN_MODEL = os.environ.get("GEN_MODEL", "Qwen/Qwen3.5-4B-Base")
-GEN_APP = os.environ.get("GEN_APP", "kev-backbone")      # second model: GEN_APP=kev-teacher GEN_MODEL=Qwen/Qwen3.5-4B
+GEN_APP = os.environ.get("GEN_APP", "kev-backbone")
+GEN_MAX = os.environ.get("GEN_MAX", "8")                  # max GPU containers      # second model: GEN_APP=kev-teacher GEN_MODEL=Qwen/Qwen3.5-4B
 image = (
     modal.Image.debian_slim(python_version="3.13")
     .uv_pip_install("torch==2.8.0", "transformers==5.17.0", "accelerate==1.15.0", "tokenizers==0.23.2",
                     "huggingface-hub==1.32.0", "fastapi[standard]")
     .uv_pip_install("flash-linear-attention==0.5.2", "triton==3.7.1")
-    .env({"HF_HOME": "/hf", "GEN_MODEL": GEN_MODEL, "GEN_APP": GEN_APP, "TOKENIZERS_PARALLELISM": "false", "PYTHONUNBUFFERED": "1",
+    .env({"HF_HOME": "/hf", "GEN_MODEL": GEN_MODEL, "GEN_APP": GEN_APP, "GEN_MAX": GEN_MAX, "TOKENIZERS_PARALLELISM": "false", "PYTHONUNBUFFERED": "1",
           "TRITON_CACHE_DIR": "/hf/triton-cache"})
 )
 app = modal.App(GEN_APP)
@@ -29,7 +30,7 @@ hf = modal.Volume.from_name("kev-hf-cache", create_if_missing=True)
 
 
 @app.cls(image=image, gpu=os.environ.get("GEN_GPU", "L40S"), volumes={"/hf": hf}, timeout=600,
-         scaledown_window=300, startup_timeout=900, max_containers=8, secrets=[modal.Secret.from_name("kev-serve-key")])
+         scaledown_window=300, startup_timeout=900, max_containers=int(GEN_MAX), secrets=[modal.Secret.from_name("kev-serve-key")])
 @modal.concurrent(max_inputs=1)   # HF generate serialises on one GPU: scale out instead
 class Gen:
     @modal.enter()
@@ -100,7 +101,7 @@ class Gen:
                     logits = self.model(**ids).logits[0, -1].float()
                 p = torch.softmax(logits[label_ids], dim=0).tolist()
                 res.append({"probs": p, "finished": finished, "chain_tokens": len(tok.encode(c)) if think else 0,
-                            "chain": c[-1500:] if think else ""})
+                            "chain": c if think else ""})   # full chain (was truncated to 1,500 chars)
             return {"chains": res}
 
         return api
