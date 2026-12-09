@@ -158,3 +158,137 @@ reason and read out its own answer (84–85% on the same questions).
 a stronger answerer's step answers into Kev (arm C of the distillation proposal in `reasoning_findings.md`), or
 answer the steps with a stronger model. Since the step answers already decide the outcome, the cheaper route is
 the reasoning readout.
+
+## Better tree search: information gain, backtracking, ensembling (100 questions per dataset)
+
+`run_tot_ig`, `run_tot_bt`, `run_tot_ens` in `musr/run_musr_chain.py`; arms `tot_ig`, `tot_bt`, `tot_ens` in
+`bench/run_bench.py`. Same step writers (each Kev's own backbone), examples and 100-question subsets as above.
+24 runs, 0 failed calls, $36 of Modal GPU (billing report, Dec 7–8). All settings were fixed before any result was seen.
+
+Shared changes from the greedy confidence tree:
+- **Step score = expected decision change (EDC):** for each proposed step, the decider's final distribution is
+  computed for every possible answer; EDC = Σ_a q_T(a) · TVD(p(C | path + a), p(C | path)), with the decider's
+  step-answer distribution q tempered (T = 2) so an overconfident step answer does not zero the score.
+- **No forced first step:** a step is kept only if EDC ≥ 0.05; otherwise the direct answer stands.
+- **New filter:** steps that re-ask the final question in other words ("what is the final return value of
+  f(…)?") are rejected. The greedy tree had kept such steps on 61 of 100 CRUXEval questions for Kev-4B, but they
+  were net neutral there (6 fixed / 5 broken; reverting them to direct changes its score 59.8% → 59.5%), so the filter
+  alone does not explain the gains below.
+
+| Variant | Search | Answer |
+|---|---|---|
+| Information gain | greedy, keep the highest-EDC step, ≤ 3 steps | decider's answer with the path (also logged: a hedged answer averaging over the last step's possible answers) |
+| Backtracking | depth-first, steps tried by EDC; a step the decider cannot answer reliably ("unclear" or p < 0.5) is a dead end → try the next step, else go back up; ≤ 5 writer calls | the first path that ends without a dead end, else direct |
+| Ensemble | every informative first step (≤ 3) starts its own path, each extended greedily by EDC | average of the paths' final distributions (also logged: majority vote) |
+
+| Decider | Method | MuSR | CLadder | BBH | CRUXEval | **Pooled (400)** | vs direct: fixed / broke | p |
+|---|---|---|---|---|---|---|---|---|
+| Kev-4B | direct | 52.0% | 61.0% | 64.0% | 56.0% | 58.2% | — | — |
+| Kev-4B | greedy confidence tree | 52.0% | 66.0% | 64.0% | 57.0% | 59.8% | 36 / 30 | 0.54 |
+| Kev-4B | **information gain** | 57.0% | 68.0% | 65.0% | 65.0% | **63.7%** | 57 / 35 | **0.028** |
+| Kev-4B | **backtracking** | 53.0% | 67.0% | 66.0% | 68.0% | **63.5%** | 45 / 24 | **0.015** |
+| Kev-4B | **ensemble** | 57.0% | 68.0% | 64.0% | 64.0% | **63.2%** | 48 / 28 | **0.029** |
+| Kev-9B | direct | 52.0% | 68.0% | 65.0% | 64.0% | 62.3% | — | — |
+| Kev-9B | greedy confidence tree | 50.0% | 67.0% | 65.0% | 65.0% | 61.8% | 26 / 28 | 0.89 |
+| Kev-9B | information gain | 54.0% | 65.0% | 65.0% | 70.0% | 63.5% | 39 / 34 | 0.64 |
+| Kev-9B | **backtracking** | 60.0% | 71.0% | 67.0% | 65.0% | **65.8%** | 36 / 22 | 0.087 |
+| Kev-9B | **ensemble** | 55.0% | 71.0% | 68.0% | 69.0% | **65.8%** | 49 / 35 | 0.16 |
+
+Alternative answers (pooled): information gain, hedged answer: Kev-4B 63.2% (56 / 36, p = 0.047), Kev-9B 63.2%
+(39 / 35); ensemble, majority vote: Kev-4B 62.0%, Kev-9B 64.5%. Averaging the paths beats voting for both sizes.
+
+How often each variant reasoned (400 questions):
+
+| | Steps / question | Questions with no step (direct answer) | Picks changed | Search behaviour |
+|---|---|---|---|---|
+| Kev-4B greedy | 2.07 | 17 | 91 | — |
+| Kev-4B info gain | 2.05 | 59 | 116 | — |
+| Kev-4B backtracking | 1.45 | 142 | 86 | 2.3 writer calls / q, 298 dead ends, 161 backtracks |
+| Kev-4B ensemble | 1.94 | 74 | 93 | paths per question: 0: 74, 1: 75, 2: 90, 3: 161 |
+| Kev-9B greedy | 1.99 | 16 | 71 | — |
+| Kev-9B info gain | 2.05 | 73 | 92 | — |
+| Kev-9B backtracking | 1.75 | 110 | 74 | 2.4 writer calls / q, 183 dead ends, 76 backtracks |
+| Kev-9B ensemble | 2.08 | 71 | 103 | paths per question: 0: 71, 1: 75, 2: 108, 3: 146 |
+
+Per dataset fixed / broke against direct (MuSR, CLadder, BBH, CRUXEval): Kev-4B information gain 13/8, 16/9, 10/9,
+18/9; backtracking 12/11, 11/5, 4/2, 18/6; ensemble 12/7, 16/9, 8/8, 12/4. Kev-9B information gain 11/9, 5/8, 11/11,
+12/6; backtracking 13/5, 8/5, 8/6, 7/6; ensemble 13/10, 11/8, 14/11, 11/6.
+
+**Findings**
+
+1. **The search rule was part of the problem.** All three variants beat the greedy confidence tree for both sizes.
+   For Kev-4B each is significant on its own (+5.0 to +5.5, p = 0.015–0.029), against +1.6 for the greedy tree.
+   For Kev-9B, backtracking and the ensemble reach +3.5 (p = 0.09 and 0.16), against −0.5 for the greedy tree.
+2. **The common ingredient is not trusting every step.** All three variants can decline to reason when no step is
+   informative (59–142 of 400 questions end with no step, against 16–17 for the greedy tree), and none rewards
+   confirmation. Backtracking also drops steps Kev cannot answer reliably (183–298 dead ends), and the ensemble
+   averages over several paths, so one wrong step answer counts for less. All three work around the bottleneck the
+   diagnosis found, wrong step answers, instead of trusting them.
+3. **Backtracking is the most consistent across sizes** (+5.3 Kev-4B, +3.5 Kev-9B) and the cheapest (2.3–2.4
+   writer calls per question, against about 7 for the ensemble). For Kev-9B its gains are on MuSR (13 / 5) and
+   CLadder (8 / 5), where Kev-9B has no answer lean to correct, so this is not the bias correction behind the
+   greedy tree's 4B gain.
+4. **Part of Kev-4B's gain is still bias correction.** Kev-4B's lean towards option A on CRUXEval (mismatch with
+   the gold distribution 0.15) drops to 0.05 with information gain and 0.07 with the ensemble. Backtracking's CRUXEval
+   gain (18 / 6) is not explained this way: the lean only moves 0.15 → 0.13.
+5. **Still far from reasoning-to-readout.** The best Kev tree (65.8% for Kev-9B) remains about 19 points below
+   Qwen3.5-9B reasoning and reading out its own answer (84.8%) on the same questions.
+
+**Where the gain comes from: skipping vs better steps.** A question is *skipped* when the tree ends with no step kept, so the reported answer is Kev's direct answer, with nothing added to its input. The questions a variant skips are mostly ones Kev already
+gets right (direct accuracy 67–85%, confidence 0.67–0.88) and the ones it reasons on are its uncertain ones (direct
+accuracy 53–58%, confidence 0.61–0.68), so the score routes reasoning to where it can help. Why questions were
+skipped: no step reached EDC ≥ 0.05 (48–60 per run); for backtracking, every informative step was a dead end (79
+for Kev-4B, 35 for Kev-9B); all proposals filtered out (11–18). But skipping itself is worth little: on the skipped
+questions the old greedy tree was only net −5 to 0. Most of the gain is better reasoning on the questions where the
+variants do reason. Net fixes on those same questions (fixed − broke):
+
+| | Old greedy tree on the skipped questions | Old greedy tree on the reasoned-on questions | New variant on the reasoned-on questions |
+|---|---|---|---|
+| Kev-4B info gain | −1 | +7 | **+22** |
+| Kev-4B backtracking | −5 | +11 | **+21** |
+| Kev-4B ensemble | −2 | +8 | **+21** |
+| Kev-9B info gain | −1 | −1 | +5 |
+| Kev-9B backtracking | −2 | 0 | **+14** |
+| Kev-9B ensemble | 0 | −2 | **+14** |
+
+So finding 2 should be read mainly as "pick informative steps and do not trust unreliable answers"; declining to
+reason is a minor part.
+
+**When exactly a question is skipped.** For each proposed step the decider's final distribution is computed for
+every possible step answer; the step's score (EDC) is how far those distributions move from the current one,
+weighted by the decider's (tempered) probability of each step answer. A question is skipped when:
+- information gain and ensemble: none of the first 3 proposals scores EDC ≥ 0.05, or all 3 are filtered out;
+- backtracking: the same, or every step with EDC ≥ 0.05 was a dead end (the decider answered it "unclear" or with
+  p < 0.5), so the search backed out to the root.
+
+Neither rule looks at the confidence of the final answer. But when Kev is already sure, no step answer moves it,
+so skipping concentrates on confident questions. Skip rate by Kev's direct confidence (400 questions):
+
+| | conf < 0.5 | 0.5–0.7 | 0.7–0.9 | 0.9–1.0 |
+|---|---|---|---|---|
+| Kev-4B info gain | 5% (5/97) | 5% (7/142) | 16% (18/113) | **60%** (29/48) |
+| Kev-4B backtracking | 34% (33/97) | 27% (38/142) | 36% (41/113) | **62%** (30/48) |
+| Kev-4B ensemble | 6% (6/97) | 13% (18/142) | 19% (21/113) | **60%** (29/48) |
+| Kev-9B info gain | 5% (3/61) | 6% (7/117) | 14% (19/134) | **50%** (44/88) |
+| Kev-9B backtracking | 16% (10/61) | 16% (19/117) | 23% (31/134) | **57%** (50/88) |
+| Kev-9B ensemble | 3% (2/61) | 5% (6/117) | 13% (18/134) | **51%** (45/88) |
+
+Backtracking also skips many low-confidence questions through its dead-end exit: its dead ends have a median
+step-answer confidence of 0.43 (Kev-4B, 298 dead ends, 76 answered "unclear") and 0.46 (Kev-9B, 183, 68 "unclear").
+It is unsure about a sub-question, not about the final answer.
+
+Skipped questions per run, by dataset and by reason:
+
+| Decider | Variant | Skipped (of 400) | MuSR | CLadder | BBH | CRUXEval | No step with EDC ≥ 0.05 | All informative steps dead ends | All proposals filtered |
+|---|---|---|---|---|---|---|---|---|---|
+| Kev-4B | information gain | 59 (15%) | 15 | 17 | 17 | 10 | 48 | — | 11 |
+| Kev-4B | backtracking | 142 (36%) | 20 | 47 | 45 | 30 | 51 | 79 | 12 |
+| Kev-4B | ensemble | 74 (19%) | 19 | 24 | 19 | 12 | 60 | — | 14 |
+| Kev-9B | information gain | 73 (18%) | 13 | 22 | 20 | 18 | 55 | — | 18 |
+| Kev-9B | backtracking | 110 (28%) | 16 | 39 | 38 | 17 | 60 | 35 | 15 |
+| Kev-9B | ensemble | 71 (18%) | 13 | 20 | 22 | 16 | 53 | — | 18 |
+| Kev-4B / Kev-9B | old greedy tree | 17 / 16 (4%) | | | | | — | — | 17 / 16 |
+
+**Caveats.** Six variant-vs-direct tests: with a Bonferroni correction (× 6) the Kev-4B results become
+p ≈ 0.09–0.17, so individually they are suggestive. That three different searches agree, for both sizes, is
+stronger evidence than any single p-value. 100 questions per dataset; the pooled numbers are the reliable ones.

@@ -135,6 +135,26 @@ Holding each tree's kept steps fixed and swapping who answers them and who decid
   deciders react to steps about equally (a step flips the pick 22% vs 25% of the time).
 - **Implication:** improve step answering (distil a stronger answerer into Kev), not step writing.
 
+### Better tree search: information gain, backtracking, ensembling (400 questions; details in [bench/RESULTS.md](bench/RESULTS.md))
+
+Steps are scored by expected decision change (how much the decider's answer would move across the step's possible
+answers), a step is kept only if it scores ≥ 0.05 (no forced first step), and steps that re-ask the final question
+are filtered.
+
+| Decider | Direct | Greedy confidence tree | Information gain | Backtracking | Ensemble |
+|---|---|---|---|---|---|
+| Kev-4B | 58.2% | 59.8% | **63.7%** (p = 0.028) | **63.5%** (p = 0.015) | **63.2%** (p = 0.029) |
+| Kev-9B | 62.3% | 61.8% | 63.5% | **65.8%** (p = 0.087) | **65.8%** (p = 0.16) |
+
+- **The search rule was part of the problem:** all three beat the greedy confidence tree at both sizes.
+- **The gain comes mainly from better reasoning on the questions Kev is unsure about** (net +14 to +22 there, against
+  −2 to +11 for the greedy tree), by picking steps that would change the decision and not trusting shaky step
+  answers.
+- **Questions are skipped** (no step kept, direct answer stands) 15–36% of the time, mostly when Kev is already
+  confident; skipping itself is worth only 0–5 questions.
+- **Backtracking is the most consistent and cheapest** (about 2.4 writer calls per question). The best Kev tree
+  (65.8%) is still about 19 points below the reasoning readout (84.8%).
+
 ## Next experiment (proposed, not run): distilling into Kev
 
 Distilling Jev's intermediate steps so that Kev + tree of thought reaches Jev would be a strong result only if

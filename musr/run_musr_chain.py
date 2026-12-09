@@ -57,7 +57,14 @@ def restates_question(step_q: str, rec: dict) -> bool:
     a, b = _words(step_q), _words(rec["question"])
     if a and b and len(a & b) / len(a | b) >= 0.6:
         return True
-    return bool(re.search(r"murderer|killed|would look|look for|look to find|allocate", step_q.lower()))
+    if re.search(r"murderer|killed|would look|look for|look to find|allocate", step_q.lower()):
+        return True
+    return bool(FINAL_Q.search(step_q.lower()))
+
+
+FINAL_Q = re.compile(r"final (answer|return value|value|result|output)|return value of the (function|call)|"
+                     r"what (does|will) (the )?(function|call|function call|`?f\b)[^?]* return|"
+                     r"what is the (return value|output) of (the )?(function call |call )?`?f\(")
 
 
 # ── Example chains from Qwen 9B ───────────────────────────────────────────────
@@ -299,6 +306,157 @@ def run_tot_sep(rec, examples, example_qs):
             break
         path.append(best["answered"])
     return path, {"tree": tree}
+
+
+IG_TEMP, MIN_EDC = 2.0, 0.05   # fixed before any tot_ig result was seen
+
+
+def _tvd(a, b):
+    return 0.5 * sum(abs(x - y) for x, y in zip(a, b))
+
+
+def _branch(rec, path, st, cur):
+    """Answer a proposed step and score it by expected decision change (see run_tot_ig)."""
+    story, question, choices = rec["narrative"], rec["question"], rec["choices"]
+    _, q = kev_choose(with_path(story, path), st["q"], st["options"])
+    dists = [kev_choose(with_path(story, path + [{**st, "answer": a, "p": qa}]), question, choices)[1]
+             for a, qa in zip(st["options"], q)]
+    w = [x ** (1 / IG_TEMP) for x in q]
+    edc = sum(t / sum(w) * _tvd(d, cur) for t, d in zip(w, dists))
+    pbar = [sum(qa * d[c] for qa, d in zip(q, dists)) for c in range(len(choices))]
+    mi = sum(qa * sum(d[c] * math.log(d[c] / pbar[c]) for c in range(len(d)) if d[c] > 0 and pbar[c] > 0)
+             for qa, d in zip(q, dists))
+    k = max(range(len(q)), key=q.__getitem__)
+    return {"step": {**st, "answer": st["options"][k], "p": round(q[k], 3)}, "edc": round(edc, 4), "mi": round(mi, 4),
+            "q": [round(x, 4) for x in q], "pbar": pbar, "after": dists[k],
+            "final_if": {a: [round(x, 4) for x in d] for a, d in zip(st["options"], dists)}}
+
+
+def _expand(rec, examples, example_qs, path, cur):
+    """One writer call (3 sampled proposals) -> scored branches, best first."""
+    proposals = [parse_step(t) for t in next_steps(chain_prompt(rec, examples, path), TOT_BRANCH, sample=True)]
+    seen, branches = set(), []
+    for st in proposals:
+        if not valid(st, rec, path, example_qs) or _norm(st["q"]) in seen:
+            continue
+        seen.add(_norm(st["q"]))
+        branches.append(_branch(rec, path, st, cur))
+    return sorted(branches, key=lambda b: -b["edc"])
+
+
+def _log(branches):
+    return [{"q": b["step"]["q"], "answer": b["step"]["answer"], "edc": b["edc"], "mi": b["mi"], "q_dist": b["q"],
+             "final_if": b["final_if"]} for b in branches]
+
+
+DEAD_P, BT_BUDGET = 0.5, 5      # backtracking: a step is a dead end if answered "unclear" or with p < DEAD_P
+
+
+def run_tot_bt(rec, examples, example_qs):
+    """Backtracking search with the same value-of-information score. Depth-first: at each node try the informative
+    steps (edc >= MIN_EDC) best first; a step the decider cannot answer reliably (answer "unclear" or p < DEAD_P)
+    is a dead end, so the next-best step is tried, and if every informative step at a node is a dead end the search
+    returns to the parent and tries its next step. A node with no informative step ends the path there (success).
+    At most BT_BUDGET writer calls per question; with no successful path the direct answer stands."""
+    _, cur0 = kev_choose(rec["narrative"], rec["question"], rec["choices"])
+    log, budget = [], [BT_BUDGET]
+
+    def dfs(path, cur, depth):
+        if depth >= MAX_STEPS or budget[0] <= 0:
+            return path, cur
+        budget[0] -= 1
+        branches = _expand(rec, examples, example_qs, path, cur)
+        info = [b for b in branches if b["edc"] >= MIN_EDC]
+        log.append({"depth": depth, "path": [s["q"] for s in path], "branches": _log(branches)})
+        if not info:
+            return path, cur                                   # nothing informative left: stop here
+        for b in info:
+            if b["step"]["answer"].lower() == "unclear" or b["step"]["p"] < DEAD_P:
+                log.append({"depth": depth, "dead_end": b["step"]["q"], "answer": b["step"]["answer"], "p": b["step"]["p"]})
+                continue
+            res = dfs(path + [b["step"]], b["after"], depth + 1)
+            if res is not None:
+                return res
+        log.append({"depth": depth, "backtrack": True})
+        return None                                            # every informative step here was a dead end
+
+    res = dfs([], cur0, 0)
+    path, cur = res if res is not None else ([], cur0)
+    return path, {"tree": log, "writer_calls": BT_BUDGET - budget[0], "final_probs": [round(x, 4) for x in cur]}
+
+
+def run_tot_ens(rec, examples, example_qs):
+    """Ensemble: every informative first step (edc >= MIN_EDC, up to TOT_BRANCH) starts its own path, extended
+    greedily by the same score; the answer averages the decider's final distributions over the paths (also a
+    majority vote is logged). With no informative first step the direct answer stands."""
+    _, cur0 = kev_choose(rec["narrative"], rec["question"], rec["choices"])
+    first = _expand(rec, examples, example_qs, [], cur0)
+    log = [{"depth": 0, "path": [], "branches": _log(first)}]
+    paths = []
+    for b in [b for b in first if b["edc"] >= MIN_EDC]:
+        path, cur = [b["step"]], b["after"]
+        for depth in range(1, MAX_STEPS):
+            nxt = [x for x in _expand(rec, examples, example_qs, path, cur) if x["edc"] >= MIN_EDC]
+            log.append({"depth": depth, "path": [s["q"] for s in path], "branches": _log(nxt)})
+            if not nxt:
+                break
+            path, cur = path + [nxt[0]["step"]], nxt[0]["after"]
+        paths.append({"path": path, "final": [round(x, 4) for x in cur]})
+    if not paths:
+        return [], {"tree": log, "paths": [], "final_probs": [round(x, 4) for x in cur0]}
+    k = len(rec["choices"])
+    mean = [sum(p["final"][c] for p in paths) / len(paths) for c in range(k)]
+    votes = [max(range(k), key=p["final"].__getitem__) for p in paths]
+    return paths[0]["path"], {"tree": log, "paths": paths, "final_probs": [round(x, 4) for x in mean],
+                              "vote": max(set(votes), key=votes.count)}
+
+
+def run_tot_ig(rec, examples, example_qs):
+    """Tree of thought with value-of-information selection (beam 1, 3 proposals per depth, up to MAX_STEPS).
+
+    For each proposed step: q = the decider's distribution over the step's answers; for every possible answer a,
+    p(C | path + a) = the decider's final distribution if the answer were a. Scores, all logged:
+      edc = sum_a q_T(a) * TVD(p(C | path + a), p(C | path))   expected decision change, q tempered (T = IG_TEMP) so
+                                                               an overconfident step answer does not zero the value
+      mi  = sum_a q(a) * KL(p(C | path + a) || p_bar)           mutual information (as in run_tot_sep), for reference
+    The step with the highest edc is kept only if edc >= MIN_EDC (no forced first step: otherwise the direct answer
+    stands). The kept step carries the decider's argmax answer. Also returned: the marginal final distribution
+    sum_a q(a) p(C | path_before_last + a) of the last kept step, which hedges over a possibly wrong step answer."""
+    story, question, choices = rec["narrative"], rec["question"], rec["choices"]
+    path, tree, marginal = [], [], None
+    _, cur = kev_choose(story, question, choices)
+    for _ in range(MAX_STEPS):
+        proposals = [parse_step(t) for t in next_steps(chain_prompt(rec, examples, path), TOT_BRANCH, sample=True)]
+        seen, branches = set(), []
+        for st in proposals:
+            if not valid(st, rec, path, example_qs) or _norm(st["q"]) in seen:
+                continue
+            seen.add(_norm(st["q"]))
+            _, q = kev_choose(with_path(story, path), st["q"], st["options"])
+            dists = []
+            for a, qa in zip(st["options"], q):
+                _, pc = kev_choose(with_path(story, path + [{**st, "answer": a, "p": qa}]), question, choices)
+                dists.append(pc)
+            w = [x ** (1 / IG_TEMP) for x in q]
+            qt = [x / sum(w) for x in w]
+            edc = sum(t * _tvd(d, cur) for t, d in zip(qt, dists))
+            pbar = [sum(qa * d[c] for qa, d in zip(q, dists)) for c in range(len(choices))]
+            mi = sum(qa * sum(d[c] * math.log(d[c] / pbar[c]) for c in range(len(d)) if d[c] > 0 and pbar[c] > 0)
+                     for qa, d in zip(q, dists))
+            k = max(range(len(q)), key=q.__getitem__)
+            branches.append({"step": {**st, "answer": st["options"][k], "p": round(q[k], 3)}, "edc": round(edc, 4),
+                             "mi": round(mi, 4), "q": [round(x, 4) for x in q], "pbar": pbar,
+                             "after": dists[k], "final_if": {a: [round(x, 4) for x in d] for a, d in zip(st["options"], dists)}})
+        tree.append([{"q": b["step"]["q"], "answer": b["step"]["answer"], "edc": b["edc"], "mi": b["mi"],
+                      "q_dist": b["q"], "final_if": b["final_if"]} for b in branches])
+        if not branches:
+            break
+        best = max(branches, key=lambda b: b["edc"])
+        if best["edc"] < MIN_EDC:
+            break
+        path.append(best["step"])
+        cur, marginal = best["after"], [round(x, 4) for x in best["pbar"]]
+    return path, {"tree": tree, "marginal_probs": marginal}
 
 
 OP_Q = re.compile(r"place (.+?) would look to find the (.+?) given the story")

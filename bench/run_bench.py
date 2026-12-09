@@ -286,7 +286,7 @@ def make_examples(ds: str):
 
 def configure(args):
     """Point the shared modules at the right endpoints BEFORE importing them (they read env at import)."""
-    if args.arm in ("direct", "tot"):
+    if args.arm in ("direct", "tot", "tot_ig", "tot_bt", "tot_ens"):
         if args.decider == "jev":
             os.environ.update(KEV_URL="https://api.typesafe.ai", DECIDER_MODEL="jev-1.14.0",
                               DECIDER_API_KEY=os.environ["JEV_API_KEY"])
@@ -294,12 +294,14 @@ def configure(args):
             os.environ.update(KEV_URL=os.environ[{"kev4b": "KEV4B_URL", "kev9b": "KEV9B_URL"}[args.decider]],
                               DECIDER_MODEL="kev-latest")
             os.environ.pop("DECIDER_API_KEY", None)
-    if args.arm == "tot":
+    if args.arm in ("tot", "tot_ig", "tot_bt", "tot_ens"):
         os.environ["GEN_URL"] = os.environ[{"4b": "GEN4B_URL", "9b": "GEN9B_URL"}[args.writer]]
 
 
 def run_name(args) -> str:
     return {"direct": f"direct_{args.decider}", "tot": f"tot_w{args.writer}_{args.decider}",
+            "tot_ig": f"totig_w{args.writer}_{args.decider}", "tot_bt": f"totbt_w{args.writer}_{args.decider}",
+            "tot_ens": f"totens_w{args.writer}_{args.decider}",
             "readout": f"readout_{args.teacher}"}[args.arm]
 
 
@@ -374,7 +376,7 @@ def run(args):
     done = {r["id"] for r in read_jsonl(out_f)} if out_f.exists() else set()
     keep = subset_ids(sample, args.n) if args.n else None
     todo = [r for r in sample if r["id"] not in done and (keep is None or r["id"] in keep)][:args.limit]
-    exs = [json.loads(l) for l in open(examples_file(ds))] if args.arm == "tot" else []
+    exs = [json.loads(l) for l in open(examples_file(ds))] if args.arm.startswith("tot") else []
     example_qs = {C._norm(s["q"]) for e in exs for s in e["steps"]}
     install_tracing(C, lambda: getattr(_tl, "story", ""))
     with open(out_dir / f"{name}.config.json", "w") as f:
@@ -395,12 +397,23 @@ def run(args):
             if args.arm == "direct":
                 pick, probs = C.kev_choose(r["narrative"], r["question"], r["choices"])
                 row.update(pick=pick, probs=[round(p, 4) for p in probs])
-            elif args.arm == "tot":
+            elif args.arm.startswith("tot"):
                 chosen = pick_examples(ds, r, exs, by_id)
                 blocks = [C.example_block(e, by_id) for e in chosen]
                 d, dp = C.kev_choose(r["narrative"], r["question"], r["choices"])
-                path, extra = C.run_tot(r, blocks, example_qs)
-                pick, probs = C.kev_choose(C.with_path(r["narrative"], path), r["question"], r["choices"])
+                path, extra = {"tot": C.run_tot, "tot_ig": C.run_tot_ig, "tot_bt": C.run_tot_bt,
+                               "tot_ens": C.run_tot_ens}[args.arm](r, blocks, example_qs)
+                if args.arm == "tot_ig":       # hedged answer: marginal over the last kept step's possible answers
+                    m = extra.get("marginal_probs") or dp
+                    extra["pick_marginal"] = max(range(len(m)), key=m.__getitem__)
+                    extra["correct_marginal"] = extra["pick_marginal"] == r["answer_index"]
+                if extra.get("final_probs"):          # bt / ens: answer from the search itself
+                    probs = extra["final_probs"]
+                    pick = max(range(len(probs)), key=probs.__getitem__)
+                else:
+                    pick, probs = C.kev_choose(C.with_path(r["narrative"], path), r["question"], r["choices"])
+                if "vote" in extra:
+                    extra["correct_vote"] = extra["vote"] == r["answer_index"]
                 row.update(direct=d, direct_probs=[round(p, 4) for p in dp], direct_correct=d == r["answer_index"],
                            pick=pick, probs=[round(p, 4) for p in probs], path=path,
                            examples=[e["id"] for e in chosen], **extra)
@@ -439,7 +452,10 @@ LEGACY = {  # 4B runs done before this framework, on the same questions
              "readout_q4b": "results/musr/readout_teacher_think2.jsonl", "tot_w4b_jev": "results/musr/jev_tot.jsonl"},
     "cladder": {"direct_kev4b": "results/cladder/direct.jsonl", "tot_w4b_kev4b": "results/cladder/tot.jsonl",
                 "readout_q4b": "results/cladder/think2.jsonl", "tot_w4b_jev": "results/cladder/tot_jev.jsonl"}}
-LABELS = [("direct_jev", "Jev direct"), ("tot_w9b_jev", "Jev + ToT (Kev-9B backbone writes)"),
+LABELS = [("totens_w9b_kev9b", "Kev-9B + ensemble ToT"), ("totbt_w9b_kev9b", "Kev-9B + backtracking ToT"),
+          ("totig_w9b_kev9b", "Kev-9B + info-gain ToT"), ("totens_w4b_kev4b", "Kev-4B + ensemble ToT"),
+          ("totbt_w4b_kev4b", "Kev-4B + backtracking ToT"), ("totig_w4b_kev4b", "Kev-4B + info-gain ToT"),
+          ("direct_jev", "Jev direct"), ("tot_w9b_jev", "Jev + ToT (Kev-9B backbone writes)"),
           ("tot_w4b_jev", "Jev + ToT (Kev-4B backbone writes)"), ("readout_q9b", "Qwen3.5-9B thinking → readout"),
           ("readout_q4b", "Qwen3.5-4B thinking → readout"), ("tot_w9b_kev9b", "Kev-9B + ToT"),
           ("direct_kev9b", "Kev-9B direct"), ("tot_w4b_kev4b", "Kev-4B + ToT"), ("direct_kev4b", "Kev-4B direct")]
@@ -493,7 +509,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["crux_distractors", "examples", "run", "report"])
     ap.add_argument("--dataset", choices=list(LOADERS))
-    ap.add_argument("--arm", choices=["direct", "tot", "readout"])
+    ap.add_argument("--arm", choices=["direct", "tot", "tot_ig", "tot_bt", "tot_ens", "readout"])
     ap.add_argument("--decider", choices=["kev4b", "kev9b", "jev"])
     ap.add_argument("--writer", choices=["4b", "9b"])
     ap.add_argument("--teacher", choices=["q4b", "q9b"])

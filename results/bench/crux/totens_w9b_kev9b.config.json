@@ -1,0 +1,15 @@
+{
+ "dataset": "crux",
+ "run": "totens_w9b_kev9b",
+ "n_sample": 500,
+ "arm": "tot_ens",
+ "decider": "kev9b",
+ "writer": "9b",
+ "teacher": null,
+ "examples_file": "results/bench/crux/examples_9b.jsonl",
+ "n_examples": 3,
+ "max_steps": 3,
+ "branching": 3,
+ "readout": null,
+ "started": "2026-12-08 03:21:37"
+}

@@ -44,7 +44,7 @@ JOBS = [  # (log name, args) — every unfinished run, restricted to the fixed N
 
 @app.function(image=image, volumes={"/vol": vol}, cpu=4, memory=4096, timeout=86400,
               secrets=[modal.Secret.from_name("kev-serve-key"), modal.Secret.from_name("jev-key")])
-def run_grid():
+def run_grid(jobs: list | None = None):
     import subprocess
     import threading
     import time
@@ -61,7 +61,7 @@ def run_grid():
 
     threading.Thread(target=committer, daemon=True).start()
     procs = []
-    for name, args in JOBS:
+    for name, args in (jobs or JOBS):
         log = open(f"/vol/logs/{name}.log", "a")
         procs.append((name, subprocess.Popen(["python3", "bench/run_bench.py", "run", *args], cwd=root,
                                              stdout=log, stderr=subprocess.STDOUT)))
